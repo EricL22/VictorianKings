@@ -296,6 +296,10 @@ habsburg_20 = {
 	culture = bavarian
 	father = habsburg_19
 	mother = bourbon_52
+	trait = humble
+	trait = diligent
+	trait = stubborn
+	trait = lifestyle_gardener
 	1768.2.12 = {
 		birth = yes
 	}
@@ -303,7 +307,10 @@ habsburg_20 = {
 		add_spouse = bourbon_44
 	}
 	1793.1.1 = {
-#		effect = { add_character_flag = semi_salic_law }
+		effect = {
+			#add_character_flag = semi_salic_law
+			add_legitimacy = 500
+		}
 	}
 	1835.3.2 = {
 		death = yes
@@ -700,6 +707,22 @@ habsburg_53 = {
 		birth = yes
 	}
 	1850.11.5 = {
+		death = yes
+	}
+}
+
+# Queen of Sardinia, 1812
+habsburg_54 = {
+	name = "Maria_Theresa"
+	dynasty_house = house_habs_este
+	culture = bavarian
+	rite = roman_rite
+	father = habsburg_50
+	female = yes
+	1773.11.1 = {
+		birth = yes
+	}
+	1832.3.29 = {
 		death = yes
 	}
 }

@@ -275,6 +275,9 @@ savoy_18 = {
 	1759.7.24 = {
 		birth = yes
 	}
+	1789.4.21 = {
+		add_spouse = habsburg_54	# Maria Theresa of Austria-Este
+	}
 	1824.1.10 = {
 		death = yes
 	}
@@ -475,6 +478,7 @@ savoy_32 = {
 	rite = roman_rite
 	culture = italian
 	father = savoy_18
+	mother = habsburg_54
 	female = yes
 	trait = shy
 	trait = temperate

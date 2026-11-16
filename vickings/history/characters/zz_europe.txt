@@ -278,13 +278,14 @@ eur_01500 = {
 
 # 1812 bookmark
 
-# Fictitious Spanish leader of the Peninsular War
+# President of the Regency Council of the Realm
 eur_02100 = {
-	name = "Lope"
-	dynasty = 8685
+	name = "Pedro"
+	dynasty = alcantara
 	rite = roman_rite
 	culture = castilian
-	1775.8.14 = {
+	trait = education_military_3
+	1768.7.20 = {
 		birth = yes
 	}
 	1808.5.2 = {
@@ -318,7 +319,7 @@ eur_02100 = {
 			}
 		}
 	}
-	1831.8.7 = {
+	1841.11.27 = {
 		death = yes
 	}
 }
