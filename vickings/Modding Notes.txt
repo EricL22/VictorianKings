@@ -4,9 +4,10 @@ Radical faction
 Cultural innovations
 Province development/buildings
 Russian Siberia map extension
-1848 revolutions (event chain?) -> national unification situations
 
 DEFERRED Priority ---
+1848 revolutions (event chain?) -> national unification situations
+legislature: use dynamically available court positions, formula f(D) = min(R_max, R_min + floor(k sqrt(D))), implemented as a lookup table relating development to rep yield approximating the formula
 Colonization mechanic - admin govt use this against tribes and they can NEVER declare war against tribes (show player tooltip)
 
 LOW Priority ----
@@ -70,3 +71,5 @@ cuirassier - armored horsemen
 dragoon + lancer - half armored horsemen, half light horsemen (if odd then favor light)
 hussar - light horsemen
 horse artillery - bombard (note these with comments because we might make a dedicated maa later)
+
+Miller to Equirectangular: scale 9192 x 3796, offset 7019 x 112
