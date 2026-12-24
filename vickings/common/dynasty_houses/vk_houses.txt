@@ -1,6 +1,6 @@
 ﻿house_bonaparte = {
 	name = "dynn_Bonaparte"
-	dynasty = eur_25FE_0 # Buonaparte
+	dynasty = cisalpine_buonaparte
 	motto = dynn_Bonaparte_motto
 }
 
@@ -23,7 +23,7 @@ house_saxe_meiningen = {
 
 house_murat = {
 	name = "dynn_Murat"
-	dynasty = eur_25FE_0 # Buonaparte
+	dynasty = cisalpine_buonaparte
 }
 
 house_carignano = {

@@ -23,25 +23,13 @@
 	main_administrative_tier = duchy
 	min_appointment_tier = duchy
 	minimum_provincial_maa_tier = duchy
+	title_maa_setup = main_tier_and_top_liege
 
 	primary_holding = castle_holding
 	valid_holdings = { city_holding temple_citadel_holding tribal_holding }
 	required_county_holdings = { castle_holding city_holding church_holding }
 
 	vassal_contract_group = admin_vassal
-
-	can_get_government = {
-		#The LAAMP Construct Holding decision
-		trigger_if = {
-			limit = {
-				has_variable = {
-					name = city_construction_is_temple_citadel
-					name = city_construction_is_castle
-				}
-			}
-			always = no
-		}
-	}
 
 	character_modifier = {
 		feudal_government_tax_contribution_mult = -0.5
@@ -56,8 +44,8 @@
 		title_creation_cost_mult = -0.5
 		mercenary_hire_cost_mult = -0.5	# cheaper than importing manpower from home country
 		men_at_arms_maintenance = 0.5
-		monthly_county_control_growth_factor = 0.5
-		county_opinion_add = 20
+		monthly_control_change_when_below_baseline_mult = 0.5
+		popular_opinion_add = 20
 
 		# Vassals get Treasury income that is this percentage less than their taxes to their liege
 		monthly_treasury_from_liege_mult = -0.15
@@ -96,4 +84,9 @@
 	color = { 72 6 92 }
 	realm_mask_offset = { 0.0 0.01 }
 	realm_mask_scale = { 1 1 }
+	
+	build_queue_reserve_categories = {
+		gold
+		treasury
+	}
 }

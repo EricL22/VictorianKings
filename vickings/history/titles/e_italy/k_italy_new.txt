@@ -240,7 +240,7 @@ c_novara = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-c_cuneo = {
+c_saluzzo = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}
@@ -735,7 +735,27 @@ c_siena = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-c_orbetello = {
+c_soana = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.6.3 = {	# Tuscany
+		holder = habsburg_40	# Ferdinand III
+	}
+	1824.6.18 = {
+		holder = habsburg_41	# Leopold II
+	}
+	1860.3.22 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_grosseto = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}

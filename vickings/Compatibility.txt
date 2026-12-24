@@ -11,7 +11,7 @@ common
 ......00_grant_titles_interaction.txt
 ...coat_of_arms
 ......coat_of_arms
-......modern_[...].txt (clauses)
+.........modern_[...].txt (clauses)
 ...culture
 ......name_equivalency
 .........modern_names.txt (clauses)
@@ -37,7 +37,7 @@ common
 ......vk_rules.txt (clauses)
 ...subject_contracts
 ......contracts
-.........vk_overwrite_special_contracts.txt (clauses)
+.........vk_overwrite_[...].txt (clauses)
 content_source
 ...map_objects
 fonts

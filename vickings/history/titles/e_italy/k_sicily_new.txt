@@ -248,7 +248,33 @@ c_benevento = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-c_foggia = {
+c_capitanate = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_loritello = {
 	1808.8.1 = {
 		holder = bonaparte_5	# Joachim Murat
 	}

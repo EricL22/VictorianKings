@@ -284,7 +284,7 @@ eur_02100 = {
 	dynasty = alcantara
 	rite = roman_rite
 	culture = castilian
-	trait = education_military_3
+	trait = education_martial_3
 	1768.7.20 = {
 		birth = yes
 	}

@@ -371,7 +371,7 @@ c_teramo = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-c_lanciano = {
+c_teate = {
 	1808.8.1 = {	# Naples
 		holder = bonaparte_5	# Joachim Murat
 	}
@@ -483,7 +483,36 @@ c_viterbo = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-c_tivoli = {
+c_segni = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.5.30 = {	# Papal States
+		holder = papal_43	# Pius VII
+	}
+	1823.9.28 = {
+		holder = papal_44	# Leo XII
+	}
+	1829.3.31 = {
+		holder = papal_45	# Pius VIII
+	}
+	1831.2.2 = {
+		holder = papal_46	# Gregory XVI
+	}
+	1846.6.16 = {
+		holder = papal_47	# Pius IX
+	}
+	1870.10.9 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_tuscolo = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}

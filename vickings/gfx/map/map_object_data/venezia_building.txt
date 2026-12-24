@@ -1,0 +1,140 @@
+﻿object={
+	name="special_gondola_01_01"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_01_mesh"
+	count=1
+	transform="8340.892110 1.420000 4341.776677 0.000000 -0.602088 0.000000 1.980148 0.906706 0.906706 0.906706
+"}
+object={
+	name="special_gondola_01_02"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_01_mesh"
+	count=1
+	transform="8339.632855 1.375000 4348.612453 0.000000 1.602088 0.000000 1.980148 1.406706 1.406706 1.406706
+"}
+object={
+	name="special_gondola_01_03"
+	render_pass=Map
+	clamp_to_water_level=yes
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_01_mesh"
+	count=1
+	transform="8323.499636 0.083000 4349.030792 0.000000 0.302088 0.000000 1.080148 1.106706 1.106706 1.106706
+"}
+object={
+	name="special_gondola_01_04"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_01_mesh"
+	count=1
+	transform="8321.610946 1.800000 4346.660116 0.000000 0.502088 0.000000 1.980148 1.106706 1.106706 1.106706
+"}
+object={
+	name="special_gondola_02_01"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_02_mesh"
+	count=1
+	transform="8341.065223 1.690000 4341.302130 0.000000 5.002088 0.000000 1.980148 1.406706 1.406706 1.406706
+"}
+object={
+	name="special_gondola_02_02"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_02_mesh"
+	count=1
+	transform="8322.633970 1.872000 4347.566652 0.000000 0.802088 0.000000 1.980148 1.556706 1.556706 1.556706
+"}
+object={
+	name="special_gondola_02_03"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_02_mesh"
+	count=1
+	transform="8333.274040 0.000000 4345.195589 0.000000 1.502088 0.000000 1.980148 0.906706 0.906706 0.906706
+"}
+object={
+	name="special_gondola_03_01"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_03_mesh"
+	count=1
+	transform="8341.616076 1.420000 4341.023008 0.000000 4.002088 0.000000 1.980148 1.106706 1.106706 1.106706
+"}
+object={
+	name="special_gondola_03_02"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_03_mesh"
+	count=1
+	transform="8339.963424 2.420000 4345.265238 0.000000 2.002088 0.000000 1.980148 0.606706 0.606706 0.606706
+"}
+object={
+	name="special_gondola_03_03"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_03_mesh"
+	count=1
+	transform="8340.498617 1.632000 4348.612453 0.000000 2.202088 0.000000 1.980148 1.306706 1.306706 1.306706
+"}
+object={
+	name="special_gondola_03_05"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_03_mesh"
+	count=1
+	transform="8322.004439 1.653000 4347.008786 0.000000 0.802088 0.000000 1.980148 1.006706 1.006706 1.006706
+"}
+object={
+	name="special_gondola_03_06"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_03_mesh"
+	count=1
+	transform="8323.263597 2.085000 4348.682235 0.000000 0.402088 0.000000 1.080148 1.006706 1.006706 1.006706
+"}
+object={
+	name="special_gondola_04_01"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	pdxmesh="gdp_gondola_04_mesh"
+	count=1
+	transform="8339.648610 1.960000 4345.265238 0.000000 3.002088 0.000000 1.980148 0.906706 0.906706 0.906706
+"}
+object={
+	name="special_venezia_building"
+	render_pass=Map
+	clamp_to_water_level=no
+	generated_content=no
+	layer="temp_layer"
+	entity="gdp_building_special_venezia_01_entity"
+	count=1
+	transform="8756.291090 0.000000 4841.280510 0.000000 -0.432391 0.000000 1.932363 0.373349 0.373349 0.373349
+"}

@@ -1,4 +1,4 @@
-version="1.0"
+version="1.1"
 tags={
 	"Bookmarks"
 	"Historical"
@@ -7,5 +7,5 @@ tags={
 }
 name="Victorian Kings"
 picture="thumbnail.png"
-supported_version="1.20.*"
+supported_version="1.21.*"
 remote_file_id="2453195387"

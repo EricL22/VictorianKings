@@ -1146,7 +1146,7 @@ bourbon_83 = {
 	rite = roman_rite
 	culture = french
 	father = bourbon_82
-	trait = education_military_3
+	trait = education_martial_3
 	1621.9.8 = {
 		birth = yes
 	}

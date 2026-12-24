@@ -1,7 +1,7 @@
 ﻿# Father of Napoleon
 bonaparte_0 = {
 	name = "Carlo"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	rite = roman_rite
 	culture = italian
 	1746.3.27 = {
@@ -34,7 +34,7 @@ bonaparte_1 = {
 bonaparte_2 = {
 	name = "Napoleon"
 	dna = bookmark_dna_napoleon_bonaparte
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	martial = 10
 	diplomacy = 5
 	intrigue = 4
@@ -168,7 +168,7 @@ bonaparte_3 = {
 # King of Spain
 bonaparte_4 = {
 	name = "Joseph"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	martial = 5
 	diplomacy = 10
 	intrigue = 4
@@ -227,7 +227,7 @@ bonaparte_5 = {
 # Napoleon's younger brother, exiled in Austria after Napoleon annexed Frisia
 bonaparte_6 = {
 	name = "Louis"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	rite = roman_rite
 	culture = french
 	father = bonaparte_0
@@ -302,7 +302,7 @@ bonaparte_8 = {
 # Jerome, King of Westphalia
 bonaparte_9 = {
 	name = "Jerome"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	rite = roman_rite
 	culture = french
 	father = bonaparte_0
@@ -320,7 +320,7 @@ bonaparte_9 = {
 
 bonaparte_10 = {
 	name = "Caroline"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	rite = roman_rite
 	culture = french
 	father = bonaparte_0
@@ -340,7 +340,7 @@ bonaparte_10 = {
 # Princess of Lucca and Piombino
 bonaparte_11 = {
 	name = "Elisa"
-	dynasty = eur_25FE_0
+	dynasty = cisalpine_buonaparte
 	rite = roman_rite
 	culture = french
 	father = bonaparte_0

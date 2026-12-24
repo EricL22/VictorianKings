@@ -8,6 +8,7 @@ restore_holy_roman_empire_decision = {
 		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
 	}
 	decision_group_type = major
+	sort_order = 120
 
 	ai_check_interval_by_tier = {
 		barony = 0
@@ -22,13 +23,21 @@ restore_holy_roman_empire_decision = {
 	selection_tooltip = restore_holy_roman_empire_decision_tooltip
 
 	is_shown = {
+		highest_held_title_tier >= tier_kingdom
+		is_landed_or_landless_administrative = yes
+		exists = dynasty # Everyone should have a dynasty, but in case they don't...
+		NOT = { has_global_variable = flag_restored_roman_empire } # Not if Rome already exists (prevent Rome from restoring HRE)
+		highest_held_title_tier < tier_hegemony	# Don't destroy your hegemony.
 		NOR = {	#Title existence conditions.
 			exists = title:e_hre.holder	#Well, that'd be redundant.
 		}
-		OR = {	#Government conditions.
-			government_has_mechanic = administrative
-			government_has_flag = government_is_feudal
-			government_has_flag = government_is_clan
+		NOR = { #It doesn't make sense for these competing empires.
+			is_roman_emperor_trigger = yes
+			mpo_has_gok_mongol_empire_trigger = yes
+
+			# CHANGED: added
+			exists = title:e_austria.holder
+			exists = title:e_germany.holder
 		}
 		AND = {	#Faith conditions.
 			faith = {
@@ -46,18 +55,11 @@ restore_holy_roman_empire_decision = {
 			#	faith = title:e_byzantium.holder.faith
 			#}
 		}
-		NOR = { #It doesn't make sense for these competing empires.
-			is_roman_emperor_trigger = yes
-			mpo_has_gok_mongol_empire_trigger = yes
-
-			# CHANGED: added
-			exists = title:e_austria.holder
-			exists = title:e_germany.holder
+		OR = {	#Government conditions.
+			government_has_flag = government_is_feudal
+			government_has_flag = government_is_clan
+			government_has_mechanic = administrative
 		}
-		highest_held_title_tier < tier_hegemony	# Don't destroy your hegemony.
-		NOT = { has_global_variable = flag_restored_roman_empire } # Not if Rome already exists (prevent Rome from restoring HRE)
-		is_landed_or_landless_administrative = yes
-		exists = dynasty # Everyone should have a dynasty, but in case they don't...
 	}
 
 	is_valid = {
@@ -65,7 +67,10 @@ restore_holy_roman_empire_decision = {
 		top_liege = this
 		custom_description = {
 			text = restore_hre_mainline_rite_requirement_tt
-			rite = faith.main_rite
+			OR = {
+				rite = faith.main_rite
+				rite = rite:carolingian_christianity
+			}
 		}
 		trigger_if = {
 			limit = {

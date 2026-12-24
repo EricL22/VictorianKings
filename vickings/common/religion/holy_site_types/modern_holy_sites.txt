@@ -14,7 +14,7 @@ holland = {
 	}
 
 	faith_character_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 	}
 }
 
@@ -42,7 +42,7 @@ guangzhou = {
 
 	faith_character_modifier = {
 		legitimacy_gain_mult = 0.05
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 }
 

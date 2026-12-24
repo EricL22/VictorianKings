@@ -68,28 +68,29 @@ vk_initialize_history_rules_effects = {
 		if = {
 			limit = { has_tgp_dlc_trigger = yes }
 
-			title:b_ji.title_province = { add_great_building = forbidden_city_01 }
+			title:b_ji.title_province = { add_great_district = forbidden_city_01_district }
 
 			### MANDALA
 
 			#Starting Mandala Temple Complexes
 			#Pagan
 			province:9550 = {
-				ruin_great_building = yes
+				ruin_great_district = yes
 			}
 			#Angkor
 			province:10816 = {
-				ruin_great_building = yes
+				ruin_great_district = yes
 			}
 			#Vijaya
 			province:10827 = {
-				ruin_great_building = yes
+				ruin_great_district = yes
 			}
 
 			## 19th century Mandala Capitals
 			#Ava
 			province:9556 = {
-				add_great_building = mandala_capital_03
+				add_great_district = mandala_capital_01_district
+				great_district = { add_building = mandala_capital_03 }
 				add_to_global_variable_list = { # Add to list so it can be found by the PoI
 					name = mandala_poi_list
 					target = this
@@ -97,7 +98,8 @@ vk_initialize_history_rules_effects = {
 			}
 			#Vien Chan
 			province:10820 = {
-				add_great_building = mandala_capital_02
+				add_great_district = mandala_capital_01_district
+				great_district = { add_building = mandala_capital_02 }
 				add_to_global_variable_list = { # Add to list so it can be found by the PoI
 					name = mandala_poi_list
 					target = this
@@ -105,7 +107,8 @@ vk_initialize_history_rules_effects = {
 			}
 			#Nakhon Pathom
 			province:10911 = {
-				add_great_building = mandala_capital_03
+				add_great_district = mandala_capital_01_district
+				great_district = { add_building = mandala_capital_03 }
 				add_to_global_variable_list = { # Add to list so it can be found by the PoI
 					name = mandala_poi_list
 					target = this
@@ -113,7 +116,8 @@ vk_initialize_history_rules_effects = {
 			}
 			#Pursat
 			province:10927 = {
-				add_great_building = mandala_capital_02
+				add_great_district = mandala_capital_01_district
+				great_district = { add_building = mandala_capital_02 }
 				add_to_global_variable_list = { # Add to list so it can be found by the PoI
 					name = mandala_poi_list
 					target = this

@@ -83,20 +83,20 @@ return_rome_decision = {
 	}
 
 	ai_potential = {
-		is_at_war = no
 		top_liege = this
 		faith = faith:catholic
-		ai_zeal > very_high_negative_ai_value
 		title:c_roma = {
 			holder = {
 				is_ai = yes
+				top_liege = root
 			}
 		}
+		is_at_war = no
+		ai_zeal > very_high_negative_ai_value
 	}
 
 	ai_will_do = {
 		base = 100
-
 		modifier = { # If you fought the pope to get rome, don't immediately hand it back
 			factor = 0
 			faith.religious_head = {
