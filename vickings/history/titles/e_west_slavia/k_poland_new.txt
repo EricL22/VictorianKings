@@ -762,7 +762,7 @@ d_kuyavia = {
 		holder = 0
 	}
 	1814.6.9 = {
-		effect = { set_capital_county = title:c_leczycka }
+		effect = { set_capital_county = title:c_sieradzka }
 	}
 }
 c_kujawy = {

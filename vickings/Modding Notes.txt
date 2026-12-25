@@ -1,14 +1,14 @@
 TODOs:
 HIGH Priority ---
-Radical faction
-Cultural innovations
-Province development/buildings
 Russian Siberia map extension
 
 DEFERRED Priority ---
 1848 revolutions (event chain?) -> national unification situations
 legislature: use dynamically available court positions, formula f(D) = min(R_max, R_min + floor(k sqrt(D))), implemented as a lookup table relating development to rep yield approximating the formula
 Colonization mechanic - admin govt use this against tribes and they can NEVER declare war against tribes (show player tooltip)
+Radical faction
+Cultural innovations
+Province development/buildings
 
 LOW Priority ----
 semi-salic succession law - LOCKS allowed gender laws to male-only or male-preference. if your character inherits a title with no dynastic heir on a male-only gender law, it automatically switches to male-preference until another male heir inherits. in the case of your heir dying leaving with you no dynastic heir, that is the ONLY instance you are allowed to change gender laws manually to male-preference, which is otherwise unselectable.

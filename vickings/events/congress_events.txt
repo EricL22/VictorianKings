@@ -276,6 +276,13 @@ congress_of_vienna.1 = {
 				change = scope:title_change
 			}
 		}
+		title:c_ostringen = {
+			set_de_jure_liege_title = title:d_angria
+			change_title_holder = {
+				holder = title:e_britannia.holder
+				change = scope:title_change
+			}
+		}
 		title:d_holland = {
 			conquest_cb_title_transfer = {
 				RELIGIOUS_WAR = no
@@ -613,7 +620,13 @@ congress_of_vienna.1 = {
 				change = scope:title_change
 			}
 		}
-		title:d_wielkopolska = { set_capital_county = title:c_leczycka }
+		title:c_czarnkow = {
+			change_title_holder = {
+				holder = title:k_prussia.holder
+				change = scope:title_change
+			}
+		}
+		title:d_kuyavia = { set_capital_county = title:c_sieradzka }
 		title:c_kujawy = {
 			set_de_jure_liege_title = title:d_wielkopolska
 			change_title_holder = {
@@ -636,6 +649,20 @@ congress_of_vienna.1 = {
 			}
 		}
 
+		title:d_rugen = {
+			set_de_jure_liege_title = title:k_prussia
+			change_title_holder = {
+				holder = title:k_prussia.holder
+				change = scope:title_change
+			}
+			every_in_de_jure_hierarchy = {
+				limit = { tier = tier_county }
+				change_title_holder = {
+					holder = title:k_prussia.holder
+					change = scope:title_change
+				}
+			}
+		}
 
 		clear_local_variable_list = target_titles
 		clear_local_variable_list = vassals_taken
@@ -1033,15 +1060,6 @@ congress_of_vienna.2 = {
 			save_scope_as = title_change
 			add_claim_on_loss = no
 		}
-		title:c_eschenlohe = {
-			set_de_jure_liege_title = title:d_tyrol
-		}
-		title:c_alpsee = {
-			set_de_jure_liege_title = title:d_tyrol
-		}
-		title:c_ravensburg = {
-			set_de_jure_liege_title = title:d_tyrol
-		}
 		title:e_austria.holder = { save_scope_as = attacker }
 		random_ruler = {
 			limit = {
@@ -1231,16 +1249,13 @@ congress_of_vienna.5 = {
 			}
 			save_scope_as = defender
 		}
-		title:c_boulogne = {
-			set_de_jure_liege_title = title:d_normandy
-		}
-		title:c_guines = {
-			set_de_jure_liege_title = title:d_normandy
-		}
 		title:c_lille = {
-			set_de_jure_liege_title = title:d_normandy
+			set_de_jure_liege_title = title:d_artois
 		}
 		title:c_cambray = {
+			set_de_jure_liege_title = title:d_valois
+		}
+		title:c_avesnes = {
 			set_de_jure_liege_title = title:d_valois
 		}
 		title:c_geneva = {
