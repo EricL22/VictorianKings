@@ -130,6 +130,9 @@ d_kinnaur = {
 	}
 }
 c_kamru = {
+	1799.3.8 = {	# Nepal
+		holder = shah_0	# Girvan Yuddha Bikram Shah
+	}
 	1816.3.4 = {	# United Kingdom
 		holder = british_east_india_1	# Francis Rawdon-Hastings
 	}
@@ -144,6 +147,9 @@ c_kamru = {
 	}
 }
 c_dhankar = {
+	1799.3.8 = {	# Nepal
+		holder = shah_0	# Girvan Yuddha Bikram Shah
+	}
 	1816.3.4 = {	# United Kingdom
 		holder = british_east_india_1	# Francis Rawdon-Hastings
 	}

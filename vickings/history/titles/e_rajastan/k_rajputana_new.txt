@@ -181,7 +181,7 @@ c_ludrava = {
 	1864.1.1 = {
 		holder = bhati_6	# Bairi Sal
 	}
-	# 1914.6.26: Jawahir Singh (TODO)
+	# 1914.6.26: Jawahir Singh
 }
 c_satyapura = {
 	1803.10.19 = {
@@ -250,11 +250,11 @@ c_kota = {
 		holder = scindia_5	# Madho Rao
 	}
 }
-#d_ajmer = {
-#	1818.2.1 = {
-#		holder = 0
-#	}
-#}
+d_ajmer = {
+	1808.2.1 = {
+		holder = 0
+	}
+}
 c_ajayameru = {
 	1794.2.12 = {	# Gwalior
 		holder = scindia_0
@@ -282,7 +282,7 @@ c_ranthambore = {
 	1835.2.6 = {
 		holder = kachhwaha_2	# Ram Singh II
 	}
-	# 1880.9.18: Madho Singh II (TODO)
+	# 1880.9.18: Madho Singh II
 }
 c_vairata = {
 	1803.8.3 = {
@@ -294,7 +294,7 @@ c_vairata = {
 	1835.2.6 = {
 		holder = kachhwaha_2	# Ram Singh II
 	}
-	# 1880.9.18: Madho Singh II (TODO)
+	# 1880.9.18: Madho Singh II
 }
 c_gwalior = {
 	1794.2.12 = {
@@ -320,5 +320,5 @@ c_sakarai = {
 	1835.2.6 = {
 		holder = kachhwaha_2	# Ram Singh II
 	}
-	# 1880.9.18: Madho Singh II (TODO)
+	# 1880.9.18: Madho Singh II
 }

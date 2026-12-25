@@ -37,6 +37,9 @@ c_ketu = {
 	}
 }
 d_oyo = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1914.1.1 = {	# United Kingdom
 		holder = british_nigeria_0	# Frederick Lugard
 	}
@@ -87,6 +90,9 @@ c_yagba = {
 	}
 }
 d_ife = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1914.1.1 = {	# United Kingdom
 		holder = british_nigeria_0	# Frederick Lugard
 	}
@@ -119,6 +125,9 @@ c_owu = {
 	}
 }
 d_benin = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1914.1.1 = {	# United Kingdom
 		holder = british_nigeria_0	# Frederick Lugard
 	}

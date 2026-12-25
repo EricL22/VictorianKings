@@ -1,3 +1,8 @@
+k_syr_darya = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 #d_syr_darya = {
 #}
 c_jend = {
@@ -55,6 +60,9 @@ c_uzgend_KARA = {
 	}
 }
 d_chah = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1847.1.1 = {
 		holder = romanov_8	# Nicholas I
 	}
@@ -141,6 +149,9 @@ c_sutkend = {
 	}
 }
 d_muyunkum = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1847.1.1 = {
 		holder = romanov_8	# Nicholas I
 	}

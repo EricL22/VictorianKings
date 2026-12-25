@@ -199,8 +199,11 @@ c_dhofar = {
 		holder = albusaid_5	# Taimur bin Faisal
 	}
 }
-#d_socotra = {
-#}
+d_socotra = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_socotra = {
 	1800.1.1 = {
 		holder = mahri_0	# Sa'd ibn Taw'ari

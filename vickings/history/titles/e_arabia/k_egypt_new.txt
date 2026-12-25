@@ -226,8 +226,11 @@ c_siwa = {
 		holder = alawiyya_7	# Abbas II
 	}
 }
-#d_delta = {
-#}
+d_delta = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_damietta = {
 	1805.5.17 = {
 		holder = alawiyya_0	# Muhammad Ali

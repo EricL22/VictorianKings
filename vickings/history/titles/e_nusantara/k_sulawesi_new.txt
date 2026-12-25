@@ -1,5 +1,8 @@
-#d_SuMa_luwu = {
-#}
+d_SuMa_luwu = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_SuMa_luwu = {
 	1810.1.1 = {
 		holder = tribals
@@ -29,8 +32,11 @@ c_SuMa_sampaga = {
 		liege = 0
 	}
 }
-#d_SuMa_konawe = {
-#}
+d_SuMa_konawe = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_SuMa_konawe = {
 	1810.1.1 = {
 		holder = tribals

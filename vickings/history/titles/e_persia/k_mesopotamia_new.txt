@@ -148,8 +148,11 @@ c_tib = {
 		holder = qajar_9	# Ahmad
 	}
 }
-#d_kufa = {
-#}
+d_kufa = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_kufa = {
 	1808.7.28 = {
 		holder = ottoman_26	# Mahmud II

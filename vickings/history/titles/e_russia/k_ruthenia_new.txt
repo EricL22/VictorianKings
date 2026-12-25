@@ -117,8 +117,11 @@ c_korsun = {
 		holder = romanov_11	# Nicholas II
 	}
 }
-#d_turov = {
-#}
+d_turov = {
+	1366.1.1 = {
+		holder = 0
+	}
+}
 c_turov = {
 	1812.1.1 = {
 		holder = romanov_6	# Alexander I

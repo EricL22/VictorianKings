@@ -94,6 +94,11 @@ c_bassa = {
 		holder = liberia_1	# Stephen Allen Benson
 	}
 }
+b_gebba = {
+	1822.4.25 = {
+		effect = { set_capital_barony = yes }
+	}
+}
 c_nuon = {
 	1810.1.1 = {
 		holder = tribals
@@ -174,6 +179,11 @@ c_grebo = {
 	}
 	1856.1.7 = {
 		holder = liberia_1	# Stephen Allen Benson
+	}
+}
+b_lower_grebo = {
+	1834.2.12 = {
+		effect = { set_capital_barony = yes }
 	}
 }
 #d_kru = {

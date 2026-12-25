@@ -186,8 +186,11 @@ c_draa = {
 		holder = alawi_9	# Yusef
 	}
 }
-#d_tafilalt = {
-#}
+d_tafilalt = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_sijilmasa = {
 	1792.1.1 = {
 		holder = alawi_2	# Sulayman bin Muhammad

@@ -77,7 +77,6 @@
 1200.1.1 = {
 	discover_innovation = innovation_divine_right
 	discover_innovation = innovation_advanced_bowmaking
-	discover_innovation = innovation_windmills
 }
 1250.1.1 = {
 	join_era = culture_era_late_medieval

@@ -12,6 +12,20 @@
 2333 = {	#PARIS
 	1345.1.1 = { special_district_slot = notre_dame_01_district }
 }
+###c_bassa
+####b_gebba
+8216 = { #GEBBA
+	1822.4.25 = {
+		holding = city_holding
+	}
+}
+###c_grebo
+####b_lower_grebo
+8225 = { #LOWER_GREBO
+	1834.2.12 = {
+		holding = city_holding
+	}
+}
 10774 = { # MATOMAI
 	1606.1.1 = {
 		holding = castle_holding

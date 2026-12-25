@@ -269,7 +269,7 @@ khun_lo_31 = {
 	dynasty = khun_lo
 	rite = theravada
 	culture = lao
-	mother = khun_lo_30
+	father = khun_lo_30
 	1720.1.1 = {	# unknown
 		birth = yes
 	}

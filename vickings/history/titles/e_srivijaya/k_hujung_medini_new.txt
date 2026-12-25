@@ -34,6 +34,7 @@ k_hujung_medini = {
 }
 d_MAL_langkasuka = {
 	1800.1.1 = {
+		holder = 0
 		de_jure_liege = k_siam
 	}
 }

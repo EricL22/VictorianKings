@@ -173,6 +173,75 @@ c_agrigento = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_caltagirone = {
+	1759.10.6 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_trapani = {
+	1759.10.6 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_catania = {
+	1759.10.6 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 c_malta = {
 	1800.9.4 = {
 		holder = hanover_3	# George III
@@ -300,6 +369,32 @@ c_loritello = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_alife = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 d_capua = {
 	1816.12.12 = {
 		de_jure_liege = k_sicily
@@ -332,6 +427,58 @@ c_capua = {
 	}
 }
 c_napoli = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_amalfi = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_gaeta = {
 	1808.8.1 = {
 		holder = bonaparte_5	# Joachim Murat
 	}
@@ -440,6 +587,32 @@ c_lecce = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_taranto = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 d_salerno = {
 	1816.12.12 = {
 		de_jure_liege = k_sicily
@@ -472,6 +645,58 @@ c_salerno = {
 	}
 }
 c_camarda = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_policastro = {
+	1808.8.1 = {
+		holder = bonaparte_5	# Joachim Murat
+	}
+	1815.5.19 = {
+		holder = bourbon_43	# Ferdinand III of Sicily
+	}
+	1825.1.4 = {
+		holder = bourbon_47	# Francis I
+	}
+	1830.11.8 = {
+		holder = bourbon_48	# Ferdinand II
+	}
+	1859.5.22 = {
+		holder = bourbon_49	# Francis II
+	}
+	1861.3.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_acerenza = {
 	1808.8.1 = {
 		holder = bonaparte_5	# Joachim Murat
 	}

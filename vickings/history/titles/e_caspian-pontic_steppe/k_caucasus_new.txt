@@ -15,8 +15,11 @@ k_caucasus = {
 		holder = romanov_11	# Nicholas II
 	}
 }
-#d_khazaria = {
-#}
+d_khazaria = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_sarkel = {
 	1801.3.23 = {
 		holder = romanov_6	# Alexander I

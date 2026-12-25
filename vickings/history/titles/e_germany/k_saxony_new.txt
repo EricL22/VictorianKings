@@ -27,6 +27,7 @@ k_saxony = {	# refers to the kingdom based in Upper Saxony (see k_sorbia)
 	}
 }
 d_angria = {
+	1800.1.1 = { holder = 0 }
 	1814.10.12 = {
 		de_jure_liege = k_hanover
 	}
@@ -235,7 +236,37 @@ c_oldenburg = {
 		holder = hohenzollern_20	# Wilhelm II
 	}
 }
+c_verden = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.10.12 = {	# Hanover
+		holder = hanover_3	# George III
+	}
+	1820.1.29 = {
+		holder = hanover_4	# George IV
+	}
+	1830.6.26 = {
+		holder = hanover_5	# William IV
+	}
+	1837.6.20 = {
+		holder = hanover_8	# Ernest Augustus
+	}
+	1851.11.18 = {
+		holder = hanover_9	# George V
+	}
+	1866.9.20 = {	# Germany
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
 d_westfalen = {
+	1800.1.1 = { holder = 0 }
 	1814.10.12 = {
 		de_jure_liege = k_hanover
 	}
@@ -387,7 +418,31 @@ c_paderborn = {
 		holder = hohenzollern_20	# Wilhelm II
 	}
 }
+c_soest = {
+	1809.3.3 = {	# Berg
+		holder = bonaparte_8	# Napoleon-Louis
+	}
+#	1813.12.1 = {	# Prussia
+#		holder = 6480005
+#	}
+	1813.12.1 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
 d_ostfalen = {
+	1800.1.1 = { holder = 0 }
 	1814.10.12 = {
 		de_jure_liege = k_hanover
 	}
@@ -589,6 +644,52 @@ c_stade = {
 	}
 }
 c_ditmarschen = {
+	1808.3.13 = {	# Denmark
+		holder = oldenburg_15	# Frederick VI
+	}
+	1839.12.3 = {
+		holder = oldenburg_17	# Christian VIII
+	}
+	1848.1.20 = {
+		holder = oldenburg_18	# Frederick VII
+	}
+	1863.11.15 = {
+		holder = oldenburg_38	# Christian IX
+	}
+	1864.10.30 = {	# Germany
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_eutin = {
+	1808.3.13 = {	# Denmark
+		holder = oldenburg_15	# Frederick VI
+	}
+	1839.12.3 = {
+		holder = oldenburg_17	# Christian VIII
+	}
+	1848.1.20 = {
+		holder = oldenburg_18	# Frederick VII
+	}
+	1863.11.15 = {
+		holder = oldenburg_38	# Christian IX
+	}
+	1864.10.30 = {	# Germany
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_kiel = {
 	1808.3.13 = {	# Denmark
 		holder = oldenburg_15	# Frederick VI
 	}

@@ -262,6 +262,26 @@ c_passau = {
 		holder = wittelsbach_7	# Ludwig III
 	}
 }
+c_andechs = {
+	1806.7.12 = {
+		holder = wittelsbach_0	# Maximilian I Joseph
+	}
+	1825.10.13 = {
+		holder = wittelsbach_1	# Ludwig I
+	}
+	1848.3.20 = {
+		holder = wittelsbach_2	# Maximilian II
+	}
+	1864.3.10 = {
+		holder = wittelsbach_3	# Ludwig II
+	}
+	1886.6.13 = {
+		holder = wittelsbach_4	# Otto
+	}
+	1913.11.5 = {
+		holder = wittelsbach_7	# Ludwig III
+	}
+}
 d_nordgau = {
 	1806.7.12 = {
 		holder = wittelsbach_0	# Maximilian I Joseph
@@ -362,6 +382,26 @@ c_hohenburg = {
 		holder = wittelsbach_7	# Ludwig III
 	}
 }
+c_bogen = {
+	1806.7.12 = {
+		holder = wittelsbach_0	# Maximilian I Joseph
+	}
+	1825.10.13 = {
+		holder = wittelsbach_1	# Ludwig I
+	}
+	1848.3.20 = {
+		holder = wittelsbach_2	# Maximilian II
+	}
+	1864.3.10 = {
+		holder = wittelsbach_3	# Ludwig II
+	}
+	1886.6.13 = {
+		holder = wittelsbach_4	# Otto
+	}
+	1913.11.5 = {
+		holder = wittelsbach_7	# Ludwig III
+	}
+}
 d_salzburg = {
 	1792.3.1 = {	# Austria
 		holder = habsburg_20	# Francis II
@@ -402,7 +442,7 @@ c_berchtesgaden = {
 		holder = wittelsbach_0	# Maximilian I Joseph
 	}
 	1815.7.8 = {
-		de_jure_liege = d_bavaria
+		de_jure_liege = d_passau
 	}
 	1825.10.13 = {
 		holder = wittelsbach_1	# Ludwig I
@@ -471,6 +511,29 @@ c_schaumberg = {
 		holder = habsburg_23	# Franz Josef I
 	}
 }
+c_burghausen = {
+	1806.1.1 = {
+		holder = wittelsbach_0	# Maximilian I Joseph
+	}
+	1815.7.8 = {
+		de_jure_liege = d_passau
+	}
+	1825.10.13 = {
+		holder = wittelsbach_1	# Ludwig I
+	}
+	1848.3.20 = {
+		holder = wittelsbach_2	# Maximilian II
+	}
+	1864.3.10 = {
+		holder = wittelsbach_3	# Ludwig II
+	}
+	1886.6.13 = {
+		holder = wittelsbach_4	# Otto
+	}
+	1913.11.5 = {
+		holder = wittelsbach_7	# Ludwig III
+	}
+}
 d_augsburg = {
 	1806.7.12 = {
 		holder = wittelsbach_0	# Maximilian I Joseph
@@ -512,18 +575,23 @@ c_augsburg = {
 	}
 }
 c_alpsee = {
-	1806.7.12 = {	# Bavaria
+	1806.7.12 = {
 		holder = wittelsbach_0	# Maximilian I Joseph
 	}
-	1815.6.9 = {	# Austria
-		holder = habsburg_20	# Francis I
-		de_jure_liege = d_tyrol
+	1825.10.13 = {
+		holder = wittelsbach_1	# Ludwig I
 	}
-	1835.3.2 = {
-		holder = habsburg_21	# Ferdinand I
+	1848.3.20 = {
+		holder = wittelsbach_2	# Maximilian II
 	}
-	1848.12.2 = {
-		holder = habsburg_23	# Franz Josef I
+	1864.3.10 = {
+		holder = wittelsbach_3	# Ludwig II
+	}
+	1886.6.13 = {
+		holder = wittelsbach_4	# Otto
+	}
+	1913.11.5 = {
+		holder = wittelsbach_7	# Ludwig III
 	}
 }
 c_kempten = {

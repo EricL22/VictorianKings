@@ -267,6 +267,7 @@ c_trikuta = {
 	}
 }
 d_rattapadi = {
+	1800.1.1 = { holder = 0 }
 	1818.6.3 = {
 		holder = bhonsle_2	# Pratap Singh
 		liege = e_britannia

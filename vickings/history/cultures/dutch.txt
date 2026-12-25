@@ -75,7 +75,6 @@
 1300.1.1 = {
 	join_era = culture_era_late_medieval
 	#
-	discover_innovation = innovation_windmills
 	discover_innovation = innovation_scutage
 	discover_innovation = innovation_currency_03
 }

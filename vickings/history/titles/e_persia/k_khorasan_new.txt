@@ -754,8 +754,11 @@ c_zirkuh = {
 		holder = barakzai_9	# Habibullah Khan Barakzai
 	}
 }
-#d_balkh = {
-#}
+d_balkh = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_balkh = {
 	1800.1.1 = {	# Bukhara
 		holder = manghit_0	# Haydar bin Shahmurad
@@ -840,8 +843,11 @@ c_farava = {
 		holder = qajar_9	# Ahmad
 	}
 }
-#d_kohestan = {
-#}
+d_kohestan = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_qain = {
 	1797.6.17 = {
 		holder = qajar_3	# Fath-Ali

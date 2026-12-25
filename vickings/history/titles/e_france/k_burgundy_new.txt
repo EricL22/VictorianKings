@@ -101,6 +101,46 @@ c_forcalquier = {
 		holder = eur_01500	# Raymond Poincaré
 	}
 }
+c_arles = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_castellane = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
 d_savoie = {
 	1383.3.1 = {
 		holder = savoy_0
@@ -258,7 +298,27 @@ c_canavese = {
 
 c_faucigny = {
 	1804.5.18 = {
-		holder = bonaparte_2
+		holder = bonaparte_2	# Napoleon I
+	}
+	1815.6.9 = {
+		holder = savoy_18
+	}
+	1831.4.27 = {
+		holder = savoy_25
+	}
+	1849.3.23 = {
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1860.3.24 = {	# France
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_maurienne = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
 	}
 	1815.6.9 = {
 		holder = savoy_18
@@ -278,6 +338,111 @@ c_faucigny = {
 }
 
 d_dauphine = {
+	1790.3.1 = {
+		de_jure_liege = k_france
+	}
+}
+c_viennois = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_valentinois = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_graisivaudan = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_diois = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_embrunais = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+d_lyonnais = {
 	1790.3.1 = {
 		de_jure_liege = k_france
 	}
@@ -323,46 +488,6 @@ c_forez = {
 	}
 }
 c_viviers = {
-	1804.5.18 = {
-		holder = bonaparte_2	# Napoleon I
-	}
-	1814.4.6 = {
-		holder = bourbon_16 # Louis XVIII
-	}
-	1824.9.16 = {
-		holder = bourbon_17 # Charles X
-	}
-	1830.8.2 = {
-		holder = bourbon_23 # Louis-Phillipe I
-	}
-	1852.12.2 = {
-		holder = bonaparte_7	# Napoleon III
-	}
-	1913.2.18 = {
-		holder = eur_01500	# Raymond Poincaré
-	}
-}
-c_viennois = {
-	1804.5.18 = {
-		holder = bonaparte_2	# Napoleon I
-	}
-	1814.4.6 = {
-		holder = bourbon_16 # Louis XVIII
-	}
-	1824.9.16 = {
-		holder = bourbon_17 # Charles X
-	}
-	1830.8.2 = {
-		holder = bourbon_23 # Louis-Phillipe I
-	}
-	1852.12.2 = {
-		holder = bonaparte_7	# Napoleon III
-	}
-	1913.2.18 = {
-		holder = eur_01500	# Raymond Poincaré
-	}
-}
-c_valentinois = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
 	}
@@ -428,6 +553,46 @@ c_bresse = {
 	}
 }
 c_dole = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_luxeuil = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_salins = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
 	}

@@ -442,8 +442,29 @@ c_harrat_rahat = {
 		holder = ottoman_31	# Mehmed V
 	}
 }
-#d_mecca = {
-#}
+d_mecca = {
+	1808.7.28 = {	# Ottomans
+		holder = ottoman_26	# Mahmud II
+	}
+	1833.5.6 = {	# Egypt
+		holder = alawiyya_0	# Muhammad Ali
+	}
+	1840.11.27 = {	# Ottomans
+		holder = ottoman_27	# Abdul Mejid I
+	}
+	1861.6.25 = {
+		holder = ottoman_28	# Abdulaziz
+	}
+	1876.5.30 = {
+		holder = ottoman_29	# Murad V
+	}
+	1876.8.31 = {
+		holder = ottoman_30	# Abdul Hamid II
+	}
+	1909.4.27 = {
+		holder = ottoman_31	# Mehmed V
+	}
+}
 c_mecca = {
 	1808.7.28 = {	# Ottomans
 		holder = ottoman_26	# Mahmud II
@@ -1056,11 +1077,11 @@ c_yabrin = {
 		holder = saudi_11	# Ibn Saud
 	}
 }
-#d_bahrain = {
-#	1810.1.1 = {
-#		holder = 0
-#	}
-#}
+d_bahrain = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_qatif = {
 	1803.11.2 = {	# Najd
 		holder = saudi_2	# Saud bin Abdulaziz

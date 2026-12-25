@@ -86,7 +86,6 @@
 	discover_innovation = innovation_advanced_bowmaking
 	discover_innovation = innovation_sappers
 	#
-	discover_innovation = innovation_guilds
 	discover_innovation = innovation_currency_03
 	discover_innovation = innovation_noblesse_oblige
 	discover_innovation = innovation_court_officials
@@ -96,7 +95,6 @@
 	discover_innovation = innovation_standing_armies
 	discover_innovation = innovation_royal_armory
 	#
-	discover_innovation = innovation_windmills
 }
 #1650.1.1 = {
 #	discover_innovation = innovation_overseas_exploration

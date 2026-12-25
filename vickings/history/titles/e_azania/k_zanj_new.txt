@@ -1,5 +1,8 @@
-#d_pate = {
-#}
+d_pate = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_pate = {
 	1810.1.1 = {
 		holder = tribals
@@ -45,8 +48,11 @@ c_lamu = {
 		holder = wettin_35	# George V
 	}
 }
-#d_mombasa = {
-#}
+d_mombasa = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_mombasa = {
 	1804.11.1 = {	# Zanzibar
 		holder = albusaid_0	# Said bin Sultan

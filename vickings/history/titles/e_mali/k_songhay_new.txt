@@ -1,5 +1,8 @@
-#d_kawkaw = {
-#}
+d_kawkaw = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_gao = {
 	1810.1.1 = {
 		holder = tribals
@@ -27,8 +30,11 @@ c_kukiya = {
 		holder = france_west_africa_0	# William Merlaud-Ponty
 	}
 }
-#d_timbuktu = {
-#}
+d_timbuktu = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_tirakka = {
 	1810.1.1 = {
 		holder = tribals

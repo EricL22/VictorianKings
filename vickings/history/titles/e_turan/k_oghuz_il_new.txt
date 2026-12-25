@@ -1,5 +1,8 @@
-#d_transcaspiana = {
-#}
+d_transcaspiana = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_mangyshlak = {
 	1810.1.1 = {
 		holder = tribals
@@ -128,8 +131,11 @@ c_oglamych = {
 		holder = romanov_11	# Nicholas II
 	}
 }
-#d_jemba = {
-#}
+d_jemba = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_qoshagyl = {
 	1810.1.1 = {
 		holder = tribals
@@ -238,8 +244,11 @@ c_churuk = {
 		holder = romanov_11	# Nicholas II
 	}
 }
-#d_aral_il = {
-#}
+d_aral_il = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_yangikent = {
 	1810.1.1 = {
 		holder = tribals
@@ -330,8 +339,11 @@ c_aralkizil = {
 		holder = romanov_11	# Nicholas II
 	}
 }
-#d_barsuki = {
-#}
+d_barsuki = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_barsuki = {
 	1810.1.1 = {
 		holder = tribals

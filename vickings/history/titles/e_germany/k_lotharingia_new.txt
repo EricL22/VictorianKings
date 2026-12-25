@@ -68,7 +68,64 @@ c_bouillon = {
 	}
 	1831.7.21 = {	# Belgium
 		holder = wettin_40	# Leopold I
-		de_jure_liege = d_brabant
+		de_jure_liege = d_liege
+	}
+	1865.12.17 = {
+		holder = wettin_41	# Leopold II
+	}
+	1909.12.23 = {
+		holder = wettin_43	# Albert I
+	}
+}
+c_vianden = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1840.10.7 = {
+		holder = orange_1	# William II
+	}
+	1849.3.17 = {
+		holder = orange_2	# William III
+	}
+	1890.11.23 = {	# Luxembourg
+		holder = nassau_1	# Adolphe
+	}
+	1905.11.17 = {
+		holder = nassau_2	# William IV
+	}
+	1912.2.25 = {
+		holder = nassau_3	# Marie-Adelaide
+	}
+}
+c_chiny = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1831.7.21 = {	# Belgium
+		holder = wettin_40	# Leopold I
+		de_jure_liege = d_liege
+	}
+	1865.12.17 = {
+		holder = wettin_41	# Leopold II
+	}
+	1909.12.23 = {
+		holder = wettin_43	# Albert I
+	}
+}
+d_liege = {
+	1804.5.18 = {
+		holder = 0
+		de_jure_liege = k_frisia
+	}
+	1831.7.21 = {
+		holder = wettin_40	# Leopold I
+		de_jure_liege = k_belgium
 	}
 	1865.12.17 = {
 		holder = wettin_41	# Leopold II
@@ -86,7 +143,6 @@ c_liege = {
 	}
 	1831.7.21 = {	# Belgium
 		holder = wettin_40	# Leopold I
-		de_jure_liege = d_brabant
 	}
 	1865.12.17 = {
 		holder = wettin_41	# Leopold II
@@ -104,7 +160,40 @@ c_namur = {
 	}
 	1831.7.21 = {	# Belgium
 		holder = wettin_40	# Leopold I
-		de_jure_liege = d_brabant
+	}
+	1865.12.17 = {
+		holder = wettin_41	# Leopold II
+	}
+	1909.12.23 = {
+		holder = wettin_43	# Albert I
+	}
+}
+c_loon = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1831.7.21 = {	# Belgium
+		holder = wettin_40	# Leopold I
+	}
+	1865.12.17 = {
+		holder = wettin_41	# Leopold II
+	}
+	1909.12.23 = {
+		holder = wettin_43	# Albert I
+	}
+}
+c_stavelot = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1831.7.21 = {	# Belgium
+		holder = wettin_40	# Leopold I
 	}
 	1865.12.17 = {
 		holder = wettin_41	# Leopold II
@@ -199,6 +288,44 @@ c_cambray = {
 	}
 	1913.2.18 = {
 		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_avesnes = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {
+		de_jure_liege = d_valois
+		holder = bourbon_16	# Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_taxandria = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1840.10.7 = {
+		holder = orange_1	# William II
+	}
+	1849.3.17 = {
+		holder = orange_2	# William III
+	}
+	1890.11.23 = {
+		holder = orange_3	# Wilhelmina
 	}
 }
 d_julich = {
@@ -456,6 +583,30 @@ c_neufchateau = {
 		holder = eur_01500	# Raymond Poincaré
 	}
 }
+c_echternach = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+		de_jure_liege = d_luxembourg
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1840.10.7 = {
+		holder = orange_1	# William II
+	}
+	1849.3.17 = {
+		holder = orange_2	# William III
+	}
+	1890.11.23 = {	# Luxembourg
+		holder = nassau_1	# Adolphe
+	}
+	1905.11.17 = {
+		holder = nassau_2	# William IV
+	}
+	1912.2.25 = {
+		holder = nassau_3	# Marie-Adelaide
+	}
+}
 d_lower_lorraine = {
 	1806.8.6 = {
 		de_jure_liege = k_east_francia
@@ -492,10 +643,10 @@ c_dortmund = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}
-#	1814.4.11 = {	# Prussia
-#		holder = 6480005
-#	}
-	1814.4.11 = {
+	1809.3.3 = {	# Berg
+		holder = bonaparte_8	# Napoleon-Louis
+	}
+	1813.12.1 = {	# Prussia
 		holder = hohenzollern_16	# Frederick William III
 	}
 	1840.6.7 = {
@@ -710,6 +861,26 @@ c_briey = {
 	}
 }
 c_vaucouleurs = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_verdun = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon
 	}

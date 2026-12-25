@@ -36,8 +36,11 @@ c_arusi = {
 		holder = solomonid_74	# Lij Iyasu
 	}
 }
-#d_adal = {
-#}
+d_adal = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_dakkar = {
 	1810.1.1 = {
 		holder = tribals
@@ -194,6 +197,9 @@ c_berbera = {
 	}
 }
 d_sanaag = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1884.1.1 = {
 		holder = hanover_7	# Victoria
 	}

@@ -149,7 +149,7 @@ arima_11 = {
 	rite = mantrayana
 	culture = japanese
 	father = arima_10
-	1654.1.1 = {	# unknown
+	1624.1.1 = {	# unknown
 		birth = yes
 	}
 	1705.1.1 = {	# unknown
@@ -162,7 +162,7 @@ arima_12 = {
 	rite = mantrayana
 	culture = japanese
 	father = arima_11
-	1685.1.1 = {	# unknown
+	1655.1.1 = {	# unknown
 		birth = yes
 	}
 	1706.1.1 = {	# unknown

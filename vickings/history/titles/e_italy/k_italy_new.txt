@@ -380,6 +380,70 @@ c_como = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_valtellina = {
+	1805.6.5 = {	# Italy
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	#1815.6.9 = {
+	#	holder = savoy_18	# Vittorio Emanuele I
+	#}
+#	1814.5.25 = {	# Austria
+#		holder = 6490007
+#	}
+#	1818.5.24 = {
+#		holder = habsburg_34
+#	}
+	1814.5.25 = {
+		holder = habsburg_20	# Francis II
+	}
+	1835.3.2 = {
+		holder = habsburg_21	# Ferdinand I
+	}
+	1848.12.2 = {
+		holder = habsburg_23	# Franz Josef I
+	}
+	1859.7.12 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_bormio = {
+	1805.6.5 = {	# Italy
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	#1815.6.9 = {
+	#	holder = savoy_18	# Vittorio Emanuele I
+	#}
+#	1814.5.25 = {	# Austria
+#		holder = 6490007
+#	}
+#	1818.5.24 = {
+#		holder = habsburg_34
+#	}
+	1814.5.25 = {
+		holder = habsburg_20	# Francis II
+	}
+	1835.3.2 = {
+		holder = habsburg_21	# Ferdinand I
+	}
+	1848.12.2 = {
+		holder = habsburg_23	# Franz Josef I
+	}
+	1859.7.12 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 c_trent = {
 	1805.6.5 = {	# Italy
 		holder = bonaparte_30	# Eugene de Beauharnais
@@ -550,6 +614,26 @@ c_luni = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_savona = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1815.6.9 = {	# Italy
+		holder = savoy_18	# Vittorio Emanuele I
+	}
+	1831.4.27 = {
+		holder = savoy_25	# Carlo Alberto
+	}
+	1849.3.23 = {
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 #d_emilia = {
 #}
 c_modena = {
@@ -596,9 +680,89 @@ c_mantua = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
+c_guastalla = {
+	1805.6.5 = {
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	# given to Marie Louise, but then the Austrian Emperor would inherit...
+	# granted to Maria Louisa of Etruria instead
+	1814.4.11 = {
+		holder = bourbon_38
+		
+		# 9179147
+	}
+	1824.3.13 = {
+		holder = bourbon_39	# Charles II
+	}
+	1849.5.17 = {
+		holder = bourbon_63	# Charles III
+	}
+	1854.3.27 = {
+		holder = bourbon_64	# Robert I
+	}
+	1860.3.22 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_piacenza = {
+	1805.6.5 = {
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	# given to Marie Louise, but then the Austrian Emperor would inherit...
+	# granted to Maria Louisa of Etruria instead
+	1814.4.11 = {
+		holder = bourbon_38
+		
+		# 9179147
+	}
+	1824.3.13 = {
+		holder = bourbon_39	# Charles II
+	}
+	1849.5.17 = {
+		holder = bourbon_63	# Charles III
+	}
+	1854.3.27 = {
+		holder = bourbon_64	# Robert I
+	}
+	1860.3.22 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
 #d_pisa = {
 #}
 c_pisa = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.6.3 = {	# Tuscany
+		holder = habsburg_40	# Ferdinand III
+	}
+	1824.6.18 = {
+		holder = habsburg_41	# Leopold II
+	}
+	1860.3.22 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_piombino = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}
@@ -756,6 +920,26 @@ c_soana = {
 	}
 }
 c_grosseto = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.6.3 = {	# Tuscany
+		holder = habsburg_40	# Ferdinand III
+	}
+	1824.6.18 = {
+		holder = habsburg_41	# Leopold II
+	}
+	1860.3.22 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_volterra = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}

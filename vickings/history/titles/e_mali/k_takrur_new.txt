@@ -11,8 +11,11 @@ k_takrur = {
 		holder = france_west_africa_0	# William Merlaud-Ponty
 	}
 }
-#d_takrur = {
-#}
+d_takrur = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_takrur = {
 	1810.1.1 = {
 		holder = tribals
@@ -81,8 +84,11 @@ c_galam = {
 		holder = france_west_africa_0	# William Merlaud-Ponty
 	}
 }
-#d_djolof = {
-#}
+d_djolof = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_jolof = {
 	1810.1.1 = {
 		holder = tribals

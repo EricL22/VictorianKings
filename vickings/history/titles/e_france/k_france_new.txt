@@ -113,8 +113,11 @@ k_france = {
 		holder = 0	# second republic dissolved
 	}
 }
-#d_valois = {
-#}
+d_valois = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_ile_de_france = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
@@ -826,6 +829,26 @@ c_sens = {
 		holder = eur_01500	# Raymond Poincaré
 	}
 }
+c_joinville = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
+	}
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
 d_burgundy = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
@@ -1059,7 +1082,7 @@ c_yperen = {
 		holder = wettin_43	# Albert I
 	}
 }
-c_guines = {
+c_lille = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
 	}
@@ -1067,7 +1090,7 @@ c_guines = {
 		holder = bourbon_16 # Louis XVIII
 	}
 	1814.4.11 = {
-		de_jure_liege = d_normandy
+		de_jure_liege = d_artois
 	}
 	1824.9.16 = {
 		holder = bourbon_17 # Charles X
@@ -1082,15 +1105,51 @@ c_guines = {
 		holder = eur_01500	# Raymond Poincaré
 	}
 }
-c_lille = {
+c_gent = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.11 = {	# Netherlands
+		holder = orange_0	# William I
+	}
+	1831.7.21 = {	# Belgium
+		holder = wettin_40	# Leopold I
+	}
+	1865.12.17 = {
+		holder = wettin_41	# Leopold II
+	}
+	1909.12.23 = {
+		holder = wettin_43	# Albert I
+	}
+}
+#d_artois = {
+#}
+c_artois = {
 	1804.5.18 = {
 		holder = bonaparte_2	# Napoleon I
 	}
 	1814.4.6 = {
 		holder = bourbon_16 # Louis XVIII
 	}
-	1814.4.11 = {
-		de_jure_liege = d_normandy
+	1824.9.16 = {
+		holder = bourbon_17 # Charles X
+	}
+	1830.8.2 = {
+		holder = bourbon_23 # Louis-Phillipe I
+	}
+	1852.12.2 = {
+		holder = bonaparte_7	# Napoleon III
+	}
+	1913.2.18 = {
+		holder = eur_01500	# Raymond Poincaré
+	}
+}
+c_guines = {
+	1804.5.18 = {
+		holder = bonaparte_2	# Napoleon I
+	}
+	1814.4.6 = {
+		holder = bourbon_16 # Louis XVIII
 	}
 	1824.9.16 = {
 		holder = bourbon_17 # Charles X
@@ -1111,9 +1170,6 @@ c_boulogne = {
 	}
 	1814.4.6 = {
 		holder = bourbon_16 # Louis XVIII
-	}
-	1814.4.11 = {
-		de_jure_liege = d_normandy
 	}
 	1824.9.16 = {
 		holder = bourbon_17 # Charles X

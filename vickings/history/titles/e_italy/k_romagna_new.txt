@@ -282,8 +282,69 @@ c_fermo = {
 		holder = savoy_29	# Vittorio Emanuele III
 	}
 }
-#d_spoleto = {
-#}
+c_civitas_castelli = {
+	1805.6.5 = {	# Italy
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	1814.5.30 = {	# Papal States
+		holder = papal_43	# Pius VII
+	}
+	1823.9.28 = {
+		holder = papal_44	# Leo XII
+	}
+	1829.3.31 = {
+		holder = papal_45	# Pius VIII
+	}
+	1831.2.2 = {
+		holder = papal_46	# Gregory XVI
+	}
+	1846.6.16 = {
+		holder = papal_47	# Pius IX
+	}
+	1860.12.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_rimini = {
+	1805.6.5 = {	# Italy
+		holder = bonaparte_30	# Eugene de Beauharnais
+	}
+	1814.5.30 = {	# Papal States
+		holder = papal_43	# Pius VII
+	}
+	1823.9.28 = {
+		holder = papal_44	# Leo XII
+	}
+	1829.3.31 = {
+		holder = papal_45	# Pius VIII
+	}
+	1831.2.2 = {
+		holder = papal_46	# Gregory XVI
+	}
+	1846.6.16 = {
+		holder = papal_47	# Pius IX
+	}
+	1860.12.17 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+d_spoleto = {
+	1804.5.18 = {
+		holder = 0
+	}
+}
 c_spoleto = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
@@ -426,6 +487,35 @@ c_abruzzi = {
 #d_latium = {
 #}
 c_roma = {
+	1804.5.18 = {	# France
+		holder = bonaparte_2	# Napoleon
+	}
+	1814.5.30 = {	# Papal States
+		holder = papal_43	# Pius VII
+	}
+	1823.9.28 = {
+		holder = papal_44	# Leo XII
+	}
+	1829.3.31 = {
+		holder = papal_45	# Pius VIII
+	}
+	1831.2.2 = {
+		holder = papal_46	# Gregory XVI
+	}
+	1846.6.16 = {
+		holder = papal_47	# Pius IX
+	}
+	1870.10.9 = {	# Italy
+		holder = savoy_26	# Vittorio Emanuele II
+	}
+	1878.1.9 = {
+		holder = savoy_28	# Umberto I
+	}
+	1900.7.29 = {
+		holder = savoy_29	# Vittorio Emanuele III
+	}
+}
+c_roma_urbs = {
 	1804.5.18 = {	# France
 		holder = bonaparte_2	# Napoleon
 	}

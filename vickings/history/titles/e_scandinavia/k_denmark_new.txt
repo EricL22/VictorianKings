@@ -165,11 +165,65 @@ d_skane = {
 	1800.1.1 = {
 		de_jure_liege = k_sweden
 	}
+	1809.6.6 = {
+		holder = oldenburg_28	# Charles XIII
+	}
+	1818.2.5 = {
+		holder = bernadotte_0	# Charles XIV John
+	}
+	1844.3.8 = {
+		holder = bernadotte_1	# Oscar I
+	}
+	1859.7.8 = {
+		holder = bernadotte_2	# Charles XV
+	}
+	1872.9.18 = {
+		holder = bernadotte_3	# Oscar II
+	}
+	1907.12.8 = {
+		holder = bernadotte_4	# Gustaf V
+	}
 }
-#c_skane = {
-#}
-#c_halland = {
-#}
+c_skane = {
+	1809.6.6 = {
+		holder = oldenburg_28	# Charles XIII
+	}
+	1818.2.5 = {
+		holder = bernadotte_0	# Charles XIV John
+	}
+	1844.3.8 = {
+		holder = bernadotte_1	# Oscar I
+	}
+	1859.7.8 = {
+		holder = bernadotte_2	# Charles XV
+	}
+	1872.9.18 = {
+		holder = bernadotte_3	# Oscar II
+	}
+	1907.12.8 = {
+		holder = bernadotte_4	# Gustaf V
+	}
+}
+c_halland = {
+	1809.6.6 = {
+		holder = oldenburg_28	# Charles XIII
+	}
+	1818.2.5 = {
+		holder = bernadotte_0	# Charles XIV John
+	}
+	1844.3.8 = {
+		holder = bernadotte_1	# Oscar I
+	}
+	1859.7.8 = {
+		holder = bernadotte_2	# Charles XV
+	}
+	1872.9.18 = {
+		holder = bernadotte_3	# Oscar II
+	}
+	1907.12.8 = {
+		holder = bernadotte_4	# Gustaf V
+	}
+}
 c_bornholm = {
 	1660.5.27 = {
 		de_jure_liege = d_sjaelland
@@ -193,8 +247,26 @@ c_bornholm = {
 		holder = oldenburg_40	# Christian X
 	}
 }
-#c_blekinge = {
-#}
+c_blekinge = {
+	1809.6.6 = {
+		holder = oldenburg_28	# Charles XIII
+	}
+	1818.2.5 = {
+		holder = bernadotte_0	# Charles XIV John
+	}
+	1844.3.8 = {
+		holder = bernadotte_1	# Oscar I
+	}
+	1859.7.8 = {
+		holder = bernadotte_2	# Charles XV
+	}
+	1872.9.18 = {
+		holder = bernadotte_3	# Oscar II
+	}
+	1907.12.8 = {
+		holder = bernadotte_4	# Gustaf V
+	}
+}
 d_jylland = {
 	1808.3.13 = {
 		holder = oldenburg_15	# Frederick VI

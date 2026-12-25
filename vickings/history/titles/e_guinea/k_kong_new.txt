@@ -27,8 +27,11 @@ c_nyene = {
 		holder = france_west_africa_0	# William Merlaud-Ponty
 	}
 }
-#d_kong = {
-#}
+d_kong = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_kong = {
 	1810.1.1 = {
 		holder = tribals
@@ -65,8 +68,11 @@ c_nzi = {
 		holder = france_west_africa_0	# William Merlaud-Ponty
 	}
 }
-#d_lobi = {
-#}
+d_lobi = {
+	1810.1.1 = {
+		holder = 0
+	}
+}
 c_lobi = {
 	1810.1.1 = {
 		holder = tribals

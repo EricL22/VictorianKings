@@ -112,7 +112,10 @@ c_wolkenstein = {
 	}
 }
 c_osterland = {
-	1815.6.9 = {
+	1763.12.17 = {	# Saxony
+		holder = wettin_1	# Frederick Augustus I
+	}
+	1815.6.9 = {	# Prussia
 		holder = hohenzollern_16	# Frederick William III
 	}
 #	1815.6.21 = {
@@ -249,6 +252,7 @@ d_lausitz = {
 #	}
 	1815.4.30 = {
 		holder = hohenzollern_16	# Frederick William III
+		de_jure_liege = k_prussia
 	}
 	1840.6.7 = {
 		holder = hohenzollern_17	# Frederick William IV
@@ -290,7 +294,10 @@ c_juterbog = {
 	}
 }
 c_wittenberg = {
-#	1815.6.21 = {
+	1763.12.17 = {	# Saxony
+		holder = wettin_1	# Frederick Augustus I
+	}
+#	1815.6.21 = {	# Prussia
 #		holder = 6480010
 #		liege = k_prussia
 #	}
@@ -311,7 +318,10 @@ c_wittenberg = {
 	}
 }
 c_brene = {
-#	1815.6.21 = {
+	1763.12.17 = {	# Saxony
+		holder = wettin_1	# Frederick Augustus I
+	}
+#	1815.6.21 = {	# Prussia
 #		holder = 6480010
 #		liege = k_prussia
 #	}

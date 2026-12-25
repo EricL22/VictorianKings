@@ -699,21 +699,22 @@ c_siracusa = {
 	885.1.1 = {
 		government = clan_government
 		holder = maghrebi0004 # Sawada ibn Muhammad
-		effect = {
-			if = {
-				limit = {
-					exists = holder
-					NOT = {
-						holder = {
-							has_government = clan_government
-						}
-					}
-				}
-				holder = {
-					change_government = clan_government
-				}
-			}
-		}
+# CHANGED: removed
+#		effect = {
+#			if = {
+#				limit = {
+#					exists = holder
+#					NOT = {
+#						holder = {
+#							has_government = clan_government
+#						}
+#					}
+#				}
+#				holder = {
+#					change_government = clan_government
+#				}
+#			}
+#		}
 	}
 #	890.1.1 = {
 #		holder = maghrebi0004 # Sawada ibn Muhammad (2nd time)
@@ -865,21 +866,22 @@ c_caltagirone = {
 	885.1.1 = {
 		government = clan_government
 		holder = maghrebi0004 # Sawada ibn Muhammad
-		effect = {
-			if = {
-				limit = {
-					exists = holder
-					NOT = {
-						holder = {
-							has_government = clan_government
-						}
-					}
-				}
-				holder = {
-					change_government = clan_government
-				}
-			}
-		}
+# CHANGED: removed
+#		effect = {
+#			if = {
+#				limit = {
+#					exists = holder
+#					NOT = {
+#						holder = {
+#							has_government = clan_government
+#						}
+#					}
+#				}
+#				holder = {
+#					change_government = clan_government
+#				}
+#			}
+#		}
 	}
 #	890.1.1 = {
 #		holder = maghrebi0004 # Sawada ibn Muhammad (2nd time)

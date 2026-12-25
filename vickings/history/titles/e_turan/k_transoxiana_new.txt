@@ -212,6 +212,9 @@ c_karran = {
 	}
 }
 d_khuttal = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1876.1.1 = {
 		holder = romanov_9	# Alexander II
 	}
@@ -594,6 +597,9 @@ c_kurdar = {
 	}
 }
 d_uzboy = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1873.6.14 = {
 		holder = romanov_9	# Alexander II
 	}

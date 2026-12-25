@@ -218,8 +218,26 @@ c_jiruft = {
 		holder = qajar_9	# Ahmad
 	}
 }
-#d_yazd = {
-#}
+d_yazd = {
+	1797.6.17 = {
+		holder = qajar_3	# Fath-Ali
+	}
+	1834.10.23 = {
+		holder = qajar_5	# Mohammad
+	}
+	1848.9.5 = {
+		holder = qajar_6	# Naser al-Din
+	}
+	1896.5.1 = {
+		holder = qajar_7	# Mozaffar ad-Din
+	}
+	1907.1.8 = {
+		holder = qajar_8	# Mohammad Ali
+	}
+	1909.7.16 = {
+		holder = qajar_9	# Ahmad
+	}
+}
 c_yazd = {
 	1797.6.17 = {
 		holder = qajar_3	# Fath-Ali
@@ -624,8 +642,26 @@ c_sif-i-umara = {
 		holder = qajar_9	# Ahmad
 	}
 }
-#d_khuzestan = {
-#}
+d_khuzestan = {
+	1797.6.17 = {
+		holder = qajar_3	# Fath-Ali
+	}
+	1834.10.23 = {
+		holder = qajar_5	# Mohammad
+	}
+	1848.9.5 = {
+		holder = qajar_6	# Naser al-Din
+	}
+	1896.5.1 = {
+		holder = qajar_7	# Mozaffar ad-Din
+	}
+	1907.1.8 = {
+		holder = qajar_8	# Mohammad Ali
+	}
+	1909.7.16 = {
+		holder = qajar_9	# Ahmad
+	}
+}
 c_ahvaz = {
 	1797.6.17 = {
 		holder = qajar_3	# Fath-Ali

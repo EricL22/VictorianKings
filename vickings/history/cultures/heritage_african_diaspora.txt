@@ -59,9 +59,12 @@
 	discover_innovation = innovation_divine_right
 	discover_innovation = innovation_hobbies
 }
+1250.1.1 = {
+	discover_innovation = innovation_men_at_arms
+	discover_innovation = innovation_advanced_bowmaking
+}
 1300.1.1 = {
 	discover_innovation = innovation_gunpowder
-	discover_innovation = innovation_men_at_arms
 	#
 	discover_innovation = innovation_primogeniture
 	discover_innovation = innovation_rightful_ownership
@@ -69,7 +72,6 @@
 }
 1500.1.1 = {
 #	join_era = culture_era_renaissance
-	discover_innovation = innovation_advanced_bowmaking
 	discover_innovation = innovation_sappers
 	#
 	discover_innovation = innovation_guilds

@@ -322,8 +322,11 @@ c_urmiya = {
 		holder = qajar_9	# Ahmad
 	}
 }
-#d_shirvan = {
-#}
+d_shirvan = {
+	1800.1.1 = {
+		holder = 0
+	}
+}
 c_shirvan = {
 	1797.6.17 = {	# Persia
 		holder = qajar_3	# Fath-Ali

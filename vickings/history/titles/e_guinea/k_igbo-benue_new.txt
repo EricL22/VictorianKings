@@ -46,6 +46,9 @@ c_ibibo = {
 	}
 }
 d_nupe = {
+	1810.1.1 = {
+		holder = 0
+	}
 	1859.10.24 = {	# Sokoto
 		holder = sokoto_4	# Ahmadu Atiku
 	}

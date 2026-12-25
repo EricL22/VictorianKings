@@ -51,41 +51,7 @@ c_stettin = {
 		holder = hohenzollern_20	# Wilhelm II
 	}
 }
-c_kolobrzeg = {
-	1797.11.16 = {
-		holder = hohenzollern_16	# Frederick William III
-	}
-	1840.6.7 = {
-		holder = hohenzollern_17	# Frederick William IV
-	}
-	1861.1.2 = {
-		holder = hohenzollern_18	# Wilhelm I
-	}
-	1888.3.9 = {
-		holder = hohenzollern_19	# Frederick III
-	}
-	1888.6.15 = {
-		holder = hohenzollern_20	# Wilhelm II
-	}
-}
 c_soldin = {
-	1797.11.16 = {
-		holder = hohenzollern_16	# Frederick William III
-	}
-	1840.6.7 = {
-		holder = hohenzollern_17	# Frederick William IV
-	}
-	1861.1.2 = {
-		holder = hohenzollern_18	# Wilhelm I
-	}
-	1888.3.9 = {
-		holder = hohenzollern_19	# Frederick III
-	}
-	1888.6.15 = {
-		holder = hohenzollern_20	# Wilhelm II
-	}
-}
-c_cammin = {
 	1797.11.16 = {
 		holder = hohenzollern_16	# Frederick William III
 	}
@@ -120,6 +86,109 @@ c_pila = {
 	}
 }
 c_landsberg = {
+	1797.11.16 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_pyrzyce = {
+	1797.11.16 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+d_kolobrzeg = {
+	1797.11.16 = {
+		de_jure_liege = k_prussia
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_cammin = {
+	1797.11.16 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_kolobrzeg = {
+	1797.11.16 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_nowogard = {
+	1797.11.16 = {
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_szczecinek = {
 	1797.11.16 = {
 		holder = hohenzollern_16	# Frederick William III
 	}
@@ -194,40 +263,6 @@ c_mecklenburg = {
 		holder = mecklenburg_13	# Frederick Francis IV
 	}
 }
-c_wolgast = {
-	1785.4.24 = {
-		holder = mecklenburg_8	# Frederick Francis I
-	}
-	1837.2.1 = {
-		holder = mecklenburg_10	# Paul Frederick
-	}
-	1842.3.7 = {
-		holder = mecklenburg_11	# Frederick Francis II
-	}
-	1883.4.15 = {
-		holder = mecklenburg_12	# Frederick Francis III
-	}
-	1897.4.10 = {
-		holder = mecklenburg_13	# Frederick Francis IV
-	}
-}
-c_rugen = {
-	1785.4.24 = {
-		holder = mecklenburg_8	# Frederick Francis I
-	}
-	1837.2.1 = {
-		holder = mecklenburg_10	# Paul Frederick
-	}
-	1842.3.7 = {
-		holder = mecklenburg_11	# Frederick Francis II
-	}
-	1883.4.15 = {
-		holder = mecklenburg_12	# Frederick Francis III
-	}
-	1897.4.10 = {
-		holder = mecklenburg_13	# Frederick Francis IV
-	}
-}
 c_rostock = {
 	1785.4.24 = {
 		holder = mecklenburg_8	# Frederick Francis I
@@ -260,6 +295,122 @@ c_werle = {
 	}
 	1897.4.10 = {
 		holder = mecklenburg_13	# Frederick Francis IV
+	}
+}
+c_schwerin = {
+	1785.4.24 = {
+		holder = mecklenburg_8	# Frederick Francis I
+	}
+	1837.2.1 = {
+		holder = mecklenburg_10	# Paul Frederick
+	}
+	1842.3.7 = {
+		holder = mecklenburg_11	# Frederick Francis II
+	}
+	1883.4.15 = {
+		holder = mecklenburg_12	# Frederick Francis III
+	}
+	1897.4.10 = {
+		holder = mecklenburg_13	# Frederick Francis IV
+	}
+}
+c_ratzeburg = {
+	# INVESTIGATE: Mecklenburg-Strelitz?
+	1785.4.24 = {
+		holder = mecklenburg_8	# Frederick Francis I
+	}
+	1837.2.1 = {
+		holder = mecklenburg_10	# Paul Frederick
+	}
+	1842.3.7 = {
+		holder = mecklenburg_11	# Frederick Francis II
+	}
+	1883.4.15 = {
+		holder = mecklenburg_12	# Frederick Francis III
+	}
+	1897.4.10 = {
+		holder = mecklenburg_13	# Frederick Francis IV
+	}
+}
+d_rugen = {
+	1809.6.6 = {	# Sweden
+		holder = oldenburg_28	# Charles XIII
+	}
+	1815.10.23 = {	# Prussia
+		de_jure_liege = k_prussia
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_wolgast = {
+	1809.6.6 = {	# Sweden
+		holder = oldenburg_28	# Charles XIII
+	}
+	1815.10.23 = {	# Prussia
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_rugen = {
+	1809.6.6 = {	# Sweden
+		holder = oldenburg_28	# Charles XIII
+	}
+	1815.10.23 = {	# Prussia
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_stralsund = {
+	1809.6.6 = {	# Sweden
+		holder = oldenburg_28	# Charles XIII
+	}
+	1815.10.23 = {	# Prussia
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
 	}
 }
 d_pomerelia = {
@@ -311,24 +462,6 @@ c_danzig = {
 		holder = hohenzollern_20	# Wilhelm II
 	}
 }
-c_slupsk = {
-	1812.3.1 = {
-		#holder = 6480009
-		holder = hohenzollern_16	# Frederick William III
-	}
-	1840.6.7 = {
-		holder = hohenzollern_17	# Frederick William IV
-	}
-	1861.1.2 = {
-		holder = hohenzollern_18	# Wilhelm I
-	}
-	1888.3.9 = {
-		holder = hohenzollern_19	# Frederick III
-	}
-	1888.6.15 = {
-		holder = hohenzollern_20	# Wilhelm II
-	}
-}
 c_miastko = {
 	1812.3.1 = {
 		#holder = 6480009
@@ -348,6 +481,100 @@ c_miastko = {
 	}
 }
 c_berent = {
+	1812.3.1 = {
+		#holder = 6480009
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_tczew = {
+	1812.3.1 = {
+		#holder = 6480009
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+d_slawno = {
+	1797.11.16 = {
+		de_jure_liege = k_prussia
+		liege = k_prussia
+	}
+	1812.3.1 = {
+		#holder = 6480009
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_slawno = {
+	1812.3.1 = {
+		#holder = 6480009
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_slupsk = {
+	1812.3.1 = {
+		#holder = 6480009
+		holder = hohenzollern_16	# Frederick William III
+	}
+	1840.6.7 = {
+		holder = hohenzollern_17	# Frederick William IV
+	}
+	1861.1.2 = {
+		holder = hohenzollern_18	# Wilhelm I
+	}
+	1888.3.9 = {
+		holder = hohenzollern_19	# Frederick III
+	}
+	1888.6.15 = {
+		holder = hohenzollern_20	# Wilhelm II
+	}
+}
+c_bialogarda = {
 	1812.3.1 = {
 		#holder = 6480009
 		holder = hohenzollern_16	# Frederick William III

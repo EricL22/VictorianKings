@@ -415,9 +415,9 @@ k_switzerland = {
 	1836.1.1 = {
 		holder = swiss_11	# Karl Friedrich Tscharner
 	}
-#	1848.9.12 = {
-#		government = republic_government
-#	}
+	1848.9.12 = {
+		government = republic_government
+	}
 	1861.1.1 = {
 		holder = swiss_70	# Melchior Joseph Martin Knüsel
 	}
@@ -868,5 +868,53 @@ d_sunni = {
 	}
 	1909.4.27 = {
 		holder = ottoman_31	# Mehmed V
+	}
+}
+
+
+##### Defunct titles (clear to remove holes in history)
+e_golden_horde = {
+	1502.6.28 = {
+		holder = 0
+	}
+}
+e_ilkhanate = {
+	1357.1.1 = {
+		holder = 0
+	}
+}
+e_chagatai = {
+	1347.1.1 = {
+		holder = 0
+	}
+}
+e_jin = {
+	1234.2.9 = {
+		holder = 0
+	}
+}
+e_byzantium = {
+	1453.5.29 = {
+		holder = 0
+	}
+}
+e_caspian-pontic_steppe = {
+	1241.1.1 = {
+		holder = 0
+	}
+}
+e_deccan = {
+	1646.1.1 = {
+		holder = 0
+	}
+}
+k_naiman = {
+	1400.1.1 = {
+		holder = 0
+	}
+}
+k_rum = {
+	1308.1.1 = {
+		holder = 0
 	}
 }
