@@ -1,0 +1,43 @@
+name: Stale PR Automation
+
+on:
+    schedule:
+        - cron: '00 12 * * *'
+    workflow_dispatch:
+
+permissions:
+    pull-requests: write
+    issues: write
+
+jobs:
+  label-conflicts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Handle labels for PR mergeability
+        uses: hcancelik/pr-conflict-finder@v1
+        with:
+          secret_token: ${{ secrets.GITHUB_TOKEN }}
+          conflict_label: 'has-conflict'
+          max_tries: 5
+          wait_ms: 5000
+
+  close-stale-conflicts:
+    needs: label-conflicts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close stale conflicted PRs
+        uses: actions/stale@v9
+        with:
+          only-pr-labels: 'has-conflict'
+          days-before-pr-stale: 30
+          days-before-pr-close: 7
+          days-before-issue-stale: -1
+          days-before-issue-close: -1
+          stale-pr-label: 'stale-conflict'
+          stale-pr-message: >
+            This pull request has unresolved merge conflicts and has been stale for 30 days.
+            If there is no further activity, it will be closed automatically in 7 days.
+          close-pr-message: >
+            Closing this pull request to keep repository health and organization.
+            Feel free to reopen once the branch is updated.
+          exempt-draft-pr: true        
