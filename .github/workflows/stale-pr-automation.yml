@@ -14,19 +14,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Handle labels for PR mergeability
-        uses: hcancelik/pr-conflict-finder@v1
+        uses: eps1lon/actions-label-merge-conflict@v3
         with:
-          secret_token: ${{ secrets.GITHUB_TOKEN }}
-          conflict_label: 'has-conflict'
-          max_tries: 5
-          wait_ms: 5000
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          dirtyLabel: 'has-conflict'
 
   close-stale-conflicts:
     needs: label-conflicts
     runs-on: ubuntu-latest
     steps:
       - name: Close stale conflicted PRs
-        uses: actions/stale@v9
+        uses: actions/stale@v10
         with:
           only-pr-labels: 'has-conflict'
           days-before-pr-stale: 30
