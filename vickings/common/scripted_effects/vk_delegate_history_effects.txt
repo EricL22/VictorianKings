@@ -63,14 +63,28 @@ auto_generate_vassals_at_game_start_effect = {
 			}
 			# Generate a regular vassal.
 			else = {
-				create_character = {
-					location = scope:capital_prov
-					culture = scope:ruler.culture
-					faith = scope:ruler.faith
-					rite = scope:ruler.rite
-					gender_female_chance = 5
-					age = { 20 40 }
-					save_scope_as = backup_character
+				if = {	# exceptions: local governance
+					limit = { scope:ruler.primary_title = title:k_hungary }
+					create_character = {
+						location = scope:capital_prov
+						culture = scope:ruler.capital_county.title_province.culture
+						faith = scope:ruler.faith
+						rite = scope:ruler.rite
+						gender_female_chance = 0
+						age = { 20 40 }
+						save_scope_as = backup_character
+					}
+				}
+				else = {	# default: centrally appointed bureaucrats
+					create_character = {
+						location = scope:capital_prov
+						culture = scope:ruler.culture
+						faith = scope:ruler.faith
+						rite = scope:ruler.rite
+						gender_female_chance = 5
+						age = { 20 40 }
+						save_scope_as = backup_character
+					}
 				}
 				every_de_jure_county = {
 					limit = { holder = scope:ruler }

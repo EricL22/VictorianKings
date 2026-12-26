@@ -540,8 +540,19 @@ habsburg_33 = {
 	rite = roman_rite
 	father = habsburg_19
 	mother = bourbon_52
+	trait = gregarious
+	trait = education_stewardship_4
+	diplomacy = 8
 	1776.3.9 = {
 		birth = yes
+	}
+	1800.1.1 = {
+		effect = {
+			learn_language = language_magyar
+		}
+	}
+	1819.8.24 = {
+		add_spouse = wurttemberg_7	# Duchess Maria Dorothea of Württemberg
 	}
 	1847.1.13 = {
 		death = yes
@@ -576,6 +587,20 @@ habsburg_35 = {
 		birth = yes
 	}
 	1881.9.3 = {
+		death = yes
+	}
+}
+
+habsburg_36 = {
+	name = "Stephan"	# Palatine of Hungary
+	dynasty_house = house_habsburg
+	culture = bavarian
+	rite = roman_rite
+	father = habsburg_33
+	1817.9.14 = {
+		birth = yes
+	}
+	1867.2.19 = {
 		death = yes
 	}
 }

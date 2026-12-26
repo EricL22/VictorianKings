@@ -1,7 +1,9 @@
 ﻿wurttemberg_0 = {
 	name = "Friedrich"	# I of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
+	father = wurttemberg_21
 	trait = giant
 	1754.11.6 = {
 		birth = yes
@@ -15,6 +17,7 @@
 
 wurttemberg_1 = {
 	name = "Wilhelm"	# I of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
 	father = wurttemberg_0
@@ -28,6 +31,7 @@ wurttemberg_1 = {
 
 wurttemberg_2 = {
 	name = "Karl"	# I of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
 	father = wurttemberg_1
@@ -41,6 +45,7 @@ wurttemberg_2 = {
 
 wurttemberg_3 = {
 	name = "Paul"	# prince of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
 	father = wurttemberg_0
@@ -54,6 +59,7 @@ wurttemberg_3 = {
 
 wurttemberg_4 = {
 	name = "Friedrich"	# prince of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
 	father = wurttemberg_3
@@ -67,6 +73,7 @@ wurttemberg_4 = {
 
 wurttemberg_5 = {
 	name = "Wilhelm"	# II of Wurttemberg
+	dynasty = 12446
 	rite = roman_rite
 	culture = swabian
 	father = wurttemberg_4
@@ -74,6 +81,206 @@ wurttemberg_5 = {
 		birth = yes
 	}
 	1921.10.2 = {
+		death = yes
+	}
+}
+
+wurttemberg_6 = {
+	name = "Ludwig"	# Duke of Wurttemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_21
+	1756.8.30 = {
+		birth = yes
+	}
+	1817.9.20 = {
+		death = yes
+	}
+}
+
+# Wife of Archduke Joseph of Austria
+wurttemberg_7 = {
+	name = "Maria_Dorothea"	# Duchess of Wurttemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_6
+	female = yes
+	1797.11.1 = {
+		birth = yes
+	}
+	1855.3.30 = {
+		death = yes
+	}
+}
+
+## Connectors
+wurttemberg_10 = {
+	name = "Ulrich"
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = 462304
+	1340.1.1 = {
+		birth = yes
+	}
+	1388.8.23 = {
+		death = yes
+	}
+}
+
+wurttemberg_11 = {
+	name = "Eberhard"	# III of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_10
+	1364.1.1 = {
+		birth = yes
+	}
+	1417.5.16 = {
+		death = yes
+	}
+}
+
+wurttemberg_12 = {
+	name = "Eberhard"	# IV of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_11
+	1388.1.1 = {
+		birth = yes
+		give_nickname = nick_the_younger
+	}
+	1419.7.2 = {
+		death = yes
+	}
+}
+
+wurttemberg_13 = {
+	name = "Ulrich"	# V of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_12
+	1413.1.1 = {
+		birth = yes
+	}
+	1480.9.1 = {
+		death = yes
+	}
+}
+
+wurttemberg_14 = {
+	name = "Heinrich"	# Count of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_13
+	1448.9.7 = {
+		birth = yes
+	}
+	1519.4.15 = {
+		death = yes
+	}
+}
+
+wurttemberg_15 = {
+	name = "Georg"	# I of Württemberg-Mömpelgard
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_14
+	1498.2.4 = {
+		birth = yes
+	}
+	1558.7.17 = {
+		death = yes
+	}
+}
+
+wurttemberg_16 = {
+	name = "Friedrich"	# I, Duke of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_15
+	1557.8.19 = {
+		birth = yes
+	}
+	1608.1.29 = {
+		death = yes
+	}
+}
+
+wurttemberg_17 = {
+	name = "Johann_Friedrich"	# Duke of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_16
+	1582.5.5 = {
+		birth = yes
+	}
+	1628.7.18 = {
+		death = yes
+	}
+}
+
+wurttemberg_18 = {
+	name = "Eberhard"	# III, Duke of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_17
+	1614.12.16 = {
+		birth = yes
+	}
+	1674.7.2 = {
+		death = yes
+	}
+}
+
+wurttemberg_19 = {
+	name = "Friedrich_Karl"	# Duke of Württemberg-Winnental
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_18
+	1652.9.12 = {
+		birth = yes
+	}
+	1697.12.20 = {
+		death = yes
+	}
+}
+
+wurttemberg_20 = {
+	name = "Karl_Alexander"	# Duke of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_19
+	1684.1.24 = {
+		birth = yes
+	}
+	1737.3.12 = {
+		death = yes
+	}
+}
+
+wurttemberg_21 = {
+	name = "Friedrich"	# II Eugen, Duke of Württemberg
+	dynasty = 12446
+	rite = roman_rite
+	culture = swabian
+	father = wurttemberg_20
+	1732.1.21 = {
+		birth = yes
+	}
+	1797.12.23 = {
 		death = yes
 	}
 }

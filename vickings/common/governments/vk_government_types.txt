@@ -45,6 +45,7 @@
 		mercenary_hire_cost_mult = -0.5	# cheaper than importing manpower from home country
 		men_at_arms_maintenance = 0.5
 		monthly_control_change_when_below_baseline_mult = 0.5
+		control_baseline_add = 20
 		popular_opinion_add = 20
 
 		# Vassals get Treasury income that is this percentage less than their taxes to their liege
