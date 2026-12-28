@@ -1,0 +1,2579 @@
+13475 = {	# b_vetluga
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13476 = {	# b_unzha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13477 = {	# b_kologriv
+	holding = none
+}
+13478 = {	# b_manturovo
+	holding = none
+}
+13479 = {	# b_pyshchug
+	holding = none
+}
+13480 = {	# b_nikolsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13481 = {	# b_kunozh
+	holding = none
+}
+13482 = {	# b_kuloy
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13483 = {	# b_verkhnyaya_zolotitsa
+	holding = none
+}
+13484 = {	# b_koyda
+	holding = none
+}
+13485 = {	# b_pinega
+	holding = none
+}
+13486 = {	# b_okladnikova_sloboda
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13487 = {	# b_nes
+	holding = none
+}
+13488 = {	# b_khimzha
+	holding = none
+}
+13489 = {	# b_vizhas
+	holding = none
+}
+13490 = {	# b_oma
+	holding = none
+}
+13491 = {	# b_leshukonskoye
+	holding = none
+}
+13492 = {	# b_zanyukhcha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13493 = {	# b_chakola
+	holding = none
+}
+13494 = {	# b_ust_chulasa
+	holding = none
+}
+13495 = {	# b_koptyuga
+	holding = none
+}
+13496 = {	# b_chirki
+	holding = none
+}
+13497 = {	# b_nagorsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13498 = {	# b_kobra
+	holding = none
+}
+13499 = {	# b_kirs
+	holding = none
+}
+13500 = {	# b_orlov
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13501 = {	# b_belozerye
+	holding = none
+}
+13502 = {	# b_koksharov
+	holding = none
+}
+13503 = {	# b_slobodskoy
+	holding = none
+}
+13504 = {	# b_oparino
+	holding = none
+}
+13505 = {	# b_vokhma
+	holding = none
+}
+13506 = {	# b_ust_sysola
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13507 = {	# b_kortkeros
+	holding = none
+}
+13508 = {	# b_ust_vym
+	holding = none
+}
+13509 = {	# b_zheshart
+	holding = none
+}
+13510 = {	# b_bolshaya_laptyuga
+	holding = none
+}
+13511 = {	# b_vashka
+	holding = none
+}
+13512 = {	# b_mezen
+	holding = none
+}
+13513 = {	# b_lalsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13514 = {	# b_podosinovets
+	holding = none
+}
+13515 = {	# b_obyachevo
+	holding = none
+}
+13516 = {	# b_koygorodok
+	holding = none
+}
+13517 = {	# b_vizinga
+	holding = none
+}
+13518 = {	# b_cherdyn
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13519 = {	# b_lupya
+	holding = none
+}
+13520 = {	# b_ust_kulom
+	holding = none
+}
+13521 = {	# b_chernaya
+	holding = none
+}
+13522 = {	# b_nyrob
+	holding = none
+}
+13523 = {	# b_koryazhma
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13524 = {	# b_yarensk
+	holding = none
+}
+13525 = {	# b_ilyinsko_podomskoye
+	holding = none
+}
+13526 = {	# b_pyras
+	holding = none
+}
+13527 = {	# b_vorkuta
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13528 = {	# b_pechora
+	holding = none
+}
+13529 = {	# b_usa_reka
+	holding = none
+}
+13530 = {	# b_izhma
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13531 = {	# b_ust_tsilma
+	holding = none
+}
+13532 = {	# b_pustozersk
+	holding = none
+}
+13533 = {	# b_vukyl
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13534 = {	# b_troitsko_pechorsk
+	holding = none
+}
+13535 = {	# b_ukhta
+	holding = none
+}
+13536 = {	# b_uruppu
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = tribal_holding
+}
+13537 = {	# b_shimushiru
+	holding = none
+}
+13538 = {	# b_onnekotan
+	holding = none
+}
+13539 = {	# b_paramushiru
+	holding = none
+}
+13540 = {	# b_shumushu
+	holding = none
+}
+13541 = {	# b_suluk
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13542 = {	# b_shantar
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13543 = {	# b_torom
+	holding = none
+}
+13544 = {	# b_tugur
+	holding = none
+}
+13545 = {	# b_kukan
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13546 = {	# b_kur
+	holding = none
+}
+13547 = {	# b_upper_nioman
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13548 = {	# b_akishma
+	holding = none
+}
+13549 = {	# b_olongki
+	holding = none
+}
+13550 = {	# b_tujun
+	holding = none
+}
+13551 = {	# b_chumikan
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13552 = {	# b_udskoye
+	holding = none
+}
+13553 = {	# b_bolodek
+	holding = none
+}
+13554 = {	# b_yakesa
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13555 = {	# b_amazar
+	holding = none
+}
+13556 = {	# b_ollo
+	holding = none
+}
+13557 = {	# b_urka
+	holding = none
+}
+13558 = {	# b_gilyuy
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13559 = {	# b_bryante
+	holding = none
+}
+13560 = {	# b_mogot
+	holding = none
+}
+13561 = {	# b_tukuringra
+	holding = none
+}
+13562 = {	# b_tynda
+	holding = none
+}
+13563 = {	# b_urkan
+	holding = none
+}
+13564 = {	# b_bir_amur
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13565 = {	# b_gromatukha
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13566 = {	# b_birma
+	holding = none
+}
+13567 = {	# b_tehcha
+	holding = none
+}
+13568 = {	# b_tom
+	holding = none
+}
+13569 = {	# b_tygde
+	holding = none
+}
+13570 = {	# b_yor
+	holding = none
+}
+13571 = {	# b_selemde
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13572 = {	# b_burunda
+	holding = none
+}
+13573 = {	# b_buse
+	holding = none
+}
+13574 = {	# b_kogan
+	holding = none
+}
+13575 = {	# b_mamyn
+	holding = none
+}
+13576 = {	# b_nehru
+	holding = none
+}
+13577 = {	# b_ulma
+	holding = none
+}
+13578 = {	# b_djee
+	culture = evenk
+	rite = shamanism
+	holding = tribal_holding
+}
+13579 = {	# b_argi
+	holding = none
+}
+13580 = {	# b_dep
+	holding = none
+}
+13581 = {	# b_kupuri
+	holding = none
+}
+13582 = {	# b_mulmuga
+	holding = none
+}
+13583 = {	# b_tok
+	holding = none
+}
+13584 = {	# b_malaya_sosva
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13585 = {	# b_ess
+	holding = none
+}
+13586 = {	# b_bardak
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13587 = {	# b_kharom_vosh
+	holding = none
+}
+13588 = {	# b_kartauzh
+	holding = none
+}
+13589 = {	# b_belogorye
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13590 = {	# b_karymkary
+	holding = none
+}
+13591 = {	# b_nazym
+	holding = none
+}
+13592 = {	# b_sukhorukova
+	holding = none
+}
+13593 = {	# b_kazym
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13594 = {	# b_sumgut_vosh
+	holding = none
+}
+13595 = {	# b_vezhakary
+	holding = none
+}
+13596 = {	# b_kaltysyany
+	holding = none
+}
+13597 = {	# b_sosva
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13598 = {	# b_ponil
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13599 = {	# b_pelym
+	holding = none
+}
+13600 = {	# b_gari
+	holding = none
+}
+13601 = {	# b_ust_kut
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13602 = {	# b_reka_tuba
+	holding = none
+}
+13603 = {	# b_nikolsky_pogost
+	holding = none
+}
+13604 = {	# b_surgut
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13605 = {	# b_megion
+	holding = none
+}
+13606 = {	# b_upper_ob
+	holding = none
+}
+13607 = {	# b_mangazeya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13608 = {	# b_pur
+	holding = none
+}
+13609 = {	# b_yevoyakha
+	holding = none
+}
+13610 = {	# b_voikar
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13611 = {	# b_synya
+	holding = none
+}
+13612 = {	# b_shuryshkar
+	holding = none
+}
+13613 = {	# b_obdorsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13614 = {	# b_ob
+	holding = none
+}
+13615 = {	# b_shchuchya
+	holding = none
+}
+13616 = {	# b_kunovat
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13617 = {	# b_zazhimchar
+	holding = none
+}
+13618 = {	# b_pitlyar
+	holding = none
+}
+13619 = {	# b_beryozovo
+	holding = none
+}
+13620 = {	# b_nadym
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13621 = {	# b_pravaya_khetta
+	holding = none
+}
+13622 = {	# b_levaya_khetta
+	holding = none
+}
+13623 = {	# b_nyurum_yegan
+	holding = none
+}
+13624 = {	# b_dudinka
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13625 = {	# b_khantayskoye
+	holding = none
+}
+13626 = {	# b_turukhansk
+	holding = none
+}
+13627 = {	# b_messoyakha
+	holding = none
+}
+13628 = {	# b_ket
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13629 = {	# b_komsa
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13630 = {	# b_siberia_bor
+	holding = none
+}
+13631 = {	# b_bakhtinsky
+	holding = none
+}
+13632 = {	# b_verkhneimbatsk
+	holding = none
+}
+13633 = {	# b_inbatskoye
+	holding = none
+}
+13634 = {	# b_nazimovo
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13635 = {	# b_ust_ozernoye
+	holding = none
+}
+13636 = {	# b_selo_yartsevo
+	holding = none
+}
+13637 = {	# b_kamensk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13638 = {	# b_motygino
+	holding = none
+}
+13639 = {	# b_pashino
+	holding = none
+}
+13640 = {	# b_chuva
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13641 = {	# b_kezhma
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13642 = {	# b_upper_angara
+	holding = none
+}
+13643 = {	# b_lower_angara
+	holding = none
+}
+13644 = {	# b_educhanka
+	holding = none
+}
+13645 = {	# b_yarkino
+	holding = none
+}
+13646 = {	# b_manzaya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13647 = {	# b_boguchany
+	holding = none
+}
+13648 = {	# b_chunoyar
+	holding = none
+}
+13649 = {	# b_syuldyukar
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13650 = {	# b_kuchugunnur
+	holding = none
+}
+13651 = {	# b_delinde
+	holding = none
+}
+13652 = {	# b_batyr
+	holding = none
+}
+13653 = {	# b_olguydakh
+	holding = none
+}
+13654 = {	# b_syrgan
+	holding = none
+}
+13655 = {	# b_emyakhsin
+	holding = none
+}
+13656 = {	# b_khakhsyk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13657 = {	# b_alymdya
+	holding = none
+}
+13658 = {	# b_morkoka
+	holding = none
+}
+13659 = {	# b_tangkhay
+	holding = none
+}
+13660 = {	# b_ulakhan_vava
+	holding = none
+}
+13661 = {	# b_aikhal
+	holding = none
+}
+13662 = {	# b_udachny
+	holding = none
+}
+13663 = {	# b_kharyyalakh
+	holding = none
+}
+13664 = {	# b_zhilinda
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13665 = {	# b_ebelyakh
+	holding = none
+}
+13666 = {	# b_saskylakh
+	holding = none
+}
+13667 = {	# b_yunyung_khaya
+	holding = none
+}
+13668 = {	# b_anabar
+	holding = none
+}
+13669 = {	# b_uele
+	holding = none
+}
+13670 = {	# b_udya
+	holding = none
+}
+13671 = {	# b_puur_trail
+	holding = none
+}
+13672 = {	# b_kiya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13673 = {	# b_yeruda
+	holding = none
+}
+13674 = {	# b_teya
+	holding = none
+}
+13675 = {	# b_tis_reka
+	holding = none
+}
+13676 = {	# b_sulomay
+	holding = none
+}
+13677 = {	# b_kuzmovka
+	holding = none
+}
+13678 = {	# b_vangash
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13679 = {	# b_enashimo
+	holding = none
+}
+13680 = {	# b_kardakan
+	holding = none
+}
+13681 = {	# b_vel_mo
+	holding = none
+}
+13682 = {	# b_bryanka
+	holding = none
+}
+13683 = {	# b_ika_nepa
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13684 = {	# b_bur_nepa
+	holding = none
+}
+13685 = {	# b_tokma
+	holding = none
+}
+13686 = {	# b_icheda
+	holding = none
+}
+13687 = {	# b_chambeta
+	holding = none
+}
+13688 = {	# b_sekili
+	holding = none
+}
+13689 = {	# b_chemal
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13690 = {	# b_chadobets
+	holding = none
+}
+13691 = {	# b_tsentral
+	holding = none
+}
+13692 = {	# b_oskoba
+	holding = none
+}
+13693 = {	# b_irkineieva
+	holding = none
+}
+13694 = {	# b_tayga
+	holding = none
+}
+13695 = {	# b_belya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13696 = {	# b_kamenka
+	holding = none
+}
+13697 = {	# b_kazhma
+	holding = none
+}
+13698 = {	# b_tokhomo
+	holding = none
+}
+13699 = {	# b_turama
+	holding = none
+}
+13700 = {	# b_baykit
+	holding = none
+}
+13701 = {	# b_poligus
+	holding = none
+}
+13702 = {	# b_macha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13703 = {	# b_tinnaya
+	holding = none
+}
+13704 = {	# b_patom
+	holding = none
+}
+13705 = {	# b_nyuya
+	holding = none
+}
+13706 = {	# b_lensk
+	holding = none
+}
+13707 = {	# b_chamcha
+	holding = none
+}
+13708 = {	# b_nakhara
+	holding = none
+}
+13709 = {	# b_khamra
+	holding = none
+}
+13710 = {	# b_witym
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13711 = {	# b_peledui
+	holding = none
+}
+13712 = {	# b_vitim
+	holding = none
+}
+13713 = {	# b_alysardakh
+	holding = none
+}
+13714 = {	# b_yukte
+	holding = none
+}
+13715 = {	# b_uel_tympychan
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13716 = {	# b_tupuchikan
+	holding = none
+}
+13717 = {	# b_dulis_ma
+	holding = none
+}
+13718 = {	# b_moshi
+	holding = none
+}
+13719 = {	# b_ichera
+	holding = none
+}
+13720 = {	# b_dyrashnichikha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13721 = {	# b_makarikha
+	holding = none
+}
+13722 = {	# b_yerema
+	holding = none
+}
+13723 = {	# b_os_kino
+	holding = none
+}
+13724 = {	# b_chona_trail
+	holding = none
+}
+13725 = {	# b_markhaya_trail
+	holding = none
+}
+13726 = {	# b_irelyakh
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13727 = {	# b_zarya
+	holding = none
+}
+13728 = {	# b_tegelspit
+	holding = none
+}
+13729 = {	# b_dyunkun
+	holding = none
+}
+13730 = {	# b_ulegir
+	holding = none
+}
+13731 = {	# b_kuchaky
+	holding = none
+}
+13732 = {	# b_siyene
+	holding = none
+}
+13733 = {	# b_khamakar
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13734 = {	# b_inarigda
+	holding = none
+}
+13735 = {	# b_yukta
+	holding = none
+}
+13736 = {	# b_ilimpeya
+	holding = none
+}
+13737 = {	# b_kudepyapka
+	holding = none
+}
+13738 = {	# b_ekonda
+	holding = none
+}
+13739 = {	# b_turu
+	holding = none
+}
+13740 = {	# b_tunguska_trail6
+	holding = none
+}
+13741 = {	# b_tunguska_trail5
+	holding = none
+}
+13742 = {	# b_vilyuy_trail
+	holding = none
+}
+13743 = {	# b_nidym
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13744 = {	# b_uchami
+	holding = none
+}
+13745 = {	# b_tutonchany
+	holding = none
+}
+13746 = {	# b_nimde
+	holding = none
+}
+13747 = {	# b_erachimo
+	holding = none
+}
+13748 = {	# b_tunguska_trail1
+	holding = none
+}
+13749 = {	# b_tunguska_trail2
+	holding = none
+}
+13750 = {	# b_tunguska_trail3
+	holding = none
+}
+13751 = {	# b_tunguska_trail4
+	holding = none
+}
+13752 = {	# b_valkall_an
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13753 = {	# b_rykuul
+	holding = none
+}
+13754 = {	# b_ugolnye
+	holding = none
+}
+13755 = {	# b_nyerpicha
+	holding = none
+}
+13756 = {	# b_konchalyt
+	holding = none
+}
+13757 = {	# b_gytgomkyvamm
+	holding = none
+}
+13758 = {	# b_tadlyeoan
+	holding = none
+}
+13759 = {	# b_unazigmit
+	holding = none
+}
+13760 = {	# b_anadyr_trail
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13761 = {	# b_krasnyano
+	holding = none
+}
+13762 = {	# b_tavayveem
+	holding = none
+}
+13763 = {	# b_v_enyn
+	holding = none
+}
+13764 = {	# b_tumanskaya
+	holding = none
+}
+13765 = {	# b_y_lkytveem
+	holding = none
+}
+13766 = {	# b_gacgatagyn
+	holding = none
+}
+13767 = {	# b_mejnypilgyn
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13768 = {	# b_vatyrkan
+	holding = none
+}
+13769 = {	# b_vukvylgayat
+	holding = none
+}
+13770 = {	# b_machevna
+	holding = none
+}
+13771 = {	# b_tyulene
+	holding = none
+}
+13772 = {	# b_achaivayam
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13773 = {	# b_apuka
+	holding = none
+}
+13774 = {	# b_pakhachi
+	holding = none
+}
+13775 = {	# b_khalino
+	holding = none
+}
+13776 = {	# b_tilichiki
+	holding = none
+}
+13777 = {	# b_talovka
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13778 = {	# b_manily
+	holding = none
+}
+13779 = {	# b_kamenskoie
+	holding = none
+}
+13780 = {	# b_oklan
+	holding = none
+}
+13781 = {	# b_paren
+	holding = none
+}
+13782 = {	# b_gizhiga
+	holding = none
+}
+13783 = {	# b_skrytaya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13784 = {	# b_kichiga
+	holding = none
+}
+13785 = {	# b_karaga
+	holding = none
+}
+13786 = {	# b_ivashka
+	holding = none
+}
+13787 = {	# b_karagin
+	holding = none
+}
+13788 = {	# b_kuyul
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13789 = {	# b_parapolsky
+	holding = none
+}
+13790 = {	# b_rekinniki
+	holding = none
+}
+13791 = {	# b_podkagernoye
+	holding = none
+}
+13792 = {	# b_lesnaya
+	holding = none
+}
+13793 = {	# b_kuukucyn
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13794 = {	# b_keelivtyn
+	holding = none
+}
+13795 = {	# b_otrozhny
+	holding = none
+}
+13796 = {	# b_kagyrgyn
+	holding = none
+}
+13797 = {	# b_ujvyn
+	holding = none
+}
+13798 = {	# b_yeropol
+	holding = none
+}
+13799 = {	# b_yeropol_river
+	holding = none
+}
+13800 = {	# b_anadyr_river
+	holding = none
+}
+13801 = {	# b_palana
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13802 = {	# b_voyampolka
+	holding = none
+}
+13803 = {	# b_tigil
+	holding = none
+}
+13804 = {	# b_sedanka
+	holding = none
+}
+13805 = {	# b_kovran
+	holding = none
+}
+13806 = {	# b_uka_town
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13807 = {	# b_shiveluch
+	holding = none
+}
+13808 = {	# b_klyuchi
+	holding = none
+}
+13809 = {	# b_kamchatsk
+	holding = none
+}
+13810 = {	# b_malka
+	holding = none
+}
+#13811 = {	# b_ostrov_beringa
+#	culture = russian
+#	rite = slavic_rite
+#	holding = castle_holding
+#}
+13812 = {	# b_milkovo
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13813 = {	# b_achava
+	holding = none
+}
+13814 = {	# b_oktyabr_skii
+	holding = none
+}
+13815 = {	# b_pauzhetka
+	holding = none
+}
+13816 = {	# b_kamchatka_trail1
+	holding = none
+}
+13817 = {	# b_kamchatka_trail2
+	holding = none
+}
+13818 = {	# b_kozyrevsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13819 = {	# b_krutogorovskiy
+	holding = none
+}
+13820 = {	# b_sobolevo
+	holding = none
+}
+13821 = {	# b_kirovskiy
+	holding = none
+}
+13822 = {	# b_khayryuzovo
+	holding = none
+}
+13823 = {	# b_chirovoye
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13824 = {	# b_vulvyveyem
+	holding = none
+}
+13825 = {	# b_ekityki
+	holding = none
+}
+13826 = {	# b_palyavaam
+	holding = none
+}
+13827 = {	# b_ichuveem
+	holding = none
+}
+13828 = {	# b_peekin
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13829 = {	# b_yanranay
+	holding = none
+}
+13830 = {	# b_apapelgino
+	holding = none
+}
+13831 = {	# b_valkumey
+	holding = none
+}
+13832 = {	# b_rytkuchi
+	holding = none
+}
+13833 = {	# b_chaun
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13834 = {	# b_chuvan1
+	holding = none
+}
+13835 = {	# b_elgygytgyn
+	holding = none
+}
+13836 = {	# b_chuvan2
+	holding = none
+}
+13837 = {	# b_chuvan3
+	holding = none
+}
+13838 = {	# b_nutel_gyrgym
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13839 = {	# b_pucheveyem
+	holding = none
+}
+13840 = {	# b_raucha
+	holding = none
+}
+13841 = {	# b_lelyuveyem
+	holding = none
+}
+13842 = {	# b_anjuj_river
+	holding = none
+}
+13843 = {	# b_ypalgyn
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13844 = {	# b_vstrechny
+	holding = none
+}
+13845 = {	# b_keperveem
+	holding = none
+}
+13846 = {	# b_orlovka
+	holding = none
+}
+13847 = {	# b_aliskerovo
+	holding = none
+}
+13848 = {	# b_ilirnej
+	holding = none
+}
+13849 = {	# b_chivitkino
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13850 = {	# b_evenksk
+	holding = none
+}
+13851 = {	# b_kushka
+	holding = none
+}
+13852 = {	# b_merenga
+	holding = none
+}
+13853 = {	# b_omchikan
+	holding = none
+}
+13854 = {	# b_buksunda
+	holding = none
+}
+13855 = {	# b_anyuysk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13856 = {	# b_dve_viski
+	holding = none
+}
+13857 = {	# b_cerskey
+	holding = none
+}
+13858 = {	# b_ambarchik
+	holding = none
+}
+13859 = {	# b_mikhalkino
+	holding = none
+}
+13860 = {	# b_nizhnekolymsk
+	holding = none
+}
+13861 = {	# b_yermolovo
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13862 = {	# b_timkino
+	holding = none
+}
+13863 = {	# b_kolymskoie
+	holding = none
+}
+13864 = {	# b_omoloon
+	holding = none
+}
+13865 = {	# b_achaka
+	holding = none
+}
+13866 = {	# b_xalima
+	holding = none
+}
+13867 = {	# b_kolyma_river
+	holding = none
+}
+13868 = {	# b_shabash
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13869 = {	# b_berezovka
+	holding = none
+}
+13870 = {	# b_lobuya
+	holding = none
+}
+13871 = {	# b_srednekolymsk
+	holding = none
+}
+13872 = {	# b_sededema
+	holding = none
+}
+13873 = {	# b_urodan
+	holding = none
+}
+13874 = {	# b_indigiir
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13875 = {	# b_oyotun
+	holding = none
+}
+13876 = {	# b_cokuurdaax
+	holding = none
+}
+13877 = {	# b_nicalaax
+	holding = none
+}
+13878 = {	# b_olenegorsk
+	holding = none
+}
+13879 = {	# b_vorontsovo
+	holding = none
+}
+13880 = {	# b_shandrin
+	holding = none
+}
+13881 = {	# b_oyuuhardaax
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13882 = {	# b_argaxtaax
+	holding = none
+}
+13883 = {	# b_kelyuyekyan
+	holding = none
+}
+13884 = {	# b_andryushkino
+	holding = none
+}
+13885 = {	# b_aly_kyuyel
+	holding = none
+}
+13886 = {	# b_xatingnaax
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13887 = {	# b_nalimsk
+	holding = none
+}
+13888 = {	# b_dyryn_ebe
+	holding = none
+}
+13889 = {	# b_kal_gatana
+	holding = none
+}
+13890 = {	# b_sylgy_ytar
+	holding = none
+}
+13891 = {	# b_ulakh
+	holding = none
+}
+13892 = {	# b_ebeex
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13893 = {	# b_olooko_kuol
+	holding = none
+}
+13894 = {	# b_ynakh
+	holding = none
+}
+13895 = {	# b_succun
+	holding = none
+}
+13896 = {	# b_kholongsolokh
+	holding = none
+}
+13897 = {	# b_sybaatayy
+	holding = none
+}
+13898 = {	# b_suoyungu
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13899 = {	# b_ocuogun
+	holding = none
+}
+13900 = {	# b_khargytyr
+	holding = none
+}
+13901 = {	# b_kurung_yuryakh
+	holding = none
+}
+13902 = {	# b_suturuoxa
+	holding = none
+}
+13903 = {	# b_tuyandina
+	holding = none
+}
+13904 = {	# b_khachimcher
+	holding = none
+}
+13905 = {	# b_soyangi_trail
+	holding = none
+}
+13906 = {	# b_shestakova
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13907 = {	# b_kien_kuol
+	holding = none
+}
+13908 = {	# b_abyy
+	holding = none
+}
+13909 = {	# b_esteriktyaax
+	holding = none
+}
+13910 = {	# b_syagannaax
+	holding = none
+}
+13911 = {	# b_kebergene
+	holding = none
+}
+13912 = {	# b_solomoydokh
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13913 = {	# b_nagaradalaax
+	holding = none
+}
+13914 = {	# b_kulun_olbut
+	holding = none
+}
+13915 = {	# b_cibagalaax
+	holding = none
+}
+13916 = {	# b_soboloox
+	holding = none
+}
+13917 = {	# b_orgulaax_trail
+	holding = none
+}
+13918 = {	# b_tala_kyuyel
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13919 = {	# b_ziryanka
+	holding = none
+}
+13920 = {	# b_utaya
+	holding = none
+}
+13921 = {	# b_ugolney
+	holding = none
+}
+13922 = {	# b_nelemney
+	holding = none
+}
+13923 = {	# b_glukharinyi
+	holding = none
+}
+13924 = {	# b_kolyma_trail
+	holding = none
+}
+13925 = {	# b_burkand_ya
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13926 = {	# b_kontrand_ya
+	holding = none
+}
+13927 = {	# b_delyankir
+	holding = none
+}
+13928 = {	# b_artyk
+	holding = none
+}
+13929 = {	# b_pobeda
+	holding = none
+}
+13930 = {	# b_kulu
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13931 = {	# b_tokichan
+	holding = none
+}
+13932 = {	# b_orotuk
+	holding = none
+}
+13933 = {	# b_kadykchan
+	holding = none
+}
+13934 = {	# b_neksikan
+	holding = none
+}
+13935 = {	# b_burkhaia
+	holding = none
+}
+13936 = {	# b_iagodnoie
+	holding = none
+}
+13937 = {	# b_tala
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13938 = {	# b_kupka
+	holding = none
+}
+13939 = {	# b_myakit
+	holding = none
+}
+13940 = {	# b_debin
+	holding = none
+}
+13941 = {	# b_orotukan
+	holding = none
+}
+13942 = {	# b_buiunda
+	holding = none
+}
+13943 = {	# b_seymchan
+	holding = none
+}
+13944 = {	# b_takhtoyamsk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13945 = {	# b_brokhovo
+	holding = none
+}
+13946 = {	# b_yamsk
+	holding = none
+}
+13947 = {	# b_atargan
+	holding = none
+}
+13948 = {	# b_magadan
+	holding = none
+}
+13949 = {	# b_palatka
+	holding = none
+}
+13950 = {	# b_tauisk
+	holding = none
+}
+13951 = {	# b_madaun
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13952 = {	# b_atka
+	holding = none
+}
+13953 = {	# b_bakhapcha
+	holding = none
+}
+13954 = {	# b_chalbukhan
+	holding = none
+}
+13955 = {	# b_omchug
+	holding = none
+}
+13956 = {	# b_omchak
+	holding = none
+}
+13957 = {	# b_moi_urusta
+	holding = none
+}
+13958 = {	# b_tenut
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13959 = {	# b_oimiakon
+	holding = none
+}
+13960 = {	# b_kuydusun
+	holding = none
+}
+13961 = {	# b_agayakan
+	holding = none
+}
+13962 = {	# b_ketanda
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13963 = {	# b_ogonok
+	holding = none
+}
+13964 = {	# b_yugorenok
+	holding = none
+}
+13965 = {	# b_ust_ynykchan
+	holding = none
+}
+13966 = {	# b_eldikan
+	holding = none
+}
+13967 = {	# b_tumul
+	holding = none
+}
+13968 = {	# b_ushki
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13969 = {	# b_okam
+	holding = none
+}
+13970 = {	# b_ul_ya
+	holding = none
+}
+13971 = {	# b_arka
+	holding = none
+}
+13972 = {	# b_enken
+	holding = none
+}
+13973 = {	# b_ayan
+	holding = none
+}
+13974 = {	# b_aimchan
+	holding = none
+}
+13975 = {	# b_avlayakan
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13976 = {	# b_tul_kichan
+	holding = none
+}
+13977 = {	# b_maya
+	holding = none
+}
+13978 = {	# b_zolotiinka
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13979 = {	# b_iyengra
+	holding = none
+}
+13980 = {	# b_neriungri
+	holding = none
+}
+13981 = {	# b_neluki
+	holding = none
+}
+13982 = {	# b_nimnyr
+	holding = none
+}
+13983 = {	# b_aldan
+	holding = none
+}
+13984 = {	# b_tommot
+	holding = none
+}
+13985 = {	# b_tupik
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13986 = {	# b_gulya
+	holding = none
+}
+13987 = {	# b_larba
+	holding = none
+}
+13988 = {	# b_chilchi
+	holding = none
+}
+13989 = {	# b_yuktali
+	holding = none
+}
+13990 = {	# b_tas_yuryakh
+	holding = none
+}
+13991 = {	# b_kundy
+	holding = none
+}
+13992 = {	# b_torgo
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13993 = {	# b_dikimdya
+	holding = none
+}
+13994 = {	# b_tyanya
+	holding = none
+}
+13995 = {	# b_amedichi
+	holding = none
+}
+13996 = {	# b_yukhta
+	holding = none
+}
+13997 = {	# b_kuranakh
+	holding = none
+}
+13998 = {	# b_kyakhtinskii
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+13999 = {	# b_irakinda
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14000 = {	# b_kuanda
+	holding = none
+}
+14001 = {	# b_amalyk
+	holding = none
+}
+14002 = {	# b_ikab_ya
+	holding = none
+}
+14003 = {	# b_khani
+	holding = none
+}
+14004 = {	# b_katugino
+	holding = none
+}
+14005 = {	# b_yeremeyevka
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14006 = {	# b_uch_barchik
+	holding = none
+}
+14007 = {	# b_chara
+	holding = none
+}
+14008 = {	# b_bul_bukhta
+	holding = none
+}
+14009 = {	# b_balaganakh
+	holding = none
+}
+14010 = {	# b_molvo
+	holding = none
+}
+14011 = {	# b_teply_klyuch
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14012 = {	# b_khandyga
+	holding = none
+}
+14013 = {	# b_zhebariki_khaya
+	holding = none
+}
+14014 = {	# b_chymnaii
+	holding = none
+}
+14015 = {	# b_kharbalakh
+	holding = none
+}
+14016 = {	# b_khanda
+	holding = none
+}
+14017 = {	# b_nuotara
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14018 = {	# b_myndagai
+	holding = none
+}
+14019 = {	# b_abaga
+	holding = none
+}
+14020 = {	# b_amga
+	holding = none
+}
+14021 = {	# b_uchele
+	holding = none
+}
+14022 = {	# b_darkylakh
+	holding = none
+}
+14023 = {	# b_bulun
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14024 = {	# b_uolba
+	holding = none
+}
+14025 = {	# b_dakky
+	holding = none
+}
+14026 = {	# b_cherkekh
+	holding = none
+}
+14027 = {	# b_churapcha
+	holding = none
+}
+14028 = {	# b_uorga
+	holding = none
+}
+14029 = {	# b_us_kyuyol
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14030 = {	# b_byanye
+	holding = none
+}
+14031 = {	# b_byadi
+	holding = none
+}
+14032 = {	# b_chiryapchi
+	holding = none
+}
+14033 = {	# b_tomtor
+	holding = none
+}
+14034 = {	# b_mayya
+	holding = none
+}
+14035 = {	# b_tabaga
+	holding = none
+}
+14036 = {	# b_ugoyan
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14037 = {	# b_ukulan
+	holding = none
+}
+14038 = {	# b_verkhnyaya
+	holding = none
+}
+14039 = {	# b_tegyulte
+	holding = none
+}
+14040 = {	# b_onnyos
+	holding = none
+}
+14041 = {	# b_uluu
+	holding = none
+}
+14042 = {	# b_borulakh
+	holding = none
+}
+14043 = {	# b_nel_kan
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14044 = {	# b_tsipanda
+	holding = none
+}
+14045 = {	# b_aim_maia
+	holding = none
+}
+14046 = {	# b_ust_yudoma
+	holding = none
+}
+14047 = {	# b_ust_mil
+	holding = none
+}
+14048 = {	# b_ust_maia
+	holding = none
+}
+14049 = {	# b_khatas
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14050 = {	# b_maymaga
+	holding = none
+}
+14051 = {	# b_kysyl_syr
+	holding = none
+}
+14052 = {	# b_ulu_sysy
+	holding = none
+}
+14053 = {	# b_magan
+	holding = none
+}
+14054 = {	# b_zhatai
+	holding = none
+}
+14055 = {	# b_sitte
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14056 = {	# b_salban
+	holding = none
+}
+14057 = {	# b_byas_kyuyol
+	holding = none
+}
+14058 = {	# b_kobyai
+	holding = none
+}
+14059 = {	# b_argas
+	holding = none
+}
+14060 = {	# b_chagda
+	holding = none
+}
+14061 = {	# b_sortol
+	holding = none
+}
+14062 = {	# b_ulakhan_kyuyol
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14063 = {	# b_tyaia
+	holding = none
+}
+14064 = {	# b_khatyryk_komo
+	holding = none
+}
+14065 = {	# b_mastakh
+	holding = none
+}
+14066 = {	# b_chay
+	holding = none
+}
+14067 = {	# b_khampa
+	holding = none
+}
+14068 = {	# b_terbyas
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14069 = {	# b_kyubyainde
+	holding = none
+}
+14070 = {	# b_uhun
+	holding = none
+}
+14071 = {	# b_kyulekyan
+	holding = none
+}
+14072 = {	# b_dippa
+	holding = none
+}
+14073 = {	# b_seyat
+	holding = none
+}
+14074 = {	# b_balagachchy
+	holding = none
+}
+14075 = {	# b_lyokyochyon
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14076 = {	# b_sydybyl
+	holding = none
+}
+14077 = {	# b_vilyuy
+	holding = none
+}
+14078 = {	# b_khoro
+	holding = none
+}
+14079 = {	# b_orosu
+	holding = none
+}
+14080 = {	# b_orgyot
+	holding = none
+}
+14081 = {	# b_byrakan
+	holding = none
+}
+14082 = {	# b_nuochakha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14083 = {	# b_tit_ebya
+	holding = none
+}
+14084 = {	# b_tyokhtyur
+	holding = none
+}
+14085 = {	# b_charang
+	holding = none
+}
+14086 = {	# b_kenkeme
+	holding = none
+}
+14087 = {	# b_ulakhan_an
+	holding = none
+}
+14088 = {	# b_toyon_ary
+	holding = none
+}
+14089 = {	# b_tit_ary
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14090 = {	# b_yedey
+	holding = none
+}
+14091 = {	# b_ebya
+	holding = none
+}
+14092 = {	# b_yert
+	holding = none
+}
+14093 = {	# b_tongulakh
+	holding = none
+}
+14094 = {	# b_berdigestyakh
+	holding = none
+}
+14095 = {	# b_buotama
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14096 = {	# b_talalakh
+	holding = none
+}
+14097 = {	# b_tuolba
+	holding = none
+}
+14098 = {	# b_tuorbchany
+	holding = none
+}
+14099 = {	# b_olekma
+	holding = none
+}
+14100 = {	# b_kudu_kyuyol
+	holding = none
+}
+14101 = {	# b_balagannakh
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14102 = {	# b_marxa
+	holding = none
+}
+14103 = {	# b_sanyyakhtakh
+	holding = none
+}
+14104 = {	# b_malykhan
+	holding = none
+}
+14105 = {	# b_tuobuya
+	holding = none
+}
+14106 = {	# b_mekimbya
+	holding = none
+}
+14107 = {	# b_keyikte
+	holding = none
+}
+14108 = {	# b_alii
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14109 = {	# b_kustur
+	holding = none
+}
+14110 = {	# b_sakkyryr
+	holding = none
+}
+14111 = {	# b_tenki
+	holding = none
+}
+14112 = {	# b_machakh
+	holding = none
+}
+14113 = {	# b_zhargalakh
+	holding = none
+}
+14114 = {	# b_dulgalakh
+	holding = none
+}
+14115 = {	# b_dulgalaax_trail
+	holding = none
+}
+14116 = {	# b_bala
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14117 = {	# b_sysy_meyite
+	holding = none
+}
+14118 = {	# b_sartang
+	holding = none
+}
+14119 = {	# b_barylas
+	holding = none
+}
+14120 = {	# b_echiy
+	holding = none
+}
+14121 = {	# b_suordakh
+	holding = none
+}
+14122 = {	# b_nyuele
+	holding = none
+}
+14123 = {	# b_topolinoe
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14124 = {	# b_kyulyunken
+	holding = none
+}
+14125 = {	# b_nalyachchyya
+	holding = none
+}
+14126 = {	# b_nelgese
+	holding = none
+}
+14127 = {	# b_sentachan
+	holding = none
+}
+14128 = {	# b_derbeke
+	holding = none
+}
+14129 = {	# b_chyliga
+	holding = none
+}
+14130 = {	# b_ust_charky
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14131 = {	# b_tokuma
+	holding = none
+}
+14132 = {	# b_boronuk
+	holding = none
+}
+14133 = {	# b_yuttyakh
+	holding = none
+}
+14134 = {	# b_batagai
+	holding = none
+}
+14135 = {	# b_taala
+	holding = none
+}
+14136 = {	# b_cheriumche
+	holding = none
+}
+14137 = {	# b_udamik
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14138 = {	# b_tompo
+	holding = none
+}
+14139 = {	# b_menkyule
+	holding = none
+}
+14140 = {	# b_uyana
+	holding = none
+}
+14141 = {	# b_barayy
+	holding = none
+}
+14142 = {	# b_tukulan
+	holding = none
+}
+14143 = {	# b_uolbut
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14144 = {	# b_zharkhan
+	holding = none
+}
+14145 = {	# b_daban
+	holding = none
+}
+14146 = {	# b_tegen
+	holding = none
+}
+14147 = {	# b_yunkyur
+	holding = none
+}
+14148 = {	# b_kysyl_yuryuyya
+	holding = none
+}
+14149 = {	# b_tonguo
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14150 = {	# b_alagadyan
+	holding = none
+}
+14151 = {	# b_chayygda
+	holding = none
+}
+14152 = {	# b_kyundyade
+	holding = none
+}
+14153 = {	# b_arangastakh
+	holding = none
+}
+14154 = {	# b_kempendyai
+	holding = none
+}
+14155 = {	# b_namana
+	holding = none
+}
+14156 = {	# b_niurba
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14157 = {	# b_kiyeng_yuryakh
+	holding = none
+}
+14158 = {	# b_ynakhsyt
+	holding = none
+}
+14159 = {	# b_sayylyk
+	holding = none
+}
+14160 = {	# b_byuteydyakh
+	holding = none
+}
+14161 = {	# b_bagadya
+	holding = none
+}
+14162 = {	# b_vilyuychan
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14163 = {	# b_sergelyakh
+	holding = none
+}
+14164 = {	# b_tuoydakh
+	holding = none
+}
+14165 = {	# b_suntar
+	holding = none
+}
+14166 = {	# b_krestyakh
+	holding = none
+}
+14167 = {	# b_oyusut
+	holding = none
+}
+14168 = {	# b_elgyai
+	holding = none
+}
+14169 = {	# b_ygyatta
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14170 = {	# b_bysyttakh
+	holding = none
+}
+14171 = {	# b_khati
+	holding = none
+}
+14172 = {	# b_yerkyutey
+	holding = none
+}
+14173 = {	# b_iyesyak
+	holding = none
+}
+14174 = {	# b_khannya
+	holding = none
+}
+14175 = {	# b_orotko
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14176 = {	# b_ot_kyuyel
+	holding = none
+}
+14177 = {	# b_sokurdakh
+	holding = none
+}
+14178 = {	# b_tumat
+	holding = none
+}
+14179 = {	# b_tenkeli
+	holding = none
+}
+14180 = {	# b_chaydakh
+	holding = none
+}
+14181 = {	# b_buor_yuryakh
+	holding = none
+}
+14182 = {	# b_altaikha
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14183 = {	# b_oymyakon
+	holding = none
+}
+14184 = {	# b_berelekh
+	holding = none
+}
+14185 = {	# b_baky
+	holding = none
+}
+14186 = {	# b_uyandi
+	holding = none
+}
+14187 = {	# b_yrgychen
+	holding = none
+}
+14188 = {	# b_kurannakh
+	holding = none
+}
+14189 = {	# b_uyandina_trail
+	holding = none
+}
+14190 = {	# b_salylyk
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14191 = {	# b_selennyakh
+	holding = none
+}
+14192 = {	# b_nemkuchen
+	holding = none
+}
+14193 = {	# b_khabzhylakh
+	holding = none
+}
+14194 = {	# b_chondon
+	holding = none
+}
+14195 = {	# b_ukyulyakh
+	holding = none
+}
+14196 = {	# b_yarok
+	holding = none
+}
+14197 = {	# b_ol_de_trail
+	holding = none
+}
+14198 = {	# b_kuogastakh
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14199 = {	# b_kazachye
+	holding = none
+}
+14200 = {	# b_kular
+	holding = none
+}
+14201 = {	# b_ust_kuiga
+	holding = none
+}
+14202 = {	# b_spirka
+	holding = none
+}
+14203 = {	# b_kel_tegey
+	holding = none
+}
+14204 = {	# b_khayyr
+	holding = none
+}
+14205 = {	# b_bestyakh
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14206 = {	# b_bakhanay
+	holding = none
+}
+14207 = {	# b_jigansk
+	holding = none
+}
+14208 = {	# b_kystatyam
+	holding = none
+}
+14209 = {	# b_lena_trail1
+	holding = none
+}
+14210 = {	# b_lena_trail2
+	holding = none
+}
+14211 = {	# b_lena_trail3
+	holding = none
+}
+14212 = {	# b_tiksi
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14213 = {	# b_kengdey
+	holding = none
+}
+14214 = {	# b_chekurovka
+	holding = none
+}
+14215 = {	# b_kyusyur
+	holding = none
+}
+14216 = {	# b_siktyakh
+	holding = none
+}
+14217 = {	# b_molodo
+	holding = none
+}
+14218 = {	# b_zharzhan
+	holding = none
+}
+14219 = {	# b_olenyok
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14220 = {	# b_taymylyr
+	holding = none
+}
+14221 = {	# b_noyuo
+	holding = none
+}
+14222 = {	# b_sklad
+	holding = none
+}
+14223 = {	# b_kelimyar
+	holding = none
+}
+14224 = {	# b_khorbusuonka
+	holding = none
+}
+14225 = {	# b_reka_pur
+	holding = none
+}
+14226 = {	# b_uolya_trail
+	holding = none
+}
+14227 = {	# b_kele
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14228 = {	# b_arylakh
+	holding = none
+}
+14229 = {	# b_segyan_kyuyol
+	holding = none
+}
+14230 = {	# b_batamay
+	holding = none
+}
+14231 = {	# b_sangar
+	holding = none
+}
+14232 = {	# b_kuturga
+	holding = none
+}
+14233 = {	# b_omoloy
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
+}
+14234 = {	# b_dyagaryn
+	holding = none
+}
+14235 = {	# b_urasalakh
+	holding = none
+}
+14236 = {	# b_namy
+	holding = none
+}
+14237 = {	# b_tyul_gyar
+	holding = none
+}
+14238 = {	# b_kuolay
+	holding = none
+}
+14239 = {	# b_naiba
+	holding = none
+}

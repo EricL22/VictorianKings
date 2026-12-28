@@ -114,6 +114,12 @@ c_chupka = {
 		liege = 0
 	}
 }
+c_kita_chishima = {
+	1810.1.1 = {
+		holder = tribals
+		liege = 0
+	}
+}
 d_sum = {
 	1792.10.28 = {
 		holder = matsumae_10	# Akihiro

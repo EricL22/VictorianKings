@@ -28590,6 +28590,81 @@ e_russia = {	#Kievan Rus
 				}
 			}
 		}
+
+		# CHANGED: added
+		d_arkhangelsk = {
+			color = { 233 74 124 }
+			capital = c_kuloy
+			c_kuloy = {
+				color = { 10 172 7 }
+				b_kuloy = {
+					color = { 153 99 161 }
+					province = 13482
+				}
+				b_verkhnyaya_zolotitsa = {
+					color = { 204 217 176 }
+					province = 13483
+				}
+				b_koyda = {
+					color = { 0 173 1 }
+					province = 13484
+				}
+				b_pinega = {
+					color = { 0 232 16 }
+					province = 13485
+				}
+			}
+			c_mezen = {
+				color = { 11 15 250 }
+				b_okladnikova_sloboda = {
+					color = { 238 162 91 }
+					province = 13486
+				}
+				b_nes = {
+					color = { 170 175 46 }
+					province = 13487
+				}
+				b_khimzha = {
+					color = { 153 96 16 }
+					province = 13488
+				}
+				b_vizhas = {
+					color = { 85 190 86 }
+					province = 13489
+				}
+				b_oma = {
+					color = { 51 90 81 }
+					province = 13490
+				}
+				b_leshukonskoye = {
+					color = { 187 110 221 }
+					province = 13491
+				}
+			}
+			c_zavolochye = {
+				color = { 60 211 224 }
+				b_zanyukhcha = {
+					color = { 68 57 226 }
+					province = 13492
+				}
+				b_chakola = {
+					color = { 204 208 6 }
+					province = 13493
+				}
+				b_ust_chulasa = {
+					color = { 136 87 171 }
+					province = 13494
+				}
+				b_koptyuga = {
+					color = { 221 203 126 }
+					province = 13495
+				}
+				b_chirki = {
+					color = { 170 125 66 }
+					province = 13496
+				}
+			}
+		}
 	}
 }
 
@@ -30355,6 +30430,44 @@ e_volga-ural = {
 					province = 5472
 
 					color = { 56 82 88 }
+				}
+			}
+			# CHANGED: added
+			c_uren = {
+				color = { 235 200 158 }
+				b_SIB_vetluga = {
+					color = { 85 202 6 }
+					province = 13475
+				}
+			}
+			c_unzha = {
+				color = { 99 201 195 }
+				b_unzha = {
+					color = { 68 105 161 }
+					province = 13476
+				}
+				b_kologriv = {
+					color = { 238 102 21 }
+					province = 13477
+				}
+				b_SIB_manturovo = {
+					color = { 153 180 76 }
+					province = 13478
+				}
+				b_pyshchug = {
+					color = { 68 227 71 }
+					province = 13479
+				}
+			}
+			c_ystyug = {
+				color = { 79 238 116 }
+				b_nikolsk = {
+					color = { 238 162 146 }
+					province = 13480
+				}
+				b_kunozh = {
+					color = { 136 101 226 }
+					province = 13481
 				}
 			}
 		}
@@ -78627,6 +78740,31 @@ e_amur = {
 					}
 
 					color = { 11 6 88 }
+				}
+			}
+
+			# CHANGED: added
+			c_kita_chishima = {
+				color = { 40 90 105 }
+				b_uruppu = {
+					color = { 119 89 226 }
+					province = 13536
+				}
+				b_shimushiru = {
+					color = { 153 47 96 }
+					province = 13537
+				}
+				b_onnekotan = {
+					color = { 34 90 26 }
+					province = 13538
+				}
+				b_paramushiru = {
+					color = { 68 90 16 }
+					province = 13539
+				}
+				b_shumushu = {
+					color = { 238 89 6 }
+					province = 13540
 				}
 			}
 		}
