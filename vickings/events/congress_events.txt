@@ -216,11 +216,11 @@ congress_of_vienna.1 = {
 			base = 1
 			modifier = {
 				factor = 2
-				current_date > 1815.1.1
+				current_date > 1814.1.1
 			}
 			modifier = {
 				factor = 4
-				current_date > 1816.1.1
+				current_date > 1815.1.1
 			}
 		}
 	}
@@ -235,11 +235,11 @@ congress_of_vienna.1 = {
 			base = 1
 			modifier = {
 				factor = 3
-				current_date > 1815.1.1
+				current_date > 1814.1.1
 			}
 			modifier = {
 				factor = 9
-				current_date > 1816.1.1
+				current_date > 1815.1.1
 			}
 		}
 	}

@@ -1153,12 +1153,12 @@
 	holding = none
 }
 13811 = {	# b_milkovo
-	culture = russian
-	rite = slavic_rite
 	holding = castle_holding
 }
 13812 = {	# b_achava
-	holding = none
+	culture = russian
+	rite = slavic_rite
+	holding = castle_holding
 }
 13813 = {	# b_oktyabr_skii
 	holding = none
