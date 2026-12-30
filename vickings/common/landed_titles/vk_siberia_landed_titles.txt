@@ -23,7 +23,7 @@ k_japan = {
 	}
 }
 k_ural = {
-	color = { 243 50 198 }
+	color = { 143 50 98 }
 	capital = c_omutninsk
 	d_vyatka = {
 		color = { 182 151 48 }
@@ -440,7 +440,7 @@ k_upper_amur = {
 }
 k_yenisey = {
 	color = { 123 246 211 }
-	capital = c_ket
+	capital = c_konda
 	d_qashliq = {
 		color = { 112 108 245 }
 		capital = c_konda
@@ -535,25 +535,6 @@ k_yenisey = {
 #		color = { 181 252 16 }
 #		capital = c_ust_kut
 #	}
-	d_surgut = {
-		color = { 4 59 176 }
-		capital = c_surgut
-		c_surgut = {
-			color = { 66 190 81 }
-			b_SIB_surgut = {
-				color = { 187 51 46 }
-				province = 13604
-			}
-			b_megion = {
-				color = { 187 112 1 }
-				province = 13605
-			}
-			b_upper_ob = {
-				color = { 136 112 66 }
-				province = 13606
-			}
-		}
-	}
 	d_mangazeya = {
 		color = { 89 97 114 }
 		capital = c_mangazeya
@@ -561,151 +542,151 @@ k_yenisey = {
 			color = { 168 121 15 }
 			b_mangazeya = {
 				color = { 85 96 31 }
-				province = 13607
+				province = 13604
 			}
 			b_pur = {
 				color = { 187 220 31 }
-				province = 13608
+				province = 13605
 			}
 			b_yevoyakha = {
 				color = { 153 170 76 }
-				province = 13609
+				province = 13606
 			}
 		}
 		c_voikar = {
 			color = { 9 7 27 }
 			b_voikar = {
 				color = { 136 149 96 }
-				province = 13610
+				province = 13607
 			}
 			b_synya = {
 				color = { 136 163 56 }
-				province = 13611
+				province = 13608
 			}
 			b_shuryshkar = {
 				color = { 221 237 121 }
-				province = 13612
+				province = 13609
 			}
 		}
 		c_obdorsk = {
 			color = { 141 129 26 }
 			b_obdorsk = {
 				color = { 238 193 166 }
-				province = 13613
+				province = 13610
 			}
 			b_SIB_ob = {
 				color = { 153 171 46 }
-				province = 13614
+				province = 13611
 			}
 			b_shchuchya = {
 				color = { 187 212 31 }
-				province = 13615
+				province = 13612
 			}
 		}
 		c_kunovat = {
 			color = { 119 181 169 }
 			b_kunovat = {
 				color = { 204 219 156 }
-				province = 13616
+				province = 13613
 			}
 			b_zazhimchar = {
 				color = { 204 206 26 }
-				province = 13617
+				province = 13614
 			}
 			b_pitlyar = {
 				color = { 170 202 56 }
-				province = 13618
+				province = 13615
 			}
 			b_beryozovo = {
 				color = { 221 227 141 }
-				province = 13619
+				province = 13616
 			}
 		}
 		c_nadym = {
 			color = { 13 102 52 }
 			b_nadym = {
 				color = { 204 233 61 }
-				province = 13620
+				province = 13617
 			}
 			b_pravaya_khetta = {
 				color = { 153 162 116 }
-				province = 13621
+				province = 13618
 			}
 			b_levaya_khetta = {
 				color = { 170 198 61 }
-				province = 13622
+				province = 13619
 			}
 			b_nyurum_yegan = {
 				color = { 221 64 186 }
-				province = 13623
+				province = 13620
 			}
 		}
 		c_dudinka = {
 			color = { 174 124 8 }
 			b_dudinka = {
 				color = { 238 167 36 }
-				province = 13624
+				province = 13621
 			}
 			b_khantayskoye = {
 				color = { 136 51 46 }
-				province = 13625
+				province = 13622
 			}
 			b_turukhansk = {
 				color = { 238 49 41 }
-				province = 13626
+				province = 13623
 			}
 			b_messoyakha = {
 				color = { 204 57 51 }
-				province = 13627
+				province = 13624
 			}
 		}
 	}
 	d_tobolsk = {
-		color = { 106 227 243 }
+		color = { 54 76 111 }
 		capital = c_ket
 		c_ket = {
-			color = { 149 183 47 }
+			color = { 22 7 240 }
 			b_tegy_matty = {
 				color = { 221 61 41 }
-				province = 13628
+				province = 13625
 			}
 		}
 		c_komsa = {
 			color = { 234 120 186 }
 			b_komsa = {
 				color = { 204 150 146 }
-				province = 13629
+				province = 13626
 			}
 			b_siberia_bor = {
 				color = { 187 84 76 }
-				province = 13630
+				province = 13627
 			}
 			b_bakhtinsky = {
 				color = { 170 96 91 }
-				province = 13631
+				province = 13628
 			}
 			b_verkhneimbatsk = {
 				color = { 221 80 71 }
-				province = 13632
+				province = 13629
 			}
 			b_inbatskoye = {
 				color = { 187 51 31 }
-				province = 13633
+				province = 13630
 			}
 		}
 		c_yeniseysk = {
 			color = { 186 219 199 }
 			b_nazimovo = {
 				color = { 153 84 71 }
-				province = 13634
+				province = 13631
 			}
 			b_ust_ozernoye = {
 				color = { 85 63 61 }
-				province = 13635
+				province = 13632
 			}
 			b_selo_yartsevo = {
 				color = { 153 142 141 }
-				province = 13636
+				province = 13633
 			}
 		}
 	}
@@ -715,7 +696,7 @@ k_yenisey = {
 #	}
 #	d_bratsk = {
 #		color = { 108 48 18 }
-#		capital = c_bratsk
+#		capital = c_kezhma
 #	}
 	d_anabyr = {
 		color = { 170 247 32 }
@@ -724,240 +705,240 @@ k_yenisey = {
 			color = { 182 239 99 }
 			b_syuldyukar = {
 				color = { 170 98 86 }
-				province = 13649
+				province = 13646
 			}
 			b_kuchugunnur = {
 				color = { 0 110 251 }
-				province = 13650
+				province = 13647
 			}
 			b_delinde = {
 				color = { 34 100 91 }
-				province = 13651
+				province = 13648
 			}
 			b_batyr = {
 				color = { 153 232 31 }
-				province = 13652
+				province = 13649
 			}
 			b_olguydakh = {
 				color = { 170 223 181 }
-				province = 13653
+				province = 13650
 			}
 			b_syrgan = {
 				color = { 170 185 171 }
-				province = 13654
+				province = 13651
 			}
 			b_emyakhsin = {
 				color = { 51 164 201 }
-				province = 13655
+				province = 13652
 			}
 		}
 		c_aikhal = {
 			color = { 47 41 237 }
 			b_khakhsyk = {
 				color = { 102 59 236 }
-				province = 13656
+				province = 13653
 			}
 			b_alymdya = {
 				color = { 238 164 106 }
-				province = 13657
+				province = 13654
 			}
 			b_morkoka = {
 				color = { 85 141 101 }
-				province = 13658
+				province = 13655
 			}
 			b_tangkhay = {
 				color = { 187 233 106 }
-				province = 13659
+				province = 13656
 			}
 			b_ulakhan_vava = {
 				color = { 170 224 226 }
-				province = 13660
+				province = 13657
 			}
 			b_aikhal = {
 				color = { 0 166 191 }
-				province = 13661
+				province = 13658
 			}
 			b_udachny = {
 				color = { 153 166 146 }
-				province = 13662
+				province = 13659
 			}
 			b_kharyyalakh = {
 				color = { 68 211 141 }
-				province = 13663
+				province = 13660
 			}
 		}
 		c_anaabyr = {
 			color = { 23 163 17 }
 			b_zhilinda = {
 				color = { 204 108 26 }
-				province = 13664
+				province = 13661
 			}
 			b_ebelyakh = {
 				color = { 51 150 141 }
-				province = 13665
+				province = 13662
 			}
 			b_saskylakh = {
 				color = { 136 183 6 }
-				province = 13666
+				province = 13663
 			}
 			b_yunyung_khaya = {
 				color = { 119 75 221 }
-				province = 13667
+				province = 13664
 			}
 			b_anabar = {
 				color = { 119 166 136 }
-				province = 13668
+				province = 13665
 			}
 			b_uele = {
 				color = { 17 91 166 }
-				province = 13669
+				province = 13666
 			}
 			b_udya = {
 				color = { 170 220 231 }
-				province = 13670
+				province = 13667
 			}
 			b_puur_trail = {
 				color = { 238 150 166 }
-				province = 13671
+				province = 13668
 			}
 		}
 	}
 	d_katanga = {
-		color = { 85 192 245 }
-		capital = c_baykit
+		color = { 186 146 203 }
+		capital = c_yeruda
 		c_yeruda = {
 			color = { 47 249 236 }
 			b_kiya = {
 				color = { 34 215 106 }
-				province = 13672
+				province = 13669
 			}
 			b_yeruda = {
 				color = { 204 177 186 }
-				province = 13673
+				province = 13670
 			}
 			b_teya = {
 				color = { 85 172 66 }
-				province = 13674
+				province = 13671
 			}
 			b_tis_reka = {
 				color = { 34 125 51 }
-				province = 13675
+				province = 13672
 			}
 			b_sulomay = {
 				color = { 221 115 131 }
-				province = 13676
+				province = 13673
 			}
 			b_kuzmovka = {
 				color = { 153 138 176 }
-				province = 13677
+				province = 13674
 			}
 		}
 		c_vangash = {
 			color = { 24 156 146 }
 			b_vangash = {
 				color = { 17 206 86 }
-				province = 13678
+				province = 13675
 			}
 			b_enashimo = {
 				color = { 153 204 66 }
-				province = 13679
+				province = 13676
 			}
 			b_kardakan = {
 				color = { 187 217 131 }
-				province = 13680
+				province = 13677
 			}
 			b_vel_mo = {
 				color = { 85 49 56 }
-				province = 13681
+				province = 13678
 			}
 			b_bryanka = {
 				color = { 102 237 26 }
-				province = 13682
+				province = 13679
 			}
 		}
 		c_tokma = {
 			color = { 61 56 18 }
 			b_ika_nepa = {
 				color = { 221 53 11 }
-				province = 13683
+				province = 13680
 			}
 			b_bur_nepa = {
 				color = { 221 217 151 }
-				province = 13684
+				province = 13681
 			}
 			b_tokma = {
 				color = { 85 53 96 }
-				province = 13685
+				province = 13682
 			}
 			b_icheda = {
 				color = { 102 192 36 }
-				province = 13686
+				province = 13683
 			}
 			b_chambeta = {
 				color = { 221 172 81 }
-				province = 13687
+				province = 13684
 			}
 			b_sekili = {
 				color = { 170 86 36 }
-				province = 13688
+				province = 13685
 			}
 		}
 		c_chadobets = {
 			color = { 161 33 0 }
 			b_chemal = {
 				color = { 238 100 21 }
-				province = 13689
+				province = 13686
 			}
 			b_chadobets = {
 				color = { 153 172 161 }
-				province = 13690
+				province = 13687
 			}
 			b_tsentral = {
 				color = { 85 165 241 }
-				province = 13691
+				province = 13688
 			}
 			b_oskoba = {
 				color = { 187 149 31 }
-				province = 13692
+				province = 13689
 			}
 			b_irkineieva = {
 				color = { 85 112 51 }
-				province = 13693
+				province = 13690
 			}
 			b_tayga = {
 				color = { 221 230 26 }
-				province = 13694
+				province = 13691
 			}
 		}
 		c_baykit = {
 			color = { 42 62 25 }
 			b_belya = {
 				color = { 68 65 11 }
-				province = 13695
+				province = 13692
 			}
 			b_kamenka = {
 				color = { 221 68 146 }
-				province = 13696
+				province = 13693
 			}
 			b_kazhma = {
 				color = { 136 74 101 }
-				province = 13697
+				province = 13694
 			}
 			b_tokhomo = {
 				color = { 119 173 26 }
-				province = 13698
+				province = 13695
 			}
 			b_turama = {
 				color = { 204 232 241 }
-				province = 13699
+				province = 13696
 			}
 			b_baykit = {
 				color = { 153 62 121 }
-				province = 13700
+				province = 13697
 			}
 			b_poligus = {
 				color = { 34 183 231 }
-				province = 13701
+				province = 13698
 			}
 		}
 	}
@@ -968,139 +949,139 @@ k_yenisey = {
 			color = { 120 104 6 }
 			b_macha = {
 				color = { 34 153 71 }
-				province = 13702
+				province = 13699
 			}
 			b_tinnaya = {
 				color = { 102 79 196 }
-				province = 13703
+				province = 13700
 			}
 			b_patom = {
 				color = { 238 214 66 }
-				province = 13704
+				province = 13701
 			}
 			b_nyuya = {
 				color = { 136 150 116 }
-				province = 13705
+				province = 13702
 			}
 			b_lensk = {
 				color = { 102 146 231 }
-				province = 13706
+				province = 13703
 			}
 			b_chamcha = {
 				color = { 221 58 211 }
-				province = 13707
+				province = 13704
 			}
 			b_nakhara = {
 				color = { 119 141 96 }
-				province = 13708
+				province = 13705
 			}
 			b_khamra = {
 				color = { 0 229 161 }
-				province = 13709
+				province = 13706
 			}
 		}
 		c_SIB_vitim = {
 			color = { 249 136 118 }
 			b_witym = {
 				color = { 102 200 56 }
-				province = 13710
+				province = 13707
 			}
 			b_peledui = {
 				color = { 34 201 156 }
-				province = 13711
+				province = 13708
 			}
 			b_SIB_vitim = {
 				color = { 119 180 116 }
-				province = 13712
+				province = 13709
 			}
 			b_alysardakh = {
 				color = { 68 87 246 }
-				province = 13713
+				province = 13710
 			}
 			b_yukte = {
 				color = { 136 240 191 }
-				province = 13714
+				province = 13711
 			}
 		}
 		c_ichera = {
 			color = { 197 108 77 }
 			b_uel_tympychan = {
 				color = { 85 185 16 }
-				province = 13715
+				province = 13712
 			}
 			b_tupuchikan = {
 				color = { 119 77 221 }
-				province = 13716
+				province = 13713
 			}
 			b_dulis_ma = {
 				color = { 119 130 26 }
-				province = 13717
+				province = 13714
 			}
 			b_SIB_moshi = {
 				color = { 68 173 186 }
-				province = 13718
+				province = 13715
 			}
 			b_ichera = {
 				color = { 238 191 241 }
-				province = 13719
+				province = 13716
 			}
 		}
 		c_makarikha_procince = {
 			color = { 224 66 1 }
 			b_dyrashnichikha = {
 				color = { 51 121 81 }
-				province = 13720
+				province = 13717
 			}
 			b_makarikha = {
 				color = { 85 59 76 }
-				province = 13721
+				province = 13718
 			}
 			b_yerema = {
 				color = { 102 76 76 }
-				province = 13722
+				province = 13719
 			}
 			b_os_kino = {
 				color = { 85 106 51 }
-				province = 13723
+				province = 13720
 			}
 			b_chona_trail = {
 				color = { 221 74 171 }
-				province = 13724
+				province = 13721
 			}
 			b_markhaya_trail = {
 				color = { 102 187 1 }
-				province = 13725
+				province = 13722
 			}
 		}
 		c_irelyakh = {
 			color = { 229 155 140 }
 			b_irelyakh = {
 				color = { 51 108 76 }
-				province = 13726
+				province = 13723
 			}
 			b_zarya = {
 				color = { 221 216 206 }
-				province = 13727
+				province = 13724
 			}
 			b_tegelspit = {
 				color = { 170 70 66 }
-				province = 13728
+				province = 13725
 			}
 			b_dyunkun = {
 				color = { 0 221 101 }
-				province = 13729
+				province = 13726
 			}
 			b_ulegir = {
 				color = { 0 83 161 }
-				province = 13730
+				province = 13727
 			}
 			b_kuchaky = {
 				color = { 170 126 216 }
-				province = 13731
+				province = 13728
 			}
 			b_siyene = {
 				color = { 34 206 61 }
-				province = 13732
+				province = 13729
 			}
 		}
 	}
@@ -1111,92 +1092,192 @@ k_yenisey = {
 			color = { 197 234 8 }
 			b_khamakar = {
 				color = { 170 125 141 }
-				province = 13733
+				province = 13730
 			}
 			b_inarigda = {
 				color = { 238 96 76 }
-				province = 13734
+				province = 13731
 			}
 			b_yukta = {
 				color = { 221 213 146 }
-				province = 13735
+				province = 13732
 			}
 			b_ilimpeya = {
 				color = { 17 89 186 }
-				province = 13736
+				province = 13733
 			}
 			b_kudepyapka = {
 				color = { 68 218 21 }
-				province = 13737
+				province = 13734
 			}
 			b_ekonda = {
 				color = { 34 132 211 }
-				province = 13738
+				province = 13735
 			}
 			b_turu = {
 				color = { 221 168 131 }
-				province = 13739
+				province = 13736
 			}
 			b_tunguska_trail6 = {
 				color = { 34 193 201 }
-				province = 13740
+				province = 13737
 			}
 			b_tunguska_trail5 = {
 				color = { 34 96 96 }
-				province = 13741
+				province = 13738
 			}
 			b_vilyuy_trail = {
 				color = { 34 126 31 }
-				province = 13742
+				province = 13739
 			}
 		}
 		c_uchami = {
 			color = { 138 167 134 }
 			b_nidym = {
 				color = { 221 151 61 }
-				province = 13743
+				province = 13740
 			}
 			b_uchami = {
 				color = { 0 80 91 }
-				province = 13744
+				province = 13741
 			}
 			b_tutonchany = {
 				color = { 204 217 166 }
-				province = 13745
+				province = 13742
 			}
 			b_nimde = {
 				color = { 51 106 246 }
-				province = 13746
+				province = 13743
 			}
 			b_erachimo = {
 				color = { 85 145 51 }
-				province = 13747
+				province = 13744
 			}
 			b_tunguska_trail1 = {
 				color = { 85 195 186 }
-				province = 13748
+				province = 13745
 			}
 			b_tunguska_trail2 = {
 				color = { 102 64 91 }
-				province = 13749
+				province = 13746
 			}
 			b_tunguska_trail3 = {
 				color = { 170 124 6 }
-				province = 13750
+				province = 13747
 			}
 			b_tunguska_trail4 = {
 				color = { 187 183 11 }
-				province = 13751
+				province = 13748
 			}
 		}
 	}
 }
 e_east_siberia = {
-	color = { 92 24 64 }
+	color = { 63 24 149 }
 	capital = c_east_itelmen
 	k_kamchatka = {
 		color = { 177 216 235 }
 		capital = c_east_itelmen
+		d_kamchatka = {
+			color = { 4 124 164 }
+			capital = c_east_itelmen
+			c_east_itelmen = {
+				color = { 255 85 246 }
+				b_achava = {
+					color = { 238 52 106 }
+					province = 13749
+				}
+				b_milkovo = {
+					color = { 136 94 91 }
+					province = 13750
+				}
+				b_oktyabr_skii = {
+					color = { 102 51 26 }
+					province = 13751
+				}
+				b_pauzhetka = {
+					color = { 136 58 141 }
+					province = 13752
+				}
+				b_kamchatka_trail1 = {
+					color = { 170 119 181 }
+					province = 13753
+				}
+				b_kamchatka_trail2 = {
+					color = { 187 82 141 }
+					province = 13754
+				}
+			}
+			c_south_alyutor = {
+				color = { 111 33 84 }
+				b_palana = {
+					color = { 204 227 56 }
+					province = 13755
+				}
+				b_voyampolka = {
+					color = { 187 196 36 }
+					province = 13756
+				}
+				b_tigil = {
+					color = { 204 122 41 }
+					province = 13757
+				}
+				b_sedanka = {
+					color = { 187 74 151 }
+					province = 13758
+				}
+				b_kovran = {
+					color = { 187 148 221 }
+					province = 13759
+				}
+			}
+			c_north_itelmen = {
+				color = { 0 201 10 }
+				b_uka_town = {
+					color = { 221 144 171 }
+					province = 13760
+				}
+				b_shiveluch = {
+					color = { 170 96 16 }
+					province = 13761
+				}
+				b_klyuchi = {
+					color = { 136 79 31 }
+					province = 13762
+				}
+				b_kamchatsk = {
+					color = { 170 90 131 }
+					province = 13763
+				}
+				b_malka = {
+					color = { 102 63 26 }
+					province = 13764
+				}
+			}
+			c_west_itelmen = {
+				color = { 150 83 64 }
+				b_kozyrevsk = {
+					color = { 187 55 26 }
+					province = 13765
+				}
+				b_krutogorovskiy = {
+					color = { 153 147 26 }
+					province = 13766
+				}
+				b_sobolevo = {
+					color = { 153 73 226 }
+					province = 13767
+				}
+				b_kirovskiy = {
+					color = { 170 93 151 }
+					province = 13768
+				}
+				b_khayryuzovo = {
+					color = { 119 106 71 }
+					province = 13769
+				}
+			}
+		}
 		d_chukchee = {
 			color = { 82 148 188 }
 			capital = c_north_onmilin
@@ -1204,66 +1285,66 @@ e_east_siberia = {
 				color = { 69 171 227 }
 				b_valkall_an = {
 					color = { 204 67 196 }
-					province = 13752
+					province = 13770
 				}
 				b_rykuul = {
 					color = { 221 197 171 }
-					province = 13753
+					province = 13771
 				}
 				b_ugolnye = {
 					color = { 221 56 166 }
-					province = 13754
+					province = 13772
 				}
 				b_nyerpicha = {
 					color = { 170 187 176 }
-					province = 13755
+					province = 13773
 				}
 				b_konchalyt = {
 					color = { 204 67 26 }
-					province = 13756
+					province = 13774
 				}
 				b_gytgomkyvamm = {
 					color = { 187 100 51 }
-					province = 13757
+					province = 13775
 				}
 				b_tadlyeoan = {
 					color = { 170 162 126 }
-					province = 13758
+					province = 13776
 				}
 				b_unazigmit = {
 					color = { 170 52 121 }
-					province = 13759
+					province = 13777
 				}
 			}
 			c_south_onmilin = {
 				color = { 149 21 223 }
 				b_anadyr_trail = {
 					color = { 187 105 186 }
-					province = 13760
+					province = 13778
 				}
 				b_krasnyano = {
 					color = { 187 126 251 }
-					province = 13761
+					province = 13779
 				}
 				b_tavayveem = {
 					color = { 238 203 231 }
-					province = 13762
+					province = 13780
 				}
 				b_v_enyn = {
 					color = { 153 94 111 }
-					province = 13763
+					province = 13781
 				}
 				b_tumanskaya = {
 					color = { 238 109 186 }
-					province = 13764
+					province = 13782
 				}
 				b_y_lkytveem = {
 					color = { 221 183 236 }
-					province = 13765
+					province = 13783
 				}
 				b_gacgatagyn = {
 					color = { 187 163 11 }
-					province = 13766
+					province = 13784
 				}
 			}
 		}
@@ -1274,254 +1355,154 @@ e_east_siberia = {
 				color = { 159 242 126 }
 				b_mejnypilgyn = {
 					color = { 119 53 91 }
-					province = 13767
+					province = 13785
 				}
 				b_vatyrkan = {
 					color = { 153 101 196 }
-					province = 13768
+					province = 13786
 				}
 				b_vukvylgayat = {
 					color = { 204 206 236 }
-					province = 13769
+					province = 13787
 				}
 				b_machevna = {
 					color = { 136 125 81 }
-					province = 13770
+					province = 13788
 				}
 				b_tyulene = {
 					color = { 204 109 106 }
-					province = 13771
+					province = 13789
 				}
 			}
 			c_east_koryak = {
 				color = { 159 109 67 }
 				b_achaivayam = {
 					color = { 102 67 11 }
-					province = 13772
+					province = 13790
 				}
 				b_apuka = {
 					color = { 204 174 161 }
-					province = 13773
+					province = 13791
 				}
 				b_pakhachi = {
 					color = { 204 114 246 }
-					province = 13774
+					province = 13792
 				}
 				b_khalino = {
 					color = { 221 85 161 }
-					province = 13775
+					province = 13793
 				}
 				b_tilichiki = {
 					color = { 221 151 96 }
-					province = 13776
+					province = 13794
 				}
 			}
 			c_west_koryak = {
 				color = { 117 144 226 }
 				b_talovka = {
 					color = { 221 176 171 }
-					province = 13777
+					province = 13795
 				}
 				b_manily = {
 					color = { 85 92 91 }
-					province = 13778
+					province = 13796
 				}
 				b_kamenskoie = {
 					color = { 238 171 196 }
-					province = 13779
+					province = 13797
 				}
 				b_oklan = {
 					color = { 238 178 66 }
-					province = 13780
+					province = 13798
 				}
 				b_paren = {
 					color = { 136 124 16 }
-					province = 13781
+					province = 13799
 				}
 				b_gizhiga = {
 					color = { 238 226 211 }
-					province = 13782
+					province = 13800
 				}
 			}
 			c_north_alyutor = {
 				color = { 218 140 136 }
 				b_skrytaya = {
 					color = { 204 136 166 }
-					province = 13783
+					province = 13801
 				}
 				b_kichiga = {
 					color = { 238 123 161 }
-					province = 13784
+					province = 13802
 				}
 				b_karaga = {
 					color = { 136 134 16 }
-					province = 13785
+					province = 13803
 				}
 				b_ivashka = {
 					color = { 238 71 1 }
-					province = 13786
+					province = 13804
 				}
 				b_karagin = {
 					color = { 238 168 111 }
-					province = 13787
+					province = 13805
 				}
 			}
 			c_central_alyutor = {
 				color = { 206 64 15 }
 				b_kuyul = {
 					color = { 204 114 226 }
-					province = 13788
+					province = 13806
 				}
 				b_parapolsky = {
 					color = { 204 193 171 }
-					province = 13789
+					province = 13807
 				}
 				b_rekinniki = {
 					color = { 204 122 221 }
-					province = 13790
+					province = 13808
 				}
 				b_podkagernoye = {
 					color = { 221 138 231 }
-					province = 13791
+					province = 13809
 				}
 				b_lesnaya = {
 					color = { 170 100 246 }
-					province = 13792
+					province = 13810
 				}
 			}
 			c_anauls = {
 				color = { 237 69 99 }
 				b_kuukucyn = {
 					color = { 238 119 91 }
-					province = 13793
+					province = 13811
 				}
 				b_keelivtyn = {
 					color = { 221 71 31 }
-					province = 13794
+					province = 13812
 				}
 				b_otrozhny = {
 					color = { 221 86 111 }
-					province = 13795
+					province = 13813
 				}
 				b_kagyrgyn = {
 					color = { 221 53 56 }
-					province = 13796
+					province = 13814
 				}
 				b_ujvyn = {
 					color = { 221 115 96 }
-					province = 13797
+					province = 13815
 				}
 				b_yeropol = {
 					color = { 221 221 136 }
-					province = 13798
+					province = 13816
 				}
 				b_yeropol_river = {
 					color = { 221 99 156 }
-					province = 13799
+					province = 13817
 				}
 				b_anadyr_river = {
 					color = { 187 92 106 }
-					province = 13800
-				}
-			}
-		}
-		d_kamchatka = {
-			color = { 4 124 164 }
-			capital = c_south_alyutor
-			c_south_alyutor = {
-				color = { 111 33 84 }
-				b_palana = {
-					color = { 204 227 56 }
-					province = 13801
-				}
-				b_voyampolka = {
-					color = { 187 196 36 }
-					province = 13802
-				}
-				b_tigil = {
-					color = { 204 122 41 }
-					province = 13803
-				}
-				b_sedanka = {
-					color = { 187 74 151 }
-					province = 13804
-				}
-				b_kovran = {
-					color = { 187 148 221 }
-					province = 13805
-				}
-			}
-			c_north_itelmen = {
-				color = { 0 201 10 }
-				b_uka_town = {
-					color = { 221 144 171 }
-					province = 13806
-				}
-				b_shiveluch = {
-					color = { 170 96 16 }
-					province = 13807
-				}
-				b_klyuchi = {
-					color = { 136 79 31 }
-					province = 13808
-				}
-				b_kamchatsk = {
-					color = { 170 90 131 }
-					province = 13809
-				}
-				b_malka = {
-					color = { 102 63 26 }
-					province = 13810
-				}
-			}
-			c_east_itelmen = {
-				color = { 255 85 246 }
-				b_achava = {
-					color = { 238 52 106 }
-					province = 13812
-				}
-				b_milkovo = {
-					color = { 136 94 91 }
-					province = 13811
-				}
-				b_oktyabr_skii = {
-					color = { 102 51 26 }
-					province = 13813
-				}
-				b_pauzhetka = {
-					color = { 136 58 141 }
-					province = 13814
-				}
-				b_kamchatka_trail1 = {
-					color = { 170 119 181 }
-					province = 13815
-				}
-				b_kamchatka_trail2 = {
-					color = { 187 82 141 }
-					province = 13816
-				}
-			}
-			c_west_itelmen = {
-				color = { 150 83 64 }
-				b_kozyrevsk = {
-					color = { 187 55 26 }
-					province = 13817
-				}
-				b_krutogorovskiy = {
-					color = { 153 147 26 }
 					province = 13818
-				}
-				b_sobolevo = {
-					color = { 153 73 226 }
-					province = 13819
-				}
-				b_kirovskiy = {
-					color = { 170 93 151 }
-					province = 13820
-				}
-				b_khayryuzovo = {
-					color = { 119 106 71 }
-					province = 13821
 				}
 			}
 		}
@@ -1532,92 +1513,92 @@ e_east_siberia = {
 				color = { 176 173 59 }
 				b_chirovoye = {
 					color = { 153 119 171 }
-					province = 13822
+					province = 13819
 				}
 				b_vulvyveyem = {
 					color = { 119 66 86 }
-					province = 13823
+					province = 13820
 				}
 				b_ekityki = {
 					color = { 85 47 106 }
-					province = 13824
+					province = 13821
 				}
 				b_palyavaam = {
 					color = { 204 177 26 }
-					province = 13825
+					province = 13822
 				}
 				b_ichuveem = {
 					color = { 187 135 36 }
-					province = 13826
+					province = 13823
 				}
 			}
 			c_coastal_chuvan = {
 				color = { 230 8 59 }
 				b_peekin = {
 					color = { 153 170 161 }
-					province = 13827
+					province = 13824
 				}
 				b_yanranay = {
 					color = { 170 60 96 }
-					province = 13828
+					province = 13825
 				}
 				b_apapelgino = {
 					color = { 221 113 201 }
-					province = 13829
+					province = 13826
 				}
 				b_valkumey = {
 					color = { 170 93 236 }
-					province = 13830
+					province = 13827
 				}
 				b_rytkuchi = {
 					color = { 238 229 76 }
-					province = 13831
+					province = 13828
 				}
 			}
 			c_south_chuvan = {
 				color = { 226 16 245 }
 				b_chaun = {
 					color = { 187 148 136 }
-					province = 13832
+					province = 13829
 				}
 				b_chuvan1 = {
 					color = { 221 121 96 }
-					province = 13833
+					province = 13830
 				}
 				b_elgygytgyn = {
 					color = { 204 178 101 }
-					province = 13834
+					province = 13831
 				}
 				b_chuvan2 = {
 					color = { 204 135 46 }
-					province = 13835
+					province = 13832
 				}
 				b_chuvan3 = {
 					color = { 153 93 236 }
-					province = 13836
+					province = 13833
 				}
 				b_anjuj_river = {
 					color = { 238 135 46 }
-					province = 13841
+					province = 13834
 				}
 			}
 			c_east_omok = {
 				color = { 204 197 22 }
 				b_nutel_gyrgym = {
 					color = { 187 177 176 }
-					province = 13837
+					province = 13835
 				}
 				b_pucheveyem = {
 					color = { 119 110 26 }
-					province = 13838
+					province = 13836
 				}
 				b_raucha = {
 					color = { 238 229 66 }
-					province = 13839
+					province = 13837
 				}
 				b_lelyuveyem = {
 					color = { 238 182 146 }
-					province = 13840
+					province = 13838
 				}
 			}
 		}
@@ -1628,112 +1609,112 @@ e_east_siberia = {
 				color = { 204 213 85 }
 				b_ypalgyn = {
 					color = { 221 167 206 }
-					province = 13842
+					province = 13839
 				}
 				b_vstrechny = {
 					color = { 170 63 246 }
-					province = 13843
+					province = 13840
 				}
 				b_keperveem = {
 					color = { 204 82 96 }
-					province = 13844
+					province = 13841
 				}
 				b_orlovka = {
 					color = { 238 171 251 }
-					province = 13845
+					province = 13842
 				}
 				b_aliskerovo = {
 					color = { 136 57 231 }
-					province = 13846
+					province = 13843
 				}
 				b_ilirnej = {
 					color = { 187 90 76 }
-					province = 13847
+					province = 13844
 				}
 			}
 			c_west_omok = {
 				color = { 193 249 79 }
 				b_anyuysk = {
 					color = { 85 57 21 }
-					province = 13848
+					province = 13845
 				}
 				b_dve_viski = {
 					color = { 238 200 36 }
-					province = 13849
+					province = 13846
 				}
 				b_cerskey = {
 					color = { 136 87 156 }
-					province = 13850
+					province = 13847
 				}
 				b_ambarchik = {
 					color = { 119 75 191 }
-					province = 13851
+					province = 13848
 				}
 				b_mikhalkino = {
 					color = { 153 127 136 }
-					province = 13852
+					province = 13849
 				}
 				b_nizhnekolymsk = {
 					color = { 221 143 21 }
-					province = 13853
+					province = 13850
 				}
 			}
 			c_north_kolyma = {
 				color = { 156 152 99 }
 				b_yermolovo = {
 					color = { 238 166 161 }
-					province = 13854
+					province = 13851
 				}
 				b_timkino = {
 					color = { 238 118 226 }
-					province = 13855
+					province = 13852
 				}
 				b_kolymskoie = {
 					color = { 68 57 76 }
-					province = 13856
+					province = 13853
 				}
 				b_omoloon = {
 					color = { 153 75 206 }
-					province = 13857
+					province = 13854
 				}
 				b_achaka = {
 					color = { 170 147 41 }
-					province = 13858
+					province = 13855
 				}
 				b_xalima = {
 					color = { 187 183 181 }
-					province = 13859
+					province = 13856
 				}
 				b_kolyma_river = {
 					color = { 187 117 126 }
-					province = 13860
+					province = 13857
 				}
 			}
 			c_south_kolyma = {
 				color = { 201 27 235 }
 				b_shabash = {
 					color = { 238 170 81 }
-					province = 13861
+					province = 13858
 				}
 				b_berezovka = {
 					color = { 204 221 116 }
-					province = 13862
+					province = 13859
 				}
 				b_lobuya = {
 					color = { 238 101 191 }
-					province = 13863
+					province = 13860
 				}
 				b_srednekolymsk = {
 					color = { 238 78 91 }
-					province = 13864
+					province = 13861
 				}
 				b_sededema = {
 					color = { 221 79 241 }
-					province = 13865
+					province = 13862
 				}
 				b_urodan = {
 					color = { 153 76 81 }
-					province = 13866
+					province = 13863
 				}
 			}
 		}
@@ -1744,182 +1725,182 @@ e_east_siberia = {
 				color = { 245 56 152 }
 				b_solomoydokh = {
 					color = { 238 171 41 }
-					province = 13905
+					province = 13864
 				}
 				b_nagaradalaax = {
 					color = { 170 61 46 }
-					province = 13906
+					province = 13865
 				}
 				b_kulun_olbut = {
 					color = { 204 103 216 }
-					province = 13907
+					province = 13866
 				}
 				b_cibagalaax = {
 					color = { 136 66 91 }
-					province = 13908
+					province = 13867
 				}
 				b_xonuu = {
 					color = { 119 85 201 }
-					province = 13909
+					province = 13868
 				}
 				b_soboloox = {
 					color = { 170 119 156 }
-					province = 13910
+					province = 13869
 				}
 				b_indigiir_trail = {
 					color = { 187 166 101 }
-					province = 13911
+					province = 13870
 				}
 				b_orgulaax_trail = {
 					color = { 119 52 156 }
-					province = 13912
+					province = 13871
 				}
 			}
 			c_kolyma = {
 				color = { 195 158 4 }
 				b_tala_kyuyel = {
 					color = { 119 119 131 }
-					province = 13913
+					province = 13872
 				}
 				b_ziryanka = {
 					color = { 136 84 121 }
-					province = 13914
+					province = 13873
 				}
 				b_utaya = {
 					color = { 187 90 21 }
-					province = 13915
+					province = 13874
 				}
 				b_ugolney = {
 					color = { 136 148 136 }
-					province = 13916
+					province = 13875
 				}
 				b_nelemney = {
 					color = { 238 195 181 }
-					province = 13917
+					province = 13876
 				}
 				b_glukharinyi = {
 					color = { 170 149 86 }
-					province = 13918
+					province = 13877
 				}
 				b_kolyma_trail = {
 					color = { 119 134 6 }
-					province = 13919
+					province = 13878
 				}
 			}
 			c_indigirka = {
 				color = { 178 101 105 }
 				b_burkand_ya = {
 					color = { 17 125 76 }
-					province = 13920
+					province = 13879
 				}
 				b_kontrand_ya = {
 					color = { 17 208 1 }
-					province = 13921
+					province = 13880
 				}
 				b_delyankir = {
 					color = { 136 182 36 }
-					province = 13922
+					province = 13881
 				}
 				b_artyk = {
 					color = { 136 214 46 }
-					province = 13923
+					province = 13882
 				}
 				b_pobeda = {
 					color = { 51 151 91 }
-					province = 13924
+					province = 13883
 				}
 				b_ust_nera = {
 					color = { 136 225 66 }
-					province = 13925
+					province = 13884
 				}
 			}
 			c_yuryakh = {
 				color = { 227 69 22 }
 				b_kulu = {
 					color = { 102 163 6 }
-					province = 13926
+					province = 13885
 				}
 				b_tokichan = {
 					color = { 0 185 21 }
-					province = 13927
+					province = 13886
 				}
 				b_orotuk = {
 					color = { 153 192 56 }
-					province = 13928
+					province = 13887
 				}
 				b_kadykchan = {
 					color = { 153 214 66 }
-					province = 13929
+					province = 13888
 				}
 				b_neksikan = {
 					color = { 119 209 116 }
-					province = 13930
+					province = 13889
 				}
 				b_burkhaia = {
 					color = { 51 200 111 }
-					province = 13931
+					province = 13890
 				}
 				b_iagodnoie = {
 					color = { 34 210 81 }
-					province = 13932
+					province = 13891
 				}
 			}
 			c_orotukan = {
 				color = { 214 164 168 }
 				b_SIB_tala = {
 					color = { 238 59 41 }
-					province = 13933
+					province = 13892
 				}
 				b_kupka = {
 					color = { 0 119 91 }
-					province = 13934
+					province = 13893
 				}
 				b_myakit = {
 					color = { 187 104 236 }
-					province = 13935
+					province = 13894
 				}
 				b_debin = {
 					color = { 119 106 11 }
-					province = 13936
+					province = 13895
 				}
 				b_orotukan = {
 					color = { 153 166 111 }
-					province = 13937
+					province = 13896
 				}
 				b_buiunda = {
 					color = { 0 118 56 }
-					province = 13938
+					province = 13897
 				}
 				b_seymchan = {
 					color = { 85 194 126 }
-					province = 13939
+					province = 13898
 				}
 			}
 			c_omchikan = {
 				color = { 182 67 150 }
 				b_chivitkino = {
 					color = { 238 111 136 }
-					province = 13940
+					province = 13899
 				}
 				b_evenksk = {
 					color = { 221 62 131 }
-					province = 13941
+					province = 13900
 				}
 				b_kushka = {
 					color = { 136 61 226 }
-					province = 13942
+					province = 13901
 				}
 				b_merenga = {
 					color = { 187 79 241 }
-					province = 13943
+					province = 13902
 				}
 				b_omchikan = {
 					color = { 51 100 26 }
-					province = 13944
+					province = 13903
 				}
 				b_buksunda = {
 					color = { 102 49 66 }
-					province = 13945
+					province = 13904
 				}
 			}
 		}
@@ -1927,6 +1908,157 @@ e_east_siberia = {
 	k_yakutia = {
 		color = { 207 176 70 }
 		capital = c_yakutia
+		d_yakutia = {
+			color = { 250 185 14 }
+			capital = c_yakutia
+			c_yakutia = {
+				color = { 15 11 43 }
+				b_khatas = {
+					color = { 238 204 76 }
+					province = 13905
+				}
+				b_maymaga = {
+					color = { 187 152 171 }
+					province = 13906
+				}
+				b_kysyl_syr = {
+					color = { 136 118 221 }
+					province = 13907
+				}
+				b_ulu_sysy = {
+					color = { 204 138 156 }
+					province = 13908
+				}
+				b_magan = {
+					color = { 0 95 171 }
+					province = 13909
+				}
+				b_zhatai = {
+					color = { 187 68 136 }
+					province = 13910
+				}
+			}
+			c_lungxa = {
+				color = { 6 155 135 }
+				b_sitte = {
+					color = { 221 79 6 }
+					province = 13911
+				}
+				b_salban = {
+					color = { 51 205 126 }
+					province = 13912
+				}
+				b_byas_kyuyol = {
+					color = { 34 210 1 }
+					province = 13913
+				}
+				b_kobyai = {
+					color = { 51 131 36 }
+					province = 13914
+				}
+				b_argas = {
+					color = { 136 147 21 }
+					province = 13915
+				}
+				b_chagda = {
+					color = { 51 135 76 }
+					province = 13916
+				}
+				b_sortol = {
+					color = { 136 61 56 }
+					province = 13917
+				}
+			}
+			c_ulaxan = {
+				color = { 234 162 75 }
+				b_ulakhan_kyuyol = {
+					color = { 238 111 181 }
+					province = 13918
+				}
+				b_tyaia = {
+					color = { 136 93 156 }
+					province = 13919
+				}
+				b_khatyryk_komo = {
+					color = { 153 117 71 }
+					province = 13920
+				}
+				b_mastakh = {
+					color = { 85 86 61 }
+					province = 13921
+				}
+				b_chay = {
+					color = { 34 159 66 }
+					province = 13922
+				}
+				b_khampa = {
+					color = { 51 213 176 }
+					province = 13923
+				}
+			}
+			c_dippa = {
+				color = { 120 166 134 }
+				b_terbyas = {
+					color = { 68 187 236 }
+					province = 13924
+				}
+				b_kyubyainde = {
+					color = { 0 81 201 }
+					province = 13925
+				}
+				b_uhun = {
+					color = { 204 165 56 }
+					province = 13926
+				}
+				b_kyulekyan = {
+					color = { 34 118 46 }
+					province = 13927
+				}
+				b_dippa = {
+					color = { 0 175 191 }
+					province = 13928
+				}
+				b_seyat = {
+					color = { 34 183 6 }
+					province = 13929
+				}
+				b_balagachchy = {
+					color = { 68 221 121 }
+					province = 13930
+				}
+			}
+			c_vilyuy = {
+				color = { 224 230 158 }
+				b_lyokyochyon = {
+					color = { 85 229 76 }
+					province = 13931
+				}
+				b_sydybyl = {
+					color = { 136 133 91 }
+					province = 13932
+				}
+				b_vilyuy = {
+					color = { 102 194 111 }
+					province = 13933
+				}
+				b_khoro = {
+					color = { 51 133 116 }
+					province = 13934
+				}
+				b_orosu = {
+					color = { 187 98 41 }
+					province = 13935
+				}
+				b_orgyot = {
+					color = { 170 136 241 }
+					province = 13936
+				}
+				b_byrakan = {
+					color = { 187 212 1 }
+					province = 13937
+				}
+			}
+		}
 		d_yandin = {
 			color = { 225 221 111 }
 			capital = c_olyuben
@@ -1934,170 +2066,170 @@ e_east_siberia = {
 				color = { 214 27 217 }
 				b_indigiir = {
 					color = { 102 92 56 }
-					province = 13867
+					province = 13938
 				}
 				b_oyotun = {
 					color = { 187 177 206 }
-					province = 13868
+					province = 13939
 				}
 				b_cokuurdaax = {
 					color = { 221 180 116 }
-					province = 13869
+					province = 13940
 				}
 				b_nicalaax = {
 					color = { 238 217 96 }
-					province = 13870
+					province = 13941
 				}
 				b_olenegorsk = {
 					color = { 153 149 31 }
-					province = 13871
+					province = 13942
 				}
 				b_vorontsovo = {
 					color = { 136 107 201 }
-					province = 13872
+					province = 13943
 				}
 				b_shandrin = {
 					color = { 136 108 66 }
-					province = 13873
+					province = 13944
 				}
 			}
 			c_north_alais = {
 				color = { 124 217 237 }
 				b_oyuuhardaax = {
 					color = { 204 214 11 }
-					province = 13874
+					province = 13945
 				}
 				b_argaxtaax = {
 					color = { 238 78 51 }
-					province = 13875
+					province = 13946
 				}
 				b_kelyuyekyan = {
 					color = { 221 198 91 }
-					province = 13876
+					province = 13947
 				}
 				b_andryushkino = {
 					color = { 238 54 161 }
-					province = 13877
+					province = 13948
 				}
 				b_aly_kyuyel = {
 					color = { 221 176 121 }
-					province = 13878
+					province = 13949
 				}
 			}
 			c_south_alais = {
 				color = { 225 174 150 }
 				b_xatingnaax = {
 					color = { 221 53 96 }
-					province = 13879
+					province = 13950
 				}
 				b_nalimsk = {
 					color = { 221 152 126 }
-					province = 13880
+					province = 13951
 				}
 				b_dyryn_ebe = {
 					color = { 119 100 11 }
-					province = 13881
+					province = 13952
 				}
 				b_kal_gatana = {
 					color = { 153 118 31 }
-					province = 13882
+					province = 13953
 				}
 				b_sylgy_ytar = {
 					color = { 170 152 191 }
-					province = 13883
+					province = 13954
 				}
 				b_ulakh = {
 					color = { 153 75 251 }
-					province = 13884
+					province = 13955
 				}
 			}
 			c_lake_alais = {
 				color = { 208 139 245 }
 				b_ebeex = {
 					color = { 170 141 56 }
-					province = 13885
+					province = 13956
 				}
 				b_olooko_kuol = {
 					color = { 153 121 66 }
-					province = 13886
+					province = 13957
 				}
 				b_ynakh = {
 					color = { 204 166 111 }
-					province = 13887
+					province = 13958
 				}
 				b_succun = {
 					color = { 136 78 86 }
-					province = 13888
+					province = 13959
 				}
 				b_kholongsolokh = {
 					color = { 204 52 196 }
-					province = 13889
+					province = 13960
 				}
 				b_sybaatayy = {
 					color = { 238 82 96 }
-					province = 13890
+					province = 13961
 				}
 			}
 			c_north_yandin = {
 				color = { 191 13 198 }
 				b_suoyungu = {
 					color = { 204 139 61 }
-					province = 13891
+					province = 13962
 				}
 				b_ocuogun = {
 					color = { 204 89 1 }
-					province = 13892
+					province = 13963
 				}
 				b_khargytyr = {
 					color = { 238 217 141 }
-					province = 13893
+					province = 13964
 				}
 				b_kurung_yuryakh = {
 					color = { 221 176 76 }
-					province = 13894
+					province = 13965
 				}
 				b_suturuoxa = {
 					color = { 187 112 76 }
-					province = 13895
+					province = 13966
 				}
 				b_tuyandina = {
 					color = { 204 145 26 }
-					province = 13896
+					province = 13967
 				}
 				b_khachimcher = {
 					color = { 221 219 101 }
-					province = 13897
+					province = 13968
 				}
 				b_soyangi_trail = {
 					color = { 0 168 121 }
-					province = 13898
+					province = 13969
 				}
 			}
 			c_south_yandin = {
 				color = { 209 34 224 }
 				b_shestakova = {
 					color = { 153 116 61 }
-					province = 13899
+					province = 13970
 				}
 				b_kien_kuol = {
 					color = { 170 144 226 }
-					province = 13900
+					province = 13971
 				}
 				b_abyy = {
 					color = { 221 82 76 }
-					province = 13901
+					province = 13972
 				}
 				b_esteriktyaax = {
 					color = { 221 128 241 }
-					province = 13902
+					province = 13973
 				}
 				b_syagannaax = {
 					color = { 170 195 196 }
-					province = 13903
+					province = 13974
 				}
 				b_kebergene = {
 					color = { 136 92 76 }
-					province = 13904
+					province = 13975
 				}
 			}
 		}
@@ -2108,162 +2240,162 @@ e_east_siberia = {
 				color = { 117 40 220 }
 				b_takhtoyamsk = {
 					color = { 170 78 41 }
-					province = 13946
+					province = 13976
 				}
 				b_brokhovo = {
 					color = { 153 98 96 }
-					province = 13947
+					province = 13977
 				}
 				b_yamsk = {
 					color = { 153 60 141 }
-					province = 13948
+					province = 13978
 				}
 				b_atargan = {
 					color = { 187 105 111 }
-					province = 13949
+					province = 13979
 				}
 				b_magadan = {
 					color = { 187 179 176 }
-					province = 13950
+					province = 13980
 				}
 				b_palatka = {
 					color = { 187 174 56 }
-					province = 13951
+					province = 13981
 				}
 				b_tauisk = {
 					color = { 204 146 241 }
-					province = 13952
+					province = 13982
 				}
 			}
 			c_upper_kolyma = {
 				color = { 126 149 233 }
 				b_madaun = {
 					color = { 221 54 111 }
-					province = 13953
+					province = 13983
 				}
 				b_atka = {
 					color = { 119 99 206 }
-					province = 13954
+					province = 13984
 				}
 				b_bakhapcha = {
 					color = { 119 55 21 }
-					province = 13955
+					province = 13985
 				}
 				b_chalbukhan = {
 					color = { 102 70 101 }
-					province = 13956
+					province = 13986
 				}
 				b_omchug = {
 					color = { 187 134 161 }
-					province = 13957
+					province = 13987
 				}
 				b_omchak = {
 					color = { 221 162 96 }
-					province = 13958
+					province = 13988
 				}
 				b_moi_urusta = {
 					color = { 204 222 231 }
-					province = 13959
+					province = 13989
 				}
 			}
 			c_agayakan = {
 				color = { 52 238 40 }
 				b_tenut = {
 					color = { 85 132 26 }
-					province = 13960
+					province = 13990
 				}
 				b_oimiakon = {
 					color = { 68 234 6 }
-					province = 13961
+					province = 13991
 				}
 				b_kuydusun = {
 					color = { 17 194 6 }
-					province = 13962
+					province = 13992
 				}
 				b_agayakan = {
 					color = { 170 194 121 }
-					province = 13963
+					province = 13993
 				}
 				b_kyubeme = {
 					color = { 102 186 51 }
-					province = 13964
+					province = 13994
 				}
 				b_razvika = {
 					color = { 34 79 6 }
-					province = 13965
+					province = 13995
 				}
 			}
 			c_ogonok = {
 				color = { 92 232 91 }
 				b_ketanda = {
 					color = { 68 192 131 }
-					province = 13966
+					province = 13996
 				}
 				b_ogonok = {
 					color = { 153 184 66 }
-					province = 13967
+					province = 13997
 				}
 				b_yugorenok = {
 					color = { 85 210 21 }
-					province = 13968
+					province = 13998
 				}
 				b_ust_ynykchan = {
 					color = { 17 147 11 }
-					province = 13969
+					province = 13999
 				}
 				b_eldikan = {
 					color = { 68 170 76 }
-					province = 13970
+					province = 14000
 				}
 				b_tumul = {
 					color = { 0 126 16 }
-					province = 13971
+					province = 14001
 				}
 			}
 			c_okam = {
 				color = { 23 125 221 }
 				b_ushki = {
 					color = { 187 106 16 }
-					province = 13972
+					province = 14002
 				}
 				b_okam = {
 					color = { 170 110 31 }
-					province = 13973
+					province = 14003
 				}
 				b_ul_ya = {
 					color = { 153 145 61 }
-					province = 13974
+					province = 14004
 				}
 				b_SIB_arka = {
 					color = { 204 130 231 }
-					province = 13975
+					province = 14005
 				}
 				b_enken = {
 					color = { 204 90 86 }
-					province = 13976
+					province = 14006
 				}
 				b_ayan = {
 					color = { 187 196 16 }
-					province = 13977
+					province = 14007
 				}
 				b_aimchan = {
 					color = { 187 102 46 }
-					province = 13978
+					province = 14008
 				}
 			}
 			c_avlayakan = {
 				color = { 133 28 200 }
 				b_avlayakan = {
 					color = { 51 166 76 }
-					province = 13979
+					province = 14009
 				}
 				b_tul_kichan = {
 					color = { 238 85 171 }
-					province = 13980
+					province = 14010
 				}
 				b_maya = {
 					color = { 136 180 61 }
-					province = 13981
+					province = 14011
 				}
 			}
 		}
@@ -2274,89 +2406,89 @@ e_east_siberia = {
 				color = { 250 136 136 }
 				b_zolotiinka = {
 					color = { 0 101 126 }
-					province = 13982
+					province = 14012
 				}
 				b_iyengra = {
 					color = { 34 205 181 }
-					province = 13983
+					province = 14013
 				}
 				b_neriungri = {
 					color = { 238 201 196 }
-					province = 13984
+					province = 14014
 				}
 				b_neluki = {
 					color = { 102 120 226 }
-					province = 13985
+					province = 14015
 				}
 				b_nimnyr = {
 					color = { 68 153 61 }
-					province = 13986
+					province = 14016
 				}
 				b_aldan = {
 					color = { 153 234 216 }
-					province = 13987
+					province = 14017
 				}
 				b_tommot = {
 					color = { 136 69 246 }
-					province = 13988
+					province = 14018
 				}
 			}
 			c_yuktali = {
 				color = { 38 81 147 }
 				b_tupik = {
 					color = { 221 103 191 }
-					province = 13989
+					province = 14019
 				}
 				b_gulya = {
 					color = { 153 147 91 }
-					province = 13990
+					province = 14020
 				}
 				b_larba = {
 					color = { 68 171 56 }
-					province = 13991
+					province = 14021
 				}
 				b_chilchi = {
 					color = { 136 198 61 }
-					province = 13992
+					province = 14022
 				}
 				b_yuktali = {
 					color = { 119 209 96 }
-					province = 13993
+					province = 14023
 				}
 				b_tas_yuryakh = {
 					color = { 119 165 221 }
-					province = 13994
+					province = 14024
 				}
 				b_kundy = {
 					color = { 119 118 236 }
-					province = 13995
+					province = 14025
 				}
 			}
 			c_dikimdya = {
 				color = { 245 220 7 }
 				b_torgo = {
 					color = { 85 96 61 }
-					province = 13996
+					province = 14026
 				}
 				b_dikimdya = {
 					color = { 17 83 191 }
-					province = 13997
+					province = 14027
 				}
 				b_tyanya = {
 					color = { 119 201 181 }
-					province = 13998
+					province = 14028
 				}
 				b_amedichi = {
 					color = { 187 64 151 }
-					province = 13999
+					province = 14029
 				}
 				b_yukhta = {
 					color = { 238 101 201 }
-					province = 14000
+					province = 14030
 				}
 				b_kuranakh = {
 					color = { 34 202 51 }
-					province = 14001
+					province = 14031
 				}
 			}
 		}
@@ -2367,61 +2499,61 @@ e_east_siberia = {
 				color = { 127 16 131 }
 				b_kyakhtinskii = {
 					color = { 102 147 116 }
-					province = 14002
+					province = 14032
 				}
 			}
 			c_irakinda = {
 				color = { 109 141 47 }
 				b_irakinda = {
 					color = { 34 158 161 }
-					province = 14003
+					province = 14033
 				}
 				b_kuanda = {
 					color = { 34 81 6 }
-					province = 14004
+					province = 14034
 				}
 				b_amalyk = {
 					color = { 170 198 26 }
-					province = 14005
+					province = 14035
 				}
 				b_ikab_ya = {
 					color = { 153 87 11 }
-					province = 14006
+					province = 14036
 				}
 				b_khani = {
 					color = { 204 187 196 }
-					province = 14007
+					province = 14037
 				}
 				b_katugino = {
 					color = { 221 214 41 }
-					province = 14008
+					province = 14038
 				}
 			}
 			c_bul_bukhta = {
 				color = { 131 128 89 }
 				b_yeremeyevka = {
 					color = { 51 74 51 }
-					province = 14009
+					province = 14039
 				}
 				b_uch_barchik = {
 					color = { 0 105 116 }
-					province = 14010
+					province = 14040
 				}
 				b_chara = {
 					color = { 34 196 76 }
-					province = 14011
+					province = 14041
 				}
 				b_bul_bukhta = {
 					color = { 34 87 171 }
-					province = 14012
+					province = 14042
 				}
 				b_balaganakh = {
 					color = { 34 214 251 }
-					province = 14013
+					province = 14043
 				}
 				b_molvo = {
 					color = { 102 99 216 }
-					province = 14014
+					province = 14044
 				}
 			}
 		}
@@ -2432,441 +2564,290 @@ e_east_siberia = {
 				color = { 132 47 236 }
 				b_teply_klyuch = {
 					color = { 119 138 11 }
-					province = 14015
+					province = 14045
 				}
 				b_khandyga = {
 					color = { 34 194 91 }
-					province = 14016
+					province = 14046
 				}
 				b_zhebariki_khaya = {
 					color = { 204 58 116 }
-					province = 14017
+					province = 14047
 				}
 				b_chymnaii = {
 					color = { 136 90 66 }
-					province = 14018
+					province = 14048
 				}
 				b_kharbalakh = {
 					color = { 187 202 21 }
-					province = 14019
+					province = 14049
 				}
 				b_khanda = {
 					color = { 119 63 26 }
-					province = 14020
+					province = 14050
 				}
 			}
 			c_amga = {
 				color = { 5 203 220 }
 				b_nuotara = {
 					color = { 119 72 81 }
-					province = 14021
+					province = 14051
 				}
 				b_myndagai = {
 					color = { 85 112 226 }
-					province = 14022
+					province = 14052
 				}
 				b_abaga = {
 					color = { 102 127 71 }
-					province = 14023
+					province = 14053
 				}
 				b_amga = {
 					color = { 204 54 196 }
-					province = 14024
+					province = 14054
 				}
 				b_uchele = {
 					color = { 85 159 21 }
-					province = 14025
+					province = 14055
 				}
 				b_darkylakh = {
 					color = { 238 212 21 }
-					province = 14026
+					province = 14056
 				}
 			}
 			c_tatta = {
 				color = { 126 121 23 }
 				b_bulun = {
 					color = { 204 202 71 }
-					province = 14027
+					province = 14057
 				}
 				b_uolba = {
 					color = { 153 192 66 }
-					province = 14028
+					province = 14058
 				}
 				b_dakky = {
 					color = { 204 69 1 }
-					province = 14029
+					province = 14059
 				}
 				b_cherkekh = {
 					color = { 102 220 201 }
-					province = 14030
+					province = 14060
 				}
 				b_churapcha = {
 					color = { 102 85 156 }
-					province = 14031
+					province = 14061
 				}
 				b_uorga = {
 					color = { 102 133 101 }
-					province = 14032
+					province = 14062
 				}
 			}
 			c_suullar_myraan = {
 				color = { 162 50 71 }
 				b_us_kyuyol = {
 					color = { 0 75 181 }
-					province = 14033
+					province = 14063
 				}
 				b_byanye = {
 					color = { 119 186 116 }
-					province = 14034
+					province = 14064
 				}
 				b_byadi = {
 					color = { 51 232 6 }
-					province = 14035
+					province = 14065
 				}
 				b_chiryapchi = {
 					color = { 221 187 206 }
-					province = 14036
+					province = 14066
 				}
 				b_tomtor = {
 					color = { 204 225 96 }
-					province = 14037
+					province = 14067
 				}
 				b_mayya = {
 					color = { 85 235 51 }
-					province = 14038
+					province = 14068
 				}
 				b_tabaga = {
 					color = { 119 239 136 }
-					province = 14039
+					province = 14069
 				}
 			}
 			c_upper_amga = {
 				color = { 79 159 56 }
 				b_ugoyan = {
 					color = { 170 207 111 }
-					province = 14040
+					province = 14070
 				}
 				b_ukulan = {
 					color = { 102 209 161 }
-					province = 14041
+					province = 14071
 				}
 				b_verkhnyaya = {
 					color = { 221 145 56 }
-					province = 14042
+					province = 14072
 				}
 				b_tegyulte = {
 					color = { 153 190 51 }
-					province = 14043
+					province = 14073
 				}
 				b_onnyos = {
 					color = { 221 147 81 }
-					province = 14044
+					province = 14074
 				}
 				b_uluu = {
 					color = { 17 60 116 }
-					province = 14045
+					province = 14075
 				}
 				b_borulakh = {
 					color = { 153 53 6 }
-					province = 14046
+					province = 14076
 				}
 			}
 			c_ayan_mai = {
 				color = { 232 195 161 }
 				b_nel_kan = {
 					color = { 204 229 146 }
-					province = 14047
+					province = 14077
 				}
 				b_tsipanda = {
 					color = { 136 198 106 }
-					province = 14048
+					province = 14078
 				}
 				b_aim_maia = {
 					color = { 0 61 41 }
-					province = 14049
+					province = 14079
 				}
 				b_ust_yudoma = {
 					color = { 102 114 31 }
-					province = 14050
+					province = 14080
 				}
 				b_ust_mil = {
 					color = { 68 92 51 }
-					province = 14051
+					province = 14081
 				}
 				b_ust_maia = {
 					color = { 170 189 146 }
-					province = 14052
-				}
-			}
-		}
-		d_yakutia = {
-			color = { 250 185 14 }
-			capital = c_yakutia
-			c_yakutia = {
-				color = { 15 11 43 }
-				b_khatas = {
-					color = { 238 204 76 }
-					province = 14053
-				}
-				b_maymaga = {
-					color = { 187 152 171 }
-					province = 14054
-				}
-				b_kysyl_syr = {
-					color = { 136 118 221 }
-					province = 14055
-				}
-				b_ulu_sysy = {
-					color = { 204 138 156 }
-					province = 14056
-				}
-				b_magan = {
-					color = { 0 95 171 }
-					province = 14057
-				}
-				b_zhatai = {
-					color = { 187 68 136 }
-					province = 14058
-				}
-			}
-			c_lungxa = {
-				color = { 6 155 135 }
-				b_sitte = {
-					color = { 221 79 6 }
-					province = 14059
-				}
-				b_salban = {
-					color = { 51 205 126 }
-					province = 14060
-				}
-				b_byas_kyuyol = {
-					color = { 34 210 1 }
-					province = 14061
-				}
-				b_kobyai = {
-					color = { 51 131 36 }
-					province = 14062
-				}
-				b_argas = {
-					color = { 136 147 21 }
-					province = 14063
-				}
-				b_chagda = {
-					color = { 51 135 76 }
-					province = 14064
-				}
-				b_sortol = {
-					color = { 136 61 56 }
-					province = 14065
-				}
-			}
-			c_ulaxan = {
-				color = { 234 162 75 }
-				b_ulakhan_kyuyol = {
-					color = { 238 111 181 }
-					province = 14066
-				}
-				b_tyaia = {
-					color = { 136 93 156 }
-					province = 14067
-				}
-				b_khatyryk_komo = {
-					color = { 153 117 71 }
-					province = 14068
-				}
-				b_mastakh = {
-					color = { 85 86 61 }
-					province = 14069
-				}
-				b_chay = {
-					color = { 34 159 66 }
-					province = 14070
-				}
-				b_khampa = {
-					color = { 51 213 176 }
-					province = 14071
-				}
-			}
-			c_dippa = {
-				color = { 120 166 134 }
-				b_terbyas = {
-					color = { 68 187 236 }
-					province = 14072
-				}
-				b_kyubyainde = {
-					color = { 0 81 201 }
-					province = 14073
-				}
-				b_uhun = {
-					color = { 204 165 56 }
-					province = 14074
-				}
-				b_kyulekyan = {
-					color = { 34 118 46 }
-					province = 14075
-				}
-				b_dippa = {
-					color = { 0 175 191 }
-					province = 14076
-				}
-				b_seyat = {
-					color = { 34 183 6 }
-					province = 14077
-				}
-				b_balagachchy = {
-					color = { 68 221 121 }
-					province = 14078
-				}
-			}
-			c_vilyuy = {
-				color = { 224 230 158 }
-				b_lyokyochyon = {
-					color = { 85 229 76 }
-					province = 14079
-				}
-				b_sydybyl = {
-					color = { 136 133 91 }
-					province = 14080
-				}
-				b_vilyuy = {
-					color = { 102 194 111 }
-					province = 14081
-				}
-				b_khoro = {
-					color = { 51 133 116 }
 					province = 14082
-				}
-				b_orosu = {
-					color = { 187 98 41 }
-					province = 14083
-				}
-				b_orgyot = {
-					color = { 170 136 241 }
-					province = 14084
-				}
-				b_byrakan = {
-					color = { 187 212 1 }
-					province = 14085
 				}
 			}
 		}
 		d_middle_lena = {
 			color = { 99 201 113 }
-			capital = c_lena
+			capital = c_SIB_lena
 			c_SIB_lena = {
 				color = { 173 251 167 }
 				b_nuochakha = {
 					color = { 68 234 221 }
-					province = 14086
+					province = 14083
 				}
 				b_tit_ebya = {
 					color = { 68 135 81 }
-					province = 14087
+					province = 14084
 				}
 				b_tyokhtyur = {
 					color = { 153 198 81 }
-					province = 14088
+					province = 14085
 				}
 				b_charang = {
 					color = { 238 92 86 }
-					province = 14089
+					province = 14086
 				}
 				b_kenkeme = {
 					color = { 238 140 231 }
-					province = 14090
+					province = 14087
 				}
 				b_ulakhan_an = {
 					color = { 136 177 231 }
-					province = 14091
+					province = 14088
 				}
 				b_toyon_ary = {
 					color = { 102 153 36 }
-					province = 14092
+					province = 14089
 				}
 			}
 			c_siniaia = {
 				color = { 59 83 146 }
 				b_tit_ary = {
 					color = { 17 135 76 }
-					province = 14093
+					province = 14090
 				}
 				b_yedey = {
 					color = { 170 196 71 }
-					province = 14094
+					province = 14091
 				}
 				b_ebya = {
 					color = { 0 162 181 }
-					province = 14095
+					province = 14092
 				}
 				b_yert = {
 					color = { 238 60 201 }
-					province = 14096
+					province = 14093
 				}
 				b_tongulakh = {
 					color = { 0 48 206 }
-					province = 14097
+					province = 14094
 				}
 				b_berdigestyakh = {
 					color = { 102 132 196 }
-					province = 14098
+					province = 14095
 				}
 			}
 			c_upper_lena = {
 				color = { 141 56 35 }
 				b_buotama = {
 					color = { 221 85 176 }
-					province = 14099
+					province = 14096
 				}
 				b_talalakh = {
 					color = { 68 89 151 }
-					province = 14100
+					province = 14097
 				}
 				b_tuolba = {
 					color = { 238 233 96 }
-					province = 14101
+					province = 14098
 				}
 				b_tuorbchany = {
 					color = { 102 207 156 }
-					province = 14102
+					province = 14099
 				}
 				b_olekma = {
 					color = { 187 129 61 }
-					province = 14103
+					province = 14100
 				}
 				b_kudu_kyuyol = {
 					color = { 221 65 226 }
-					province = 14104
+					province = 14101
 				}
 			}
 			c_marxa = {
 				color = { 70 77 60 }
 				b_balagannakh = {
 					color = { 136 215 166 }
-					province = 14105
+					province = 14102
 				}
 				b_marxa = {
 					color = { 136 127 136 }
-					province = 14106
+					province = 14103
 				}
 				b_sanyyakhtakh = {
 					color = { 17 181 196 }
-					province = 14107
+					province = 14104
 				}
 				b_malykhan = {
 					color = { 17 109 166 }
-					province = 14108
+					province = 14105
 				}
 				b_tuobuya = {
 					color = { 17 236 181 }
-					province = 14109
+					province = 14106
 				}
 				b_mekimbya = {
 					color = { 221 142 136 }
-					province = 14110
+					province = 14107
 				}
 				b_keyikte = {
 					color = { 0 120 51 }
-					province = 14111
+					province = 14108
 				}
 			}
 		}
@@ -2877,155 +2858,155 @@ e_east_siberia = {
 				color = { 208 0 230 }
 				b_alii = {
 					color = { 170 231 116 }
-					province = 14112
+					province = 14109
 				}
 				b_kustur = {
 					color = { 153 232 236 }
-					province = 14113
+					province = 14110
 				}
 				b_sakkyryr = {
 					color = { 238 104 66 }
-					province = 14114
+					province = 14111
 				}
 				b_tenki = {
 					color = { 85 139 76 }
-					province = 14115
+					province = 14112
 				}
 				b_machakh = {
 					color = { 51 177 226 }
-					province = 14116
+					province = 14113
 				}
 				b_zhargalakh = {
 					color = { 119 118 21 }
-					province = 14117
+					province = 14114
 				}
 				b_dulgalakh = {
 					color = { 68 55 11 }
-					province = 14118
+					province = 14115
 				}
 			}
 			c_sartang = {
 				color = { 34 81 207 }
 				b_bala = {
 					color = { 0 111 146 }
-					province = 14120
+					province = 14116
 				}
 				b_sysy_meyite = {
 					color = { 136 61 76 }
-					province = 14121
+					province = 14117
 				}
 				b_sartang = {
 					color = { 102 137 106 }
-					province = 14122
+					province = 14118
 				}
 				b_barylas = {
 					color = { 238 108 51 }
-					province = 14123
+					province = 14119
 				}
 				b_echiy = {
 					color = { 85 213 91 }
-					province = 14124
+					province = 14120
 				}
 				b_suordakh = {
 					color = { 238 52 161 }
-					province = 14125
+					province = 14121
 				}
 				b_nyuele = {
 					color = { 153 222 41 }
-					province = 14126
+					province = 14122
 				}
 				b_dulgalaax_trail = {
 					color = { 204 88 116 }
-					province = 14119
+					province = 14123
 				}
 			}
 			c_nelgehe = {
 				color = { 11 188 124 }
 				b_topolinoe = {
 					color = { 68 236 11 }
-					province = 14127
+					province = 14124
 				}
 				b_kyulyunken = {
 					color = { 0 208 66 }
-					province = 14128
+					province = 14125
 				}
 				b_nalyachchyya = {
 					color = { 17 128 171 }
-					province = 14129
+					province = 14126
 				}
 				b_nelgese = {
 					color = { 17 142 201 }
-					province = 14130
+					province = 14127
 				}
 				b_sentachan = {
 					color = { 0 80 156 }
-					province = 14131
+					province = 14128
 				}
 				b_derbeke = {
 					color = { 119 102 81 }
-					province = 14132
+					province = 14129
 				}
 				b_chyliga = {
 					color = { 221 130 211 }
-					province = 14133
+					province = 14130
 				}
 			}
 			c_bagatai = {
 				color = { 133 195 32 }
 				b_ust_charky = {
 					color = { 119 84 81 }
-					province = 14134
+					province = 14131
 				}
 				b_tokuma = {
 					color = { 34 92 21 }
-					province = 14135
+					province = 14132
 				}
 				b_boronuk = {
 					color = { 85 146 231 }
-					province = 14136
+					province = 14133
 				}
 				b_yuttyakh = {
 					color = { 221 92 41 }
-					province = 14137
+					province = 14134
 				}
 				b_batagai = {
 					color = { 204 238 176 }
-					province = 14138
+					province = 14135
 				}
 				b_taala = {
 					color = { 204 176 131 }
-					province = 14139
+					province = 14136
 				}
 				b_cheriumche = {
 					color = { 85 146 171 }
-					province = 14140
+					province = 14137
 				}
 			}
 			c_yana = {
 				color = { 74 191 192 }
 				b_udamik = {
 					color = { 221 108 61 }
-					province = 14141
+					province = 14138
 				}
 				b_tompo = {
 					color = { 170 145 26 }
-					province = 14142
+					province = 14139
 				}
 				b_menkyule = {
 					color = { 85 225 101 }
-					province = 14143
+					province = 14140
 				}
 				b_uyana = {
 					color = { 0 60 106 }
-					province = 14144
+					province = 14141
 				}
 				b_barayy = {
 					color = { 153 94 26 }
-					province = 14145
+					province = 14142
 				}
 				b_tukulan = {
 					color = { 170 57 6 }
-					province = 14146
+					province = 14143
 				}
 			}
 		}
@@ -3036,143 +3017,143 @@ e_east_siberia = {
 				color = { 8 61 1 }
 				b_uolbut = {
 					color = { 34 148 121 }
-					province = 14147
+					province = 14144
 				}
 				b_zharkhan = {
 					color = { 17 96 36 }
-					province = 14148
+					province = 14145
 				}
 				b_daban = {
 					color = { 153 219 181 }
-					province = 14149
+					province = 14146
 				}
 				b_tegen = {
 					color = { 0 161 61 }
-					province = 14150
+					province = 14147
 				}
 				b_yunkyur = {
 					color = { 34 133 61 }
-					province = 14151
+					province = 14148
 				}
 				b_kysyl_yuryuyya = {
 					color = { 238 69 16 }
-					province = 14152
+					province = 14149
 				}
 			}
 			c_botomoyu = {
 				color = { 10 100 157 }
 				b_tonguo = {
 					color = { 34 117 186 }
-					province = 14153
+					province = 14150
 				}
 				b_alagadyan = {
 					color = { 102 56 171 }
-					province = 14154
+					province = 14151
 				}
 				b_chayygda = {
 					color = { 136 181 31 }
-					province = 14155
+					province = 14152
 				}
 				b_kyundyade = {
 					color = { 85 176 81 }
-					province = 14156
+					province = 14153
 				}
 				b_arangastakh = {
 					color = { 17 169 226 }
-					province = 14157
+					province = 14154
 				}
 				b_kempendyai = {
 					color = { 204 227 101 }
-					province = 14158
+					province = 14155
 				}
 				b_namana = {
 					color = { 68 183 216 }
-					province = 14159
+					province = 14156
 				}
 			}
 			c_ynakhsyt = {
 				color = { 237 151 139 }
 				b_niurba = {
 					color = { 204 67 61 }
-					province = 14160
+					province = 14157
 				}
 				b_kiyeng_yuryakh = {
 					color = { 17 148 236 }
-					province = 14161
+					province = 14158
 				}
 				b_ynakhsyt = {
 					color = { 102 117 126 }
-					province = 14162
+					province = 14159
 				}
 				b_sayylyk = {
 					color = { 68 130 216 }
-					province = 14163
+					province = 14160
 				}
 				b_byuteydyakh = {
 					color = { 102 231 141 }
-					province = 14164
+					province = 14161
 				}
 				b_bagadya = {
 					color = { 34 125 141 }
-					province = 14165
+					province = 14162
 				}
 			}
 			c_tuyodakh = {
 				color = { 23 134 59 }
 				b_vilyuychan = {
 					color = { 119 56 201 }
-					province = 14166
+					province = 14163
 				}
 				b_sergelyakh = {
 					color = { 102 121 131 }
-					province = 14167
+					province = 14164
 				}
 				b_tuoydakh = {
 					color = { 238 227 76 }
-					province = 14168
+					province = 14165
 				}
 				b_suntar = {
 					color = { 51 105 116 }
-					province = 14169
+					province = 14166
 				}
 				b_krestyakh = {
 					color = { 136 226 206 }
-					province = 14170
+					province = 14167
 				}
 				b_oyusut = {
 					color = { 51 134 221 }
-					province = 14171
+					province = 14168
 				}
 				b_elgyai = {
 					color = { 34 73 11 }
-					province = 14172
+					province = 14169
 				}
 			}
 			c_xatii = {
 				color = { 85 187 243 }
 				b_ygyatta = {
 					color = { 238 54 121 }
-					province = 14173
+					province = 14170
 				}
 				b_bysyttakh = {
 					color = { 187 203 201 }
-					province = 14174
+					province = 14171
 				}
 				b_khati = {
 					color = { 153 183 196 }
-					province = 14175
+					province = 14172
 				}
 				b_yerkyutey = {
 					color = { 153 81 171 }
-					province = 14176
+					province = 14173
 				}
 				b_iyesyak = {
 					color = { 238 166 151 }
-					province = 14177
+					province = 14174
 				}
 				b_khannya = {
 					color = { 187 68 146 }
-					province = 14178
+					province = 14175
 				}
 			}
 		}
@@ -3183,132 +3164,132 @@ e_east_siberia = {
 				color = { 246 102 68 }
 				b_orotko = {
 					color = { 153 59 46 }
-					province = 14179
+					province = 14176
 				}
 				b_ot_kyuyel = {
 					color = { 221 107 186 }
-					province = 14180
+					province = 14177
 				}
 				b_sokurdakh = {
 					color = { 119 209 156 }
-					province = 14181
+					province = 14178
 				}
 				b_tumat = {
 					color = { 102 143 71 }
-					province = 14182
+					province = 14179
 				}
 				b_tenkeli = {
 					color = { 17 160 196 }
-					province = 14183
+					province = 14180
 				}
 				b_chaydakh = {
 					color = { 153 87 181 }
-					province = 14184
+					province = 14181
 				}
 				b_buor_yuryakh = {
 					color = { 238 107 206 }
-					province = 14185
+					province = 14182
 				}
 			}
 			c_uyaancii = {
 				color = { 111 178 102 }
 				b_altaikha = {
 					color = { 102 207 146 }
-					province = 14186
+					province = 14183
 				}
 				b_oymyakon = {
 					color = { 85 111 131 }
-					province = 14187
+					province = 14184
 				}
 				b_berelekh = {
 					color = { 204 98 26 }
-					province = 14188
+					province = 14185
 				}
 				b_baky = {
 					color = { 68 237 126 }
-					province = 14189
+					province = 14186
 				}
 				b_uyandi = {
 					color = { 136 212 246 }
-					province = 14190
+					province = 14187
 				}
 				b_yrgychen = {
 					color = { 34 146 136 }
-					province = 14191
+					province = 14188
 				}
 				b_kurannakh = {
 					color = { 119 139 21 }
-					province = 14192
+					province = 14189
 				}
 				b_uyandina_trail = {
 					color = { 17 209 111 }
-					province = 14193
+					province = 14190
 				}
 			}
 			c_xalizaax = {
 				color = { 173 132 92 }
 				b_salylyk = {
 					color = { 238 185 11 }
-					province = 14194
+					province = 14191
 				}
 				b_selennyakh = {
 					color = { 221 144 236 }
-					province = 14195
+					province = 14192
 				}
 				b_nemkuchen = {
 					color = { 51 203 196 }
-					province = 14196
+					province = 14193
 				}
 				b_khabzhylakh = {
 					color = { 204 184 116 }
-					province = 14197
+					province = 14194
 				}
 				b_chondon = {
 					color = { 221 152 161 }
-					province = 14198
+					province = 14195
 				}
 				b_ukyulyakh = {
 					color = { 238 127 141 }
-					province = 14199
+					province = 14196
 				}
 				b_yarok = {
 					color = { 34 184 61 }
-					province = 14200
+					province = 14197
 				}
 				b_ol_de_trail = {
 					color = { 204 194 56 }
-					province = 14201
+					province = 14198
 				}
 			}
 			c_xahaaciya = {
 				color = { 229 231 20 }
 				b_kuogastakh = {
 					color = { 238 120 6 }
-					province = 14202
+					province = 14199
 				}
 				b_kazachye = {
 					color = { 204 101 201 }
-					province = 14203
+					province = 14200
 				}
 				b_kular = {
 					color = { 34 49 16 }
-					province = 14204
+					province = 14201
 				}
 				b_ust_kuiga = {
 					color = { 34 56 141 }
-					province = 14205
+					province = 14202
 				}
 				b_spirka = {
 					color = { 153 151 106 }
-					province = 14206
+					province = 14203
 				}
 				b_kel_tegey = {
 					color = { 221 76 101 }
-					province = 14207
+					province = 14204
 				}
 				b_khayyr = {
 					color = { 187 57 251 }
-					province = 14208
+					province = 14205
 				}
 			}
 		}
@@ -3319,155 +3300,155 @@ e_east_siberia = {
 				color = { 114 132 194 }
 				b_bestyakh = {
 					color = { 204 167 56 }
-					province = 14209
+					province = 14206
 				}
 				b_bakhanay = {
 					color = { 187 137 46 }
-					province = 14210
+					province = 14207
 				}
 				b_jigansk = {
 					color = { 136 203 111 }
-					province = 14211
+					province = 14208
 				}
 				b_kystatyam = {
 					color = { 221 195 246 }
-					province = 14212
+					province = 14209
 				}
 				b_lena_trail1 = {
 					color = { 187 193 246 }
-					province = 14213
+					province = 14210
 				}
 				b_lena_trail2 = {
 					color = { 68 211 186 }
-					province = 14214
+					province = 14211
 				}
 				b_lena_trail3 = {
 					color = { 51 119 76 }
-					province = 14215
+					province = 14212
 				}
 			}
 			c_kuhuur = {
 				color = { 252 85 52 }
 				b_tiksi = {
 					color = { 51 173 251 }
-					province = 14216
+					province = 14213
 				}
 				b_kengdey = {
 					color = { 221 64 171 }
-					province = 14217
+					province = 14214
 				}
 				b_chekurovka = {
 					color = { 0 110 51 }
-					province = 14218
+					province = 14215
 				}
 				b_kyusyur = {
 					color = { 221 185 11 }
-					province = 14219
+					province = 14216
 				}
 				b_siktyakh = {
 					color = { 136 114 61 }
-					province = 14220
+					province = 14217
 				}
 				b_molodo = {
 					color = { 68 139 21 }
-					province = 14221
+					province = 14218
 				}
 				b_zharzhan = {
 					color = { 153 178 91 }
-					province = 14222
+					province = 14219
 				}
 			}
 			c_tumyat = {
 				color = { 162 168 98 }
 				b_olenyok = {
 					color = { 17 70 111 }
-					province = 14223
+					province = 14220
 				}
 				b_taymylyr = {
 					color = { 102 146 241 }
-					province = 14224
+					province = 14221
 				}
 				b_noyuo = {
 					color = { 0 94 121 }
-					province = 14225
+					province = 14222
 				}
 				b_sklad = {
 					color = { 170 83 216 }
-					province = 14226
+					province = 14223
 				}
 				b_kelimyar = {
 					color = { 238 69 211 }
-					province = 14227
+					province = 14224
 				}
 				b_khorbusuonka = {
 					color = { 0 90 101 }
-					province = 14228
+					province = 14225
 				}
 				b_reka_pur = {
 					color = { 51 131 146 }
-					province = 14229
+					province = 14226
 				}
 				b_uolya_trail = {
 					color = { 170 203 206 }
-					province = 14230
+					province = 14227
 				}
 			}
 			c_sangaar = {
 				color = { 41 12 5 }
 				b_kele = {
 					color = { 102 197 136 }
-					province = 14231
+					province = 14228
 				}
 				b_arylakh = {
 					color = { 170 224 201 }
-					province = 14232
+					province = 14229
 				}
 				b_segyan_kyuyol = {
 					color = { 170 165 226 }
-					province = 14233
+					province = 14230
 				}
 				b_batamay = {
 					color = { 170 121 106 }
-					province = 14234
+					province = 14231
 				}
 				b_sangar = {
 					color = { 170 229 146 }
-					province = 14235
+					province = 14232
 				}
 				b_kuturga = {
 					color = { 153 125 81 }
-					province = 14236
+					province = 14233
 				}
 			}
 			c_urasalaax = {
 				color = { 230 78 158 }
 				b_omoloy = {
 					color = { 136 53 51 }
-					province = 14237
+					province = 14234
 				}
 				b_dyagaryn = {
 					color = { 102 112 241 }
-					province = 14238
+					province = 14235
 				}
 				b_urasalakh = {
 					color = { 238 228 226 }
-					province = 14239
+					province = 14236
 				}
 				b_namy = {
 					color = { 102 113 166 }
-					province = 14240
+					province = 14237
 				}
 				b_tyul_gyar = {
 					color = { 170 217 121 }
-					province = 14241
+					province = 14238
 				}
 				b_kuolay = {
 					color = { 153 137 81 }
-					province = 14242
+					province = 14239
 				}
 				b_naiba = {
 					color = { 221 124 236 }
-					province = 14243
+					province = 14240
 				}
 			}
 		}

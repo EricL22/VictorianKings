@@ -35081,15 +35081,15 @@ e_mongolia = {
 				color = { 145 140 142 }
 				b_kamensk = {
 					color = { 221 55 26 }
-					province = 13637
+					province = 13634
 				}
 				b_motygino = {
 					color = { 221 106 81 }
-					province = 13638
+					province = 13635
 				}
 				b_pashino = {
 					color = { 238 110 81 }
-					province = 13639
+					province = 13636
 				}
 			}
 		}
@@ -35191,42 +35191,42 @@ e_mongolia = {
 				color = { 135 216 159 }
 				b_kezhma = {
 					color = { 136 76 61 }
-					province = 13641
+					province = 13637
 				}
 				b_upper_angara = {
 					color = { 238 193 181 }
-					province = 13642
+					province = 13638
 				}
 				b_lower_angara = {
 					color = { 221 127 101 }
-					province = 13643
+					province = 13639
 				}
 				b_educhanka = {
 					color = { 170 110 66 }
-					province = 13644
+					province = 13640
 				}
 				b_yarkino = {
-				color = { 238 121 91 }
-					province = 13645
+					color = { 238 121 91 }
+					province = 13641
 				}
 			}
 			c_manzaya = {
 				color = { 159 20 228 }
 				b_manzaya = {
 					color = { 187 67 41 }
-					province = 13646
+					province = 13642
 				}
 				b_boguchany = {
 					color = { 238 100 71 }
-					province = 13647
+					province = 13643
 				}
 				b_chunoyar = {
 					color = { 170 86 61 }
-					province = 13648
+					province = 13644
 				}
 				b_chuva = {
 					color = { 221 139 81 }
-					province = 13640
+					province = 13645
 				}
 			}
 		}

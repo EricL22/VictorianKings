@@ -272,13 +272,13 @@
 13610 = { winter_severity_bias = 1.0 }
 13611=wetlands
 13611 = { winter_severity_bias = 1.0 }
-13612=wetlands
+13612=drylands
 13612 = { winter_severity_bias = 1.0 }
 13613=wetlands
 13613 = { winter_severity_bias = 1.0 }
 13614=wetlands
 13614 = { winter_severity_bias = 1.0 }
-13615=drylands
+13615=wetlands
 13615 = { winter_severity_bias = 1.0 }
 13616=wetlands
 13616 = { winter_severity_bias = 1.0 }
@@ -300,25 +300,25 @@
 13624 = { winter_severity_bias = 1.0 }
 13625=wetlands
 13625 = { winter_severity_bias = 1.0 }
-13626=wetlands
+13626=forest
 13626 = { winter_severity_bias = 1.0 }
-13627=wetlands
+13627=forest
 13627 = { winter_severity_bias = 1.0 }
-13628=wetlands
+13628=forest
 13628 = { winter_severity_bias = 1.0 }
 13629=forest
 13629 = { winter_severity_bias = 1.0 }
-13630=forest
+13630=wetlands
 13630 = { winter_severity_bias = 1.0 }
 13631=forest
 13631 = { winter_severity_bias = 1.0 }
-13632=forest
+13632=wetlands
 13632 = { winter_severity_bias = 1.0 }
-13633=wetlands
+13633=forest
 13633 = { winter_severity_bias = 1.0 }
 13634=forest
 13634 = { winter_severity_bias = 1.0 }
-13635=wetlands
+13635=forest
 13635 = { winter_severity_bias = 1.0 }
 13636=forest
 13636 = { winter_severity_bias = 1.0 }
@@ -354,11 +354,11 @@
 13651 = { winter_severity_bias = 1.0 }
 13652=forest
 13652 = { winter_severity_bias = 1.0 }
-13653=forest
+13653=taiga
 13653 = { winter_severity_bias = 1.0 }
-13654=forest
+13654=taiga
 13654 = { winter_severity_bias = 1.0 }
-13655=forest
+13655=taiga
 13655 = { winter_severity_bias = 1.0 }
 13656=taiga
 13656 = { winter_severity_bias = 1.0 }
@@ -366,63 +366,63 @@
 13657 = { winter_severity_bias = 1.0 }
 13658=taiga
 13658 = { winter_severity_bias = 1.0 }
-13659=taiga
+13659=forest
 13659 = { winter_severity_bias = 1.0 }
-13660=taiga
+13660=forest
 13660 = { winter_severity_bias = 1.0 }
-13661=taiga
+13661=forest
 13661 = { winter_severity_bias = 1.0 }
-13662=forest
+13662=drylands
 13662 = { winter_severity_bias = 1.0 }
-13663=forest
+13663=drylands
 13663 = { winter_severity_bias = 1.0 }
-13664=forest
+13664=drylands
 13664 = { winter_severity_bias = 1.0 }
 13665=drylands
 13665 = { winter_severity_bias = 1.0 }
-13666=drylands
+13666=wetlands
 13666 = { winter_severity_bias = 1.0 }
 13667=drylands
 13667 = { winter_severity_bias = 1.0 }
-13668=drylands
+13668=wetlands
 13668 = { winter_severity_bias = 1.0 }
-13669=wetlands
+13669=forest
 13669 = { winter_severity_bias = 1.0 }
-13670=drylands
+13670=taiga
 13670 = { winter_severity_bias = 1.0 }
-13671=wetlands
+13671=forest
 13671 = { winter_severity_bias = 1.0 }
 13672=forest
 13672 = { winter_severity_bias = 1.0 }
-13673=taiga
+13673=forest
 13673 = { winter_severity_bias = 1.0 }
 13674=forest
 13674 = { winter_severity_bias = 1.0 }
-13675=forest
+13675=taiga
 13675 = { winter_severity_bias = 1.0 }
 13676=forest
 13676 = { winter_severity_bias = 1.0 }
-13677=forest
+13677=taiga
 13677 = { winter_severity_bias = 1.0 }
-13678=taiga
+13678=forest
 13678 = { winter_severity_bias = 1.0 }
 13679=forest
 13679 = { winter_severity_bias = 1.0 }
 13680=taiga
 13680 = { winter_severity_bias = 1.0 }
-13681=forest
+13681=taiga
 13681 = { winter_severity_bias = 1.0 }
-13682=forest
+13682=taiga
 13682 = { winter_severity_bias = 1.0 }
 13683=taiga
 13683 = { winter_severity_bias = 1.0 }
 13684=taiga
 13684 = { winter_severity_bias = 1.0 }
-13685=taiga
+13685=forest
 13685 = { winter_severity_bias = 1.0 }
-13686=taiga
+13686=forest
 13686 = { winter_severity_bias = 1.0 }
-13687=taiga
+13687=forest
 13687 = { winter_severity_bias = 1.0 }
 13688=forest
 13688 = { winter_severity_bias = 1.0 }
@@ -436,27 +436,27 @@
 13692 = { winter_severity_bias = 1.0 }
 13693=forest
 13693 = { winter_severity_bias = 1.0 }
-13694=forest
+13694=taiga
 13694 = { winter_severity_bias = 1.0 }
 13695=forest
 13695 = { winter_severity_bias = 1.0 }
-13696=forest
+13696=taiga
 13696 = { winter_severity_bias = 1.0 }
-13697=taiga
+13697=forest
 13697 = { winter_severity_bias = 1.0 }
-13698=forest
+13698=taiga
 13698 = { winter_severity_bias = 1.0 }
-13699=taiga
+13699=forest
 13699 = { winter_severity_bias = 1.0 }
 13700=forest
 13700 = { winter_severity_bias = 1.0 }
 13701=taiga
 13701 = { winter_severity_bias = 1.0 }
-13702=forest
+13702=taiga
 13702 = { winter_severity_bias = 1.0 }
-13703=forest
+13703=taiga
 13703 = { winter_severity_bias = 1.0 }
-13704=taiga
+13704=forest
 13704 = { winter_severity_bias = 1.0 }
 13705=taiga
 13705 = { winter_severity_bias = 1.0 }
@@ -468,29 +468,29 @@
 13708 = { winter_severity_bias = 1.0 }
 13709=taiga
 13709 = { winter_severity_bias = 1.0 }
-13710=forest
+13710=taiga
 13710 = { winter_severity_bias = 1.0 }
 13711=taiga
 13711 = { winter_severity_bias = 1.0 }
-13712=taiga
+13712=forest
 13712 = { winter_severity_bias = 1.0 }
-13713=taiga
+13713=forest
 13713 = { winter_severity_bias = 1.0 }
 13714=taiga
 13714 = { winter_severity_bias = 1.0 }
 13715=forest
 13715 = { winter_severity_bias = 1.0 }
-13716=forest
+13716=taiga
 13716 = { winter_severity_bias = 1.0 }
 13717=taiga
 13717 = { winter_severity_bias = 1.0 }
-13718=forest
+13718=taiga
 13718 = { winter_severity_bias = 1.0 }
-13719=taiga
+13719=forest
 13719 = { winter_severity_bias = 1.0 }
-13720=taiga
+13720=forest
 13720 = { winter_severity_bias = 1.0 }
-13721=taiga
+13721=forest
 13721 = { winter_severity_bias = 1.0 }
 13722=forest
 13722 = { winter_severity_bias = 1.0 }
@@ -538,25 +538,25 @@
 13743 = { winter_severity_bias = 1.0 }
 13744=forest
 13744 = { winter_severity_bias = 1.0 }
-13745=forest
+13745=taiga
 13745 = { winter_severity_bias = 1.0 }
 13746=forest
 13746 = { winter_severity_bias = 1.0 }
 13747=forest
 13747 = { winter_severity_bias = 1.0 }
-13748=taiga
+13748=forest
 13748 = { winter_severity_bias = 1.0 }
-13749=forest
+13749=drylands
 13749 = { winter_severity_bias = 1.0 }
 13750=forest
 13750 = { winter_severity_bias = 1.0 }
-13751=forest
+13751=drylands
 13751 = { winter_severity_bias = 1.0 }
 13752=drylands
 13752 = { winter_severity_bias = 1.0 }
 13753=drylands
 13753 = { winter_severity_bias = 1.0 }
-13754=drylands
+13754=mountains
 13754 = { winter_severity_bias = 1.0 }
 13755=drylands
 13755 = { winter_severity_bias = 1.0 }
@@ -568,15 +568,15 @@
 13758 = { winter_severity_bias = 1.0 }
 13759=drylands
 13759 = { winter_severity_bias = 1.0 }
-13760=drylands
+13760=wetlands
 13760 = { winter_severity_bias = 1.0 }
-13761=drylands
+13761=forest
 13761 = { winter_severity_bias = 1.0 }
-13762=drylands
+13762=forest
 13762 = { winter_severity_bias = 1.0 }
 13763=drylands
 13763 = { winter_severity_bias = 1.0 }
-13764=drylands
+13764=forest
 13764 = { winter_severity_bias = 1.0 }
 13765=drylands
 13765 = { winter_severity_bias = 1.0 }
@@ -588,7 +588,7 @@
 13768 = { winter_severity_bias = 1.0 }
 13769=drylands
 13769 = { winter_severity_bias = 1.0 }
-13770=mountains
+13770=drylands
 13770 = { winter_severity_bias = 1.0 }
 13771=drylands
 13771 = { winter_severity_bias = 1.0 }
@@ -602,13 +602,13 @@
 13775 = { winter_severity_bias = 1.0 }
 13776=drylands
 13776 = { winter_severity_bias = 1.0 }
-13777=wetlands
+13777=drylands
 13777 = { winter_severity_bias = 1.0 }
 13778=drylands
 13778 = { winter_severity_bias = 1.0 }
-13779=wetlands
+13779=drylands
 13779 = { winter_severity_bias = 1.0 }
-13780=wetlands
+13780=drylands
 13780 = { winter_severity_bias = 1.0 }
 13781=drylands
 13781 = { winter_severity_bias = 1.0 }
@@ -624,7 +624,7 @@
 13786 = { winter_severity_bias = 1.0 }
 13787=drylands
 13787 = { winter_severity_bias = 1.0 }
-13788=drylands
+13788=mountains
 13788 = { winter_severity_bias = 1.0 }
 13789=drylands
 13789 = { winter_severity_bias = 1.0 }
@@ -634,21 +634,21 @@
 13791 = { winter_severity_bias = 1.0 }
 13792=drylands
 13792 = { winter_severity_bias = 1.0 }
-13793=wetlands
+13793=drylands
 13793 = { winter_severity_bias = 1.0 }
-13794=forest
+13794=drylands
 13794 = { winter_severity_bias = 1.0 }
-13795=forest
+13795=wetlands
 13795 = { winter_severity_bias = 1.0 }
-13796=wetlands
+13796=drylands
 13796 = { winter_severity_bias = 1.0 }
 13797=wetlands
 13797 = { winter_severity_bias = 1.0 }
-13798=forest
+13798=wetlands
 13798 = { winter_severity_bias = 1.0 }
-13799=forest
+13799=drylands
 13799 = { winter_severity_bias = 1.0 }
-13800=forest
+13800=drylands
 13800 = { winter_severity_bias = 1.0 }
 13801=drylands
 13801 = { winter_severity_bias = 1.0 }
@@ -660,77 +660,77 @@
 13804 = { winter_severity_bias = 1.0 }
 13805=drylands
 13805 = { winter_severity_bias = 1.0 }
-13806=wetlands
+13806=drylands
 13806 = { winter_severity_bias = 1.0 }
-13807=forest
+13807=drylands
 13807 = { winter_severity_bias = 1.0 }
-13808=forest
+13808=drylands
 13808 = { winter_severity_bias = 1.0 }
 13809=drylands
 13809 = { winter_severity_bias = 1.0 }
-13810=forest
+13810=drylands
 13810 = { winter_severity_bias = 1.0 }
-13811=forest
+13811=wetlands
 13811 = { winter_severity_bias = 1.0 }
-13812=drylands
+13812=forest
 13812 = { winter_severity_bias = 1.0 }
-13813=drylands
+13813=forest
 13813 = { winter_severity_bias = 1.0 }
-13814=drylands
+13814=wetlands
 13814 = { winter_severity_bias = 1.0 }
-13815=drylands
+13815=wetlands
 13815 = { winter_severity_bias = 1.0 }
-13816=mountains
+13816=forest
 13816 = { winter_severity_bias = 1.0 }
-13817=drylands
+13817=forest
 13817 = { winter_severity_bias = 1.0 }
-13818=drylands
+13818=forest
 13818 = { winter_severity_bias = 1.0 }
-13819=drylands
+13819=forest
 13819 = { winter_severity_bias = 1.0 }
-13820=drylands
+13820=forest
 13820 = { winter_severity_bias = 1.0 }
-13821=drylands
+13821=mountains
 13821 = { winter_severity_bias = 1.0 }
 13822=forest
 13822 = { winter_severity_bias = 1.0 }
 13823=forest
 13823 = { winter_severity_bias = 1.0 }
-13824=mountains
+13824=drylands
 13824 = { winter_severity_bias = 1.0 }
-13825=forest
+13825=drylands
 13825 = { winter_severity_bias = 1.0 }
-13826=forest
+13826=drylands
 13826 = { winter_severity_bias = 1.0 }
 13827=drylands
 13827 = { winter_severity_bias = 1.0 }
-13828=drylands
+13828=wetlands
 13828 = { winter_severity_bias = 1.0 }
-13829=drylands
+13829=wetlands
 13829 = { winter_severity_bias = 1.0 }
-13830=drylands
+13830=forest
 13830 = { winter_severity_bias = 1.0 }
-13831=wetlands
+13831=forest
 13831 = { winter_severity_bias = 1.0 }
-13832=wetlands
+13832=forest
 13832 = { winter_severity_bias = 1.0 }
 13833=forest
 13833 = { winter_severity_bias = 1.0 }
-13834=forest
+13834=taiga
 13834 = { winter_severity_bias = 1.0 }
-13835=forest
+13835=drylands
 13835 = { winter_severity_bias = 1.0 }
-13836=forest
+13836=drylands
 13836 = { winter_severity_bias = 1.0 }
 13837=drylands
 13837 = { winter_severity_bias = 1.0 }
-13838=drylands
+13838=forest
 13838 = { winter_severity_bias = 1.0 }
-13839=drylands
+13839=forest
 13839 = { winter_severity_bias = 1.0 }
 13840=forest
 13840 = { winter_severity_bias = 1.0 }
-13841=taiga
+13841=forest
 13841 = { winter_severity_bias = 1.0 }
 13842=forest
 13842 = { winter_severity_bias = 1.0 }
@@ -740,27 +740,27 @@
 13844 = { winter_severity_bias = 1.0 }
 13845=forest
 13845 = { winter_severity_bias = 1.0 }
-13846=forest
+13846=wetlands
 13846 = { winter_severity_bias = 1.0 }
-13847=forest
+13847=drylands
 13847 = { winter_severity_bias = 1.0 }
-13848=forest
+13848=drylands
 13848 = { winter_severity_bias = 1.0 }
 13849=wetlands
 13849 = { winter_severity_bias = 1.0 }
-13850=drylands
+13850=wetlands
 13850 = { winter_severity_bias = 1.0 }
-13851=drylands
+13851=wetlands
 13851 = { winter_severity_bias = 1.0 }
 13852=wetlands
 13852 = { winter_severity_bias = 1.0 }
 13853=wetlands
 13853 = { winter_severity_bias = 1.0 }
-13854=wetlands
+13854=forest
 13854 = { winter_severity_bias = 1.0 }
 13855=wetlands
 13855 = { winter_severity_bias = 1.0 }
-13856=wetlands
+13856=forest
 13856 = { winter_severity_bias = 1.0 }
 13857=forest
 13857 = { winter_severity_bias = 1.0 }
@@ -770,77 +770,77 @@
 13859 = { winter_severity_bias = 1.0 }
 13860=forest
 13860 = { winter_severity_bias = 1.0 }
-13861=wetlands
+13861=forest
 13861 = { winter_severity_bias = 1.0 }
 13862=forest
 13862 = { winter_severity_bias = 1.0 }
 13863=forest
 13863 = { winter_severity_bias = 1.0 }
-13864=forest
+13864=wetlands
 13864 = { winter_severity_bias = 1.0 }
 13865=forest
 13865 = { winter_severity_bias = 1.0 }
 13866=forest
 13866 = { winter_severity_bias = 1.0 }
-13867=wetlands
+13867=forest
 13867 = { winter_severity_bias = 1.0 }
-13868=wetlands
+13868=mountains
 13868 = { winter_severity_bias = 1.0 }
-13869=wetlands
+13869=forest
 13869 = { winter_severity_bias = 1.0 }
-13870=wetlands
+13870=mountains
 13870 = { winter_severity_bias = 1.0 }
-13871=wetlands
+13871=forest
 13871 = { winter_severity_bias = 1.0 }
 13872=wetlands
 13872 = { winter_severity_bias = 1.0 }
-13873=drylands
+13873=wetlands
 13873 = { winter_severity_bias = 1.0 }
-13874=wetlands
+13874=forest
 13874 = { winter_severity_bias = 1.0 }
-13875=wetlands
+13875=forest
 13875 = { winter_severity_bias = 1.0 }
 13876=wetlands
 13876 = { winter_severity_bias = 1.0 }
-13877=wetlands
+13877=forest
 13877 = { winter_severity_bias = 1.0 }
-13878=wetlands
+13878=forest
 13878 = { winter_severity_bias = 1.0 }
-13879=wetlands
+13879=taiga
 13879 = { winter_severity_bias = 1.0 }
 13880=forest
 13880 = { winter_severity_bias = 1.0 }
-13881=wetlands
+13881=taiga
 13881 = { winter_severity_bias = 1.0 }
-13882=wetlands
+13882=taiga
 13882 = { winter_severity_bias = 1.0 }
-13883=wetlands
+13883=forest
 13883 = { winter_severity_bias = 1.0 }
-13884=wetlands
+13884=mountains
 13884 = { winter_severity_bias = 1.0 }
-13885=wetlands
+13885=forest
 13885 = { winter_severity_bias = 1.0 }
-13886=wetlands
+13886=forest
 13886 = { winter_severity_bias = 1.0 }
-13887=wetlands
+13887=forest
 13887 = { winter_severity_bias = 1.0 }
-13888=wetlands
+13888=forest
 13888 = { winter_severity_bias = 1.0 }
-13889=wetlands
+13889=forest
 13889 = { winter_severity_bias = 1.0 }
-13890=wetlands
+13890=forest
 13890 = { winter_severity_bias = 1.0 }
 13891=forest
 13891 = { winter_severity_bias = 1.0 }
-13892=wetlands
+13892=forest
 13892 = { winter_severity_bias = 1.0 }
-13893=wetlands
+13893=forest
 13893 = { winter_severity_bias = 1.0 }
 13894=forest
 13894 = { winter_severity_bias = 1.0 }
-13895=wetlands
+13895=forest
 13895 = { winter_severity_bias = 1.0 }
-13896=wetlands
+13896=forest
 13896 = { winter_severity_bias = 1.0 }
 13897=forest
 13897 = { winter_severity_bias = 1.0 }
@@ -848,15 +848,15 @@
 13898 = { winter_severity_bias = 1.0 }
 13899=forest
 13899 = { winter_severity_bias = 1.0 }
-13900=wetlands
+13900=forest
 13900 = { winter_severity_bias = 1.0 }
-13901=wetlands
+13901=forest
 13901 = { winter_severity_bias = 1.0 }
 13902=forest
 13902 = { winter_severity_bias = 1.0 }
-13903=wetlands
+13903=forest
 13903 = { winter_severity_bias = 1.0 }
-13904=wetlands
+13904=taiga
 13904 = { winter_severity_bias = 1.0 }
 13905=wetlands
 13905 = { winter_severity_bias = 1.0 }
@@ -866,39 +866,39 @@
 13907 = { winter_severity_bias = 1.0 }
 13908=forest
 13908 = { winter_severity_bias = 1.0 }
-13909=mountains
+13909=forest
 13909 = { winter_severity_bias = 1.0 }
-13910=forest
+13910=wetlands
 13910 = { winter_severity_bias = 1.0 }
-13911=mountains
+13911=forest
 13911 = { winter_severity_bias = 1.0 }
 13912=forest
 13912 = { winter_severity_bias = 1.0 }
-13913=wetlands
+13913=forest
 13913 = { winter_severity_bias = 1.0 }
-13914=wetlands
+13914=forest
 13914 = { winter_severity_bias = 1.0 }
-13915=forest
+13915=wetlands
 13915 = { winter_severity_bias = 1.0 }
-13916=forest
+13916=wetlands
 13916 = { winter_severity_bias = 1.0 }
-13917=wetlands
+13917=forest
 13917 = { winter_severity_bias = 1.0 }
-13918=forest
+13918=wetlands
 13918 = { winter_severity_bias = 1.0 }
-13919=forest
+13919=wetlands
 13919 = { winter_severity_bias = 1.0 }
-13920=taiga
+13920=wetlands
 13920 = { winter_severity_bias = 1.0 }
 13921=forest
 13921 = { winter_severity_bias = 1.0 }
-13922=taiga
+13922=wetlands
 13922 = { winter_severity_bias = 1.0 }
-13923=taiga
+13923=wetlands
 13923 = { winter_severity_bias = 1.0 }
 13924=forest
 13924 = { winter_severity_bias = 1.0 }
-13925=mountains
+13925=forest
 13925 = { winter_severity_bias = 1.0 }
 13926=forest
 13926 = { winter_severity_bias = 1.0 }
@@ -906,7 +906,7 @@
 13927 = { winter_severity_bias = 1.0 }
 13928=forest
 13928 = { winter_severity_bias = 1.0 }
-13929=forest
+13929=wetlands
 13929 = { winter_severity_bias = 1.0 }
 13930=forest
 13930 = { winter_severity_bias = 1.0 }
@@ -914,7 +914,7 @@
 13931 = { winter_severity_bias = 1.0 }
 13932=forest
 13932 = { winter_severity_bias = 1.0 }
-13933=forest
+13933=wetlands
 13933 = { winter_severity_bias = 1.0 }
 13934=forest
 13934 = { winter_severity_bias = 1.0 }
@@ -924,65 +924,65 @@
 13936 = { winter_severity_bias = 1.0 }
 13937=forest
 13937 = { winter_severity_bias = 1.0 }
-13938=forest
+13938=wetlands
 13938 = { winter_severity_bias = 1.0 }
-13939=forest
+13939=wetlands
 13939 = { winter_severity_bias = 1.0 }
-13940=forest
+13940=wetlands
 13940 = { winter_severity_bias = 1.0 }
-13941=forest
+13941=wetlands
 13941 = { winter_severity_bias = 1.0 }
-13942=forest
+13942=wetlands
 13942 = { winter_severity_bias = 1.0 }
-13943=forest
+13943=wetlands
 13943 = { winter_severity_bias = 1.0 }
-13944=forest
+13944=drylands
 13944 = { winter_severity_bias = 1.0 }
-13945=taiga
+13945=wetlands
 13945 = { winter_severity_bias = 1.0 }
-13946=forest
+13946=wetlands
 13946 = { winter_severity_bias = 1.0 }
-13947=forest
+13947=wetlands
 13947 = { winter_severity_bias = 1.0 }
-13948=forest
+13948=wetlands
 13948 = { winter_severity_bias = 1.0 }
-13949=forest
+13949=wetlands
 13949 = { winter_severity_bias = 1.0 }
-13950=forest
+13950=wetlands
 13950 = { winter_severity_bias = 1.0 }
 13951=forest
 13951 = { winter_severity_bias = 1.0 }
-13952=forest
+13952=wetlands
 13952 = { winter_severity_bias = 1.0 }
-13953=mountains
+13953=wetlands
 13953 = { winter_severity_bias = 1.0 }
-13954=forest
+13954=wetlands
 13954 = { winter_severity_bias = 1.0 }
-13955=forest
+13955=wetlands
 13955 = { winter_severity_bias = 1.0 }
-13956=forest
+13956=wetlands
 13956 = { winter_severity_bias = 1.0 }
-13957=forest
+13957=wetlands
 13957 = { winter_severity_bias = 1.0 }
-13958=forest
+13958=wetlands
 13958 = { winter_severity_bias = 1.0 }
-13959=forest
+13959=wetlands
 13959 = { winter_severity_bias = 1.0 }
-13960=forest
+13960=wetlands
 13960 = { winter_severity_bias = 1.0 }
-13961=forest
+13961=wetlands
 13961 = { winter_severity_bias = 1.0 }
-13962=taiga
+13962=forest
 13962 = { winter_severity_bias = 1.0 }
-13963=forest
+13963=wetlands
 13963 = { winter_severity_bias = 1.0 }
-13964=mountains
+13964=wetlands
 13964 = { winter_severity_bias = 1.0 }
-13965=mountains
+13965=forest
 13965 = { winter_severity_bias = 1.0 }
-13966=forest
+13966=wetlands
 13966 = { winter_severity_bias = 1.0 }
-13967=forest
+13967=wetlands
 13967 = { winter_severity_bias = 1.0 }
 13968=forest
 13968 = { winter_severity_bias = 1.0 }
@@ -990,15 +990,15 @@
 13969 = { winter_severity_bias = 1.0 }
 13970=forest
 13970 = { winter_severity_bias = 1.0 }
-13971=forest
+13971=wetlands
 13971 = { winter_severity_bias = 1.0 }
-13972=forest
+13972=wetlands
 13972 = { winter_severity_bias = 1.0 }
 13973=forest
 13973 = { winter_severity_bias = 1.0 }
-13974=forest
+13974=wetlands
 13974 = { winter_severity_bias = 1.0 }
-13975=forest
+13975=wetlands
 13975 = { winter_severity_bias = 1.0 }
 13976=forest
 13976 = { winter_severity_bias = 1.0 }
@@ -1010,17 +1010,17 @@
 13979 = { winter_severity_bias = 1.0 }
 13980=forest
 13980 = { winter_severity_bias = 1.0 }
-13981=mountains
+13981=forest
 13981 = { winter_severity_bias = 1.0 }
-13982=taiga
+13982=forest
 13982 = { winter_severity_bias = 1.0 }
-13983=forest
+13983=mountains
 13983 = { winter_severity_bias = 1.0 }
 13984=forest
 13984 = { winter_severity_bias = 1.0 }
 13985=forest
 13985 = { winter_severity_bias = 1.0 }
-13986=taiga
+13986=forest
 13986 = { winter_severity_bias = 1.0 }
 13987=forest
 13987 = { winter_severity_bias = 1.0 }
@@ -1032,25 +1032,25 @@
 13990 = { winter_severity_bias = 1.0 }
 13991=forest
 13991 = { winter_severity_bias = 1.0 }
-13992=forest
+13992=taiga
 13992 = { winter_severity_bias = 1.0 }
 13993=forest
 13993 = { winter_severity_bias = 1.0 }
 13994=mountains
 13994 = { winter_severity_bias = 1.0 }
-13995=forest
+13995=mountains
 13995 = { winter_severity_bias = 1.0 }
 13996=forest
 13996 = { winter_severity_bias = 1.0 }
-13997=taiga
+13997=forest
 13997 = { winter_severity_bias = 1.0 }
-13998=taiga
+13998=forest
 13998 = { winter_severity_bias = 1.0 }
 13999=forest
 13999 = { winter_severity_bias = 1.0 }
 14000=forest
 14000 = { winter_severity_bias = 1.0 }
-14001=taiga
+14001=forest
 14001 = { winter_severity_bias = 1.0 }
 14002=forest
 14002 = { winter_severity_bias = 1.0 }
@@ -1058,21 +1058,21 @@
 14003 = { winter_severity_bias = 1.0 }
 14004=forest
 14004 = { winter_severity_bias = 1.0 }
-14005=mountains
+14005=forest
 14005 = { winter_severity_bias = 1.0 }
-14006=taiga
+14006=forest
 14006 = { winter_severity_bias = 1.0 }
-14007=mountains
+14007=forest
 14007 = { winter_severity_bias = 1.0 }
-14008=taiga
+14008=forest
 14008 = { winter_severity_bias = 1.0 }
 14009=forest
 14009 = { winter_severity_bias = 1.0 }
 14010=forest
 14010 = { winter_severity_bias = 1.0 }
-14011=forest
+14011=mountains
 14011 = { winter_severity_bias = 1.0 }
-14012=forest
+14012=taiga
 14012 = { winter_severity_bias = 1.0 }
 14013=forest
 14013 = { winter_severity_bias = 1.0 }
@@ -1080,7 +1080,7 @@
 14014 = { winter_severity_bias = 1.0 }
 14015=forest
 14015 = { winter_severity_bias = 1.0 }
-14016=forest
+14016=taiga
 14016 = { winter_severity_bias = 1.0 }
 14017=forest
 14017 = { winter_severity_bias = 1.0 }
@@ -1096,21 +1096,21 @@
 14022 = { winter_severity_bias = 1.0 }
 14023=forest
 14023 = { winter_severity_bias = 1.0 }
-14024=forest
+14024=mountains
 14024 = { winter_severity_bias = 1.0 }
 14025=forest
 14025 = { winter_severity_bias = 1.0 }
 14026=forest
 14026 = { winter_severity_bias = 1.0 }
-14027=wetlands
+14027=taiga
 14027 = { winter_severity_bias = 1.0 }
-14028=forest
+14028=taiga
 14028 = { winter_severity_bias = 1.0 }
 14029=forest
 14029 = { winter_severity_bias = 1.0 }
 14030=forest
 14030 = { winter_severity_bias = 1.0 }
-14031=forest
+14031=taiga
 14031 = { winter_severity_bias = 1.0 }
 14032=forest
 14032 = { winter_severity_bias = 1.0 }
@@ -1118,43 +1118,43 @@
 14033 = { winter_severity_bias = 1.0 }
 14034=forest
 14034 = { winter_severity_bias = 1.0 }
-14035=forest
+14035=mountains
 14035 = { winter_severity_bias = 1.0 }
-14036=forest
+14036=taiga
 14036 = { winter_severity_bias = 1.0 }
-14037=forest
+14037=mountains
 14037 = { winter_severity_bias = 1.0 }
-14038=forest
+14038=taiga
 14038 = { winter_severity_bias = 1.0 }
 14039=forest
 14039 = { winter_severity_bias = 1.0 }
-14040=taiga
+14040=forest
 14040 = { winter_severity_bias = 1.0 }
-14041=taiga
+14041=forest
 14041 = { winter_severity_bias = 1.0 }
-14042=taiga
+14042=forest
 14042 = { winter_severity_bias = 1.0 }
 14043=forest
 14043 = { winter_severity_bias = 1.0 }
 14044=forest
 14044 = { winter_severity_bias = 1.0 }
-14045=taiga
+14045=forest
 14045 = { winter_severity_bias = 1.0 }
 14046=forest
 14046 = { winter_severity_bias = 1.0 }
-14047=taiga
+14047=forest
 14047 = { winter_severity_bias = 1.0 }
 14048=forest
 14048 = { winter_severity_bias = 1.0 }
-14049=taiga
+14049=forest
 14049 = { winter_severity_bias = 1.0 }
-14050=taiga
+14050=forest
 14050 = { winter_severity_bias = 1.0 }
 14051=forest
 14051 = { winter_severity_bias = 1.0 }
 14052=forest
 14052 = { winter_severity_bias = 1.0 }
-14053=wetlands
+14053=forest
 14053 = { winter_severity_bias = 1.0 }
 14054=forest
 14054 = { winter_severity_bias = 1.0 }
@@ -1162,9 +1162,9 @@
 14055 = { winter_severity_bias = 1.0 }
 14056=forest
 14056 = { winter_severity_bias = 1.0 }
-14057=forest
+14057=wetlands
 14057 = { winter_severity_bias = 1.0 }
-14058=wetlands
+14058=forest
 14058 = { winter_severity_bias = 1.0 }
 14059=forest
 14059 = { winter_severity_bias = 1.0 }
@@ -1174,43 +1174,43 @@
 14061 = { winter_severity_bias = 1.0 }
 14062=forest
 14062 = { winter_severity_bias = 1.0 }
-14063=wetlands
+14063=forest
 14063 = { winter_severity_bias = 1.0 }
-14064=wetlands
+14064=forest
 14064 = { winter_severity_bias = 1.0 }
 14065=forest
 14065 = { winter_severity_bias = 1.0 }
-14066=wetlands
+14066=forest
 14066 = { winter_severity_bias = 1.0 }
-14067=wetlands
+14067=forest
 14067 = { winter_severity_bias = 1.0 }
-14068=wetlands
+14068=forest
 14068 = { winter_severity_bias = 1.0 }
 14069=forest
 14069 = { winter_severity_bias = 1.0 }
-14070=wetlands
+14070=taiga
 14070 = { winter_severity_bias = 1.0 }
-14071=wetlands
+14071=taiga
 14071 = { winter_severity_bias = 1.0 }
-14072=forest
+14072=taiga
 14072 = { winter_severity_bias = 1.0 }
 14073=forest
 14073 = { winter_severity_bias = 1.0 }
 14074=forest
 14074 = { winter_severity_bias = 1.0 }
-14075=forest
+14075=taiga
 14075 = { winter_severity_bias = 1.0 }
 14076=forest
 14076 = { winter_severity_bias = 1.0 }
-14077=wetlands
+14077=taiga
 14077 = { winter_severity_bias = 1.0 }
 14078=forest
 14078 = { winter_severity_bias = 1.0 }
-14079=forest
+14079=taiga
 14079 = { winter_severity_bias = 1.0 }
-14080=forest
+14080=taiga
 14080 = { winter_severity_bias = 1.0 }
-14081=wetlands
+14081=forest
 14081 = { winter_severity_bias = 1.0 }
 14082=forest
 14082 = { winter_severity_bias = 1.0 }
@@ -1226,13 +1226,13 @@
 14087 = { winter_severity_bias = 1.0 }
 14088=forest
 14088 = { winter_severity_bias = 1.0 }
-14089=forest
+14089=taiga
 14089 = { winter_severity_bias = 1.0 }
 14090=forest
 14090 = { winter_severity_bias = 1.0 }
 14091=forest
 14091 = { winter_severity_bias = 1.0 }
-14092=taiga
+14092=forest
 14092 = { winter_severity_bias = 1.0 }
 14093=forest
 14093 = { winter_severity_bias = 1.0 }
@@ -1240,81 +1240,81 @@
 14094 = { winter_severity_bias = 1.0 }
 14095=forest
 14095 = { winter_severity_bias = 1.0 }
-14096=forest
+14096=taiga
 14096 = { winter_severity_bias = 1.0 }
-14097=forest
+14097=taiga
 14097 = { winter_severity_bias = 1.0 }
 14098=forest
 14098 = { winter_severity_bias = 1.0 }
-14099=taiga
+14099=forest
 14099 = { winter_severity_bias = 1.0 }
-14100=taiga
+14100=forest
 14100 = { winter_severity_bias = 1.0 }
 14101=forest
 14101 = { winter_severity_bias = 1.0 }
-14102=forest
+14102=taiga
 14102 = { winter_severity_bias = 1.0 }
-14103=forest
+14103=taiga
 14103 = { winter_severity_bias = 1.0 }
-14104=forest
+14104=taiga
 14104 = { winter_severity_bias = 1.0 }
-14105=taiga
+14105=forest
 14105 = { winter_severity_bias = 1.0 }
-14106=taiga
+14106=forest
 14106 = { winter_severity_bias = 1.0 }
-14107=taiga
+14107=forest
 14107 = { winter_severity_bias = 1.0 }
 14108=forest
 14108 = { winter_severity_bias = 1.0 }
 14109=forest
 14109 = { winter_severity_bias = 1.0 }
-14110=forest
+14110=taiga
 14110 = { winter_severity_bias = 1.0 }
 14111=forest
 14111 = { winter_severity_bias = 1.0 }
-14112=forest
+14112=taiga
 14112 = { winter_severity_bias = 1.0 }
-14113=taiga
+14113=forest
 14113 = { winter_severity_bias = 1.0 }
-14114=forest
+14114=taiga
 14114 = { winter_severity_bias = 1.0 }
 14115=taiga
 14115 = { winter_severity_bias = 1.0 }
 14116=forest
 14116 = { winter_severity_bias = 1.0 }
-14117=taiga
+14117=forest
 14117 = { winter_severity_bias = 1.0 }
-14118=taiga
+14118=forest
 14118 = { winter_severity_bias = 1.0 }
-14119=mountains
+14119=forest
 14119 = { winter_severity_bias = 1.0 }
 14120=forest
 14120 = { winter_severity_bias = 1.0 }
-14121=forest
+14121=taiga
 14121 = { winter_severity_bias = 1.0 }
-14122=forest
+14122=taiga
 14122 = { winter_severity_bias = 1.0 }
-14123=forest
+14123=mountains
 14123 = { winter_severity_bias = 1.0 }
 14124=forest
 14124 = { winter_severity_bias = 1.0 }
 14125=taiga
 14125 = { winter_severity_bias = 1.0 }
-14126=taiga
+14126=forest
 14126 = { winter_severity_bias = 1.0 }
 14127=forest
 14127 = { winter_severity_bias = 1.0 }
-14128=taiga
+14128=forest
 14128 = { winter_severity_bias = 1.0 }
-14129=forest
+14129=taiga
 14129 = { winter_severity_bias = 1.0 }
-14130=forest
+14130=taiga
 14130 = { winter_severity_bias = 1.0 }
 14131=forest
 14131 = { winter_severity_bias = 1.0 }
-14132=taiga
+14132=forest
 14132 = { winter_severity_bias = 1.0 }
-14133=taiga
+14133=forest
 14133 = { winter_severity_bias = 1.0 }
 14134=forest
 14134 = { winter_severity_bias = 1.0 }
@@ -1322,27 +1322,27 @@
 14135 = { winter_severity_bias = 1.0 }
 14136=forest
 14136 = { winter_severity_bias = 1.0 }
-14137=forest
+14137=drylands
 14137 = { winter_severity_bias = 1.0 }
-14138=forest
+14138=wetlands
 14138 = { winter_severity_bias = 1.0 }
-14139=forest
+14139=mountains
 14139 = { winter_severity_bias = 1.0 }
-14140=drylands
+14140=mountains
 14140 = { winter_severity_bias = 1.0 }
-14141=wetlands
+14141=forest
 14141 = { winter_severity_bias = 1.0 }
-14142=mountains
+14142=forest
 14142 = { winter_severity_bias = 1.0 }
-14143=mountains
+14143=forest
 14143 = { winter_severity_bias = 1.0 }
-14144=forest
+14144=taiga
 14144 = { winter_severity_bias = 1.0 }
 14145=forest
 14145 = { winter_severity_bias = 1.0 }
 14146=forest
 14146 = { winter_severity_bias = 1.0 }
-14147=taiga
+14147=forest
 14147 = { winter_severity_bias = 1.0 }
 14148=forest
 14148 = { winter_severity_bias = 1.0 }
@@ -1400,19 +1400,19 @@
 14174 = { winter_severity_bias = 1.0 }
 14175=forest
 14175 = { winter_severity_bias = 1.0 }
-14176=forest
+14176=wetlands
 14176 = { winter_severity_bias = 1.0 }
-14177=forest
+14177=wetlands
 14177 = { winter_severity_bias = 1.0 }
-14178=forest
+14178=wetlands
 14178 = { winter_severity_bias = 1.0 }
 14179=wetlands
 14179 = { winter_severity_bias = 1.0 }
-14180=wetlands
+14180=drylands
 14180 = { winter_severity_bias = 1.0 }
-14181=wetlands
+14181=drylands
 14181 = { winter_severity_bias = 1.0 }
-14182=wetlands
+14182=drylands
 14182 = { winter_severity_bias = 1.0 }
 14183=drylands
 14183 = { winter_severity_bias = 1.0 }
@@ -1428,21 +1428,21 @@
 14188 = { winter_severity_bias = 1.0 }
 14189=drylands
 14189 = { winter_severity_bias = 1.0 }
-14190=drylands
+14190=forest
 14190 = { winter_severity_bias = 1.0 }
 14191=drylands
 14191 = { winter_severity_bias = 1.0 }
 14192=drylands
 14192 = { winter_severity_bias = 1.0 }
-14193=forest
+14193=drylands
 14193 = { winter_severity_bias = 1.0 }
 14194=drylands
 14194 = { winter_severity_bias = 1.0 }
 14195=drylands
 14195 = { winter_severity_bias = 1.0 }
-14196=drylands
+14196=wetlands
 14196 = { winter_severity_bias = 1.0 }
-14197=drylands
+14197=wetlands
 14197 = { winter_severity_bias = 1.0 }
 14198=drylands
 14198 = { winter_severity_bias = 1.0 }
@@ -1452,7 +1452,7 @@
 14200 = { winter_severity_bias = 1.0 }
 14201=drylands
 14201 = { winter_severity_bias = 1.0 }
-14202=wetlands
+14202=drylands
 14202 = { winter_severity_bias = 1.0 }
 14203=wetlands
 14203 = { winter_severity_bias = 1.0 }
@@ -1462,39 +1462,39 @@
 14205 = { winter_severity_bias = 1.0 }
 14206=wetlands
 14206 = { winter_severity_bias = 1.0 }
-14207=drylands
+14207=forest
 14207 = { winter_severity_bias = 1.0 }
-14208=drylands
+14208=forest
 14208 = { winter_severity_bias = 1.0 }
-14209=wetlands
+14209=forest
 14209 = { winter_severity_bias = 1.0 }
-14210=forest
+14210=wetlands
 14210 = { winter_severity_bias = 1.0 }
-14211=forest
+14211=wetlands
 14211 = { winter_severity_bias = 1.0 }
-14212=forest
+14212=wetlands
 14212 = { winter_severity_bias = 1.0 }
-14213=wetlands
+14213=drylands
 14213 = { winter_severity_bias = 1.0 }
-14214=wetlands
+14214=drylands
 14214 = { winter_severity_bias = 1.0 }
-14215=wetlands
+14215=drylands
 14215 = { winter_severity_bias = 1.0 }
 14216=drylands
 14216 = { winter_severity_bias = 1.0 }
-14217=drylands
+14217=wetlands
 14217 = { winter_severity_bias = 1.0 }
-14218=drylands
+14218=wetlands
 14218 = { winter_severity_bias = 1.0 }
-14219=drylands
+14219=wetlands
 14219 = { winter_severity_bias = 1.0 }
 14220=wetlands
 14220 = { winter_severity_bias = 1.0 }
-14221=wetlands
+14221=drylands
 14221 = { winter_severity_bias = 1.0 }
-14222=wetlands
+14222=drylands
 14222 = { winter_severity_bias = 1.0 }
-14223=wetlands
+14223=drylands
 14223 = { winter_severity_bias = 1.0 }
 14224=drylands
 14224 = { winter_severity_bias = 1.0 }
@@ -1504,21 +1504,21 @@
 14226 = { winter_severity_bias = 1.0 }
 14227=drylands
 14227 = { winter_severity_bias = 1.0 }
-14228=drylands
+14228=forest
 14228 = { winter_severity_bias = 1.0 }
-14229=drylands
+14229=forest
 14229 = { winter_severity_bias = 1.0 }
-14230=drylands
+14230=forest
 14230 = { winter_severity_bias = 1.0 }
 14231=forest
 14231 = { winter_severity_bias = 1.0 }
-14232=forest
+14232=wetlands
 14232 = { winter_severity_bias = 1.0 }
-14233=forest
+14233=wetlands
 14233 = { winter_severity_bias = 1.0 }
-14234=forest
+14234=wetlands
 14234 = { winter_severity_bias = 1.0 }
-14235=wetlands
+14235=drylands
 14235 = { winter_severity_bias = 1.0 }
 14236=wetlands
 14236 = { winter_severity_bias = 1.0 }
@@ -1526,13 +1526,7 @@
 14237 = { winter_severity_bias = 1.0 }
 14238=drylands
 14238 = { winter_severity_bias = 1.0 }
-14239=wetlands
+14239=drylands
 14239 = { winter_severity_bias = 1.0 }
-14240=wetlands
+14240=drylands
 14240 = { winter_severity_bias = 1.0 }
-14241=drylands
-14241 = { winter_severity_bias = 1.0 }
-14242=drylands
-14242 = { winter_severity_bias = 1.0 }
-14243=drylands
-14243 = { winter_severity_bias = 1.0 }
