@@ -1,1 +1,65 @@
-﻿
+﻿###########################################################################
+# World Regions
+#	These groups are mutually exclusive on the same tier & should cover every part of the map
+###########################################################################
+
+world_europe_east = {
+	duchies = {
+		#Wendish minus Pomerania minus Bohemia
+		d_mazovia d_upper_silesia d_lower_silesia d_lesser_poland d_wielkopolska d_kuyavia d_livonia d_prussia d_masuria d_grodno d_pinsk d_minsk d_polotsk d_smolensk d_lithuanians d_sudovia d_courland d_semigallia d_latgalians d_samogitia
+		# d_greater_poland d_silesia d_yatviags
+		#Russia
+		d_novgorod d_vepsia d_luki d_kiev d_karachev d_novosil d_opolye d_nizhny_novgorod d_turov d_chernigov d_ryazan d_pereyaslavl
+		# d_beloozero d_pskov
+		#Bjarmaland
+		d_biarmia d_vologda d_chudia d_ustyug
+		#Galicia-Volhynia
+		d_volhynia d_halych d_cherven_cities
+		#Moldavia
+		d_moldova d_bugeac d_bukovina
+		#West Perm
+		# d_hlynov d_bjarmia
+		#Hungary
+		d_visegrad d_somogy d_nyitra d_ungvar d_transcarpathia d_transylvania d_bihar d_temes d_bacs d_gyor d_syrmia
+		#Estonia
+		d_esthonia
+
+		# (VK) Ural
+		d_ust_sysola d_vorkuta d_vyatka d_arkhangelsk
+	}
+}
+
+world_siberia = {
+	duchies = {
+		#Western Siberia
+		d_ostyaki d_konda d_pelym d_kazym d_sibir d_ishim d_tara d_lanikaz
+		d_salair d_aley d_altaishan d_ala_tau d_vasyugan_mire d_baraba_steppe d_kulyndy_steppe
+		#Eastern Siberia
+		d_khakass_hollow d_blue_khakassia d_shoria d_kargassia d_eastern_sayan
+		d_bargujin_tukum d_dauria d_baigaluuls d_tsagaanbaigal
+		d_yenisei_kan d_chuna_valley d_lena d_angara
+
+		# (VK) Siberia
+		d_katanga d_qashliq d_yenisei d_mangazeya d_vitim d_tobolsk d_anabyr
+	}
+}
+
+world_asia_north_east = {
+	duchies = {
+		#Khitan/Liao
+		d_LIAO_zhongjing d_LIAO_dongjing d_liaoxi d_yanyun_yuyi
+		#Balhae
+		d_BAL_parhae d_BAL_moe_su d_BAL_buyeo d_BAL_amnok_jangryeong d_BAL_southern_balhae d_BAL_cheolli
+		d_BAL_hoewon d_BAL_dongpyeong d_BAL_yeojintang d_BAL_anwon
+		#k_amur
+		d_eman_boli d_eman_sikhotebei d_eman_samagero d_eman_nivkhia d_eman_amar d_eman_bureya
+		# Shiwei
+		d_SW_lingxiguo d_SW_qingxingan d_SW_puyudao d_SW_ruzheguo  d_SW_sushenguo
+
+		# (VK) East Siberia
+		d_chukchee d_kamchatka d_chuvan d_yandin d_amga d_upper_lena d_lower_lena d_laptev_coast d_indigirka
+		d_east_stanovoi d_onoid d_okhotsk_coast d_kolyma d_middle_lena d_west_stanovoi d_anadyr d_yakutia
+		# (VK) Outer Manchuria
+		d_selemdzha d_middle_amur
+	}
+}
