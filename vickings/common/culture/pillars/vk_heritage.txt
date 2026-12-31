@@ -5,5 +5,40 @@
 			HERITAGE = heritage_african_diaspora
 		}
 	}
+	parameters = {
+		housing_fruit_demand = yes
+		court_finery_textiles_demand = yes
+		votive_silver_demand = yes
+	}
 	audio_parameter = mena
+}
+
+heritage_yukaghir = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_yukaghir
+		}
+	}
+	parameters = {
+		housing_honey_demand = yes
+		court_finery_furs_demand = yes
+		votive_copper_demand = yes
+	}
+	audio_parameter = sea
+}
+
+heritage_kamchatkan = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_kamchatkan
+		}
+	}
+	parameters = {
+		housing_honey_demand = yes
+		court_finery_furs_demand = yes
+		votive_copper_demand = yes
+	}
+	audio_parameter = sea
 }

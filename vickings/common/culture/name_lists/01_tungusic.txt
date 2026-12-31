@@ -26,3 +26,43 @@
 	founder_named_dynasties = yes	
 	house_based_map_names = yes
 }
+
+name_list_even = {	
+
+	dynasty_name_first = yes
+	dynasty_names = {
+		"dynn_Khorints"
+		"dynn_Tabangut"
+		"dynn_Sartul"
+		"dynn_Daur"
+		"dynn_Khorchin"
+		"dynn_Bulagat"
+		"dynn_Ekhirit"
+		"dynn_Khongodor"
+	}
+	cadet_dynasty_names = {
+		"dynn_Khorints"
+		"dynn_Tabangut"
+		"dynn_Sartul"
+		"dynn_Daur"
+		"dynn_Khorchin"
+		"dynn_Bulagat"
+		"dynn_Ekhirit"
+		"dynn_Khongodor"
+	}
+	
+	male_names = {
+		Aiaan Atch_ytagyn Giv_ynkeev Nute_nli Gyrgol_gyrgyn Tanat Darkhan Dokhsun Duolan Dygyn Dulustaan Kyytymei 
+		Kencheeri Keskil Manchaary Michil Modun Nurgun Nuolan Sulustaan Tolluman Timir Tygyn Tuskul Uolan Ergis 
+		Erchim Erkin Yrgel Kharyskhan
+		Alitet Bombogor Khadiul
+	}
+	female_names = {
+		Naryiaana Aiyyna Kydaana Tuskulaana Khaarchaana Temulen Borte Mandukhai Samar Zaufishan
+		Hulichan Garpancha Tymancha
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	founder_named_dynasties = yes	
+	house_based_map_names = yes
+}

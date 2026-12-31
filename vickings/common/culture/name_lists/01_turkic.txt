@@ -1,0 +1,28 @@
+﻿name_list_sakha = {
+
+	cadet_dynasty_names = {
+		"dynn_Badarhan"
+		"dynn_Tabangut"
+	}
+	
+	dynasty_names = {
+		"dynn_Badarhan"
+		"dynn_Tabangut"
+	}
+
+	male_names = {
+		Aysen Nyurgun Elley Aytal Manchaary Ayaal Michil Keskil Ayhal Uygulaan Aisien Aiy Aldan Nurgun Tygyn Uygun Doydu Dulus Duluskhaan
+		
+	}
+	female_names = {
+		Tuyaara Sardaana Kunney Sayyyna Nyurguyaana Karachaane Uruydaana Sayaana Sahayaana Tuskulaana Kaskilaane Naryyanaa Saskylaana
+		Ayta Aldaana Algystaana Dalaana Dalbara Doyduuna Nurguhuna Sargylaana Sulustaana Tuluktaana Uygulaana
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	founder_named_dynasties = yes
+	house_based_map_names = yes
+	
+	patronym_suffix_male = "dynnpat_suf_uola"
+	patronym_suffix_female = "dynnpat_suf_kyyha"
+}

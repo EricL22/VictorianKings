@@ -231,7 +231,7 @@
 13541 = {	# b_selemde
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13542 = {	# b_burunda
 	holding = none
@@ -254,7 +254,7 @@
 13548 = {	# b_upper_nioman
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13549 = {	# b_akishma
 	holding = none
@@ -268,12 +268,12 @@
 13552 = {	# b_suluk
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13553 = {	# b_shantar
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13554 = {	# b_torom
 	holding = none
@@ -284,7 +284,7 @@
 13556 = {	# b_kukan
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13557 = {	# b_kur
 	holding = none
@@ -292,7 +292,7 @@
 13558 = {	# b_chumikan
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13559 = {	# b_udskoye
 	holding = none
@@ -303,7 +303,7 @@
 13561 = {	# b_yakesa
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13562 = {	# b_amazar
 	holding = none
@@ -317,7 +317,7 @@
 13565 = {	# b_gilyuy
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13566 = {	# b_bryante
 	holding = none
@@ -337,12 +337,12 @@
 13571 = {	# b_bir_amur
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13572 = {	# b_gromatukha
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13573 = {	# b_birma
 	holding = none
@@ -362,7 +362,7 @@
 13578 = {	# b_djee
 	culture = evenk
 	rite = shamanism
-	holding = castle_holding
+	holding = tribal_holding
 }
 13579 = {	# b_argi
 	holding = none
@@ -943,12 +943,12 @@
 	holding = none
 }
 13749 = {	# b_achava
-	culture = russian
+	culture = kamchadal
 	rite = slavic_rite
 	holding = castle_holding
 }
 13750 = {	# b_milkovo
-	holding = none
+	holding = castle_holding
 }
 13751 = {	# b_oktyabr_skii
 	holding = none
@@ -963,7 +963,7 @@
 	holding = none
 }
 13755 = {	# b_palana
-	culture = russian
+	culture = kamchadal
 	rite = slavic_rite
 	holding = castle_holding
 }
@@ -980,7 +980,7 @@
 	holding = none
 }
 13760 = {	# b_uka_town
-	culture = russian
+	culture = kamchadal
 	rite = slavic_rite
 	holding = castle_holding
 }
@@ -997,8 +997,8 @@
 	holding = none
 }
 13765 = {	# b_kozyrevsk
-	culture = russian
-	rite = slavic_rite
+	culture = itelmen
+	rite = shamanism
 	holding = castle_holding
 }
 13766 = {	# b_krutogorovskiy
@@ -1014,8 +1014,8 @@
 	holding = none
 }
 13770 = {	# b_valkall_an
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13771 = {	# b_rykuul
@@ -1040,8 +1040,8 @@
 	holding = none
 }
 13778 = {	# b_anadyr_trail
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13779 = {	# b_krasnyano
@@ -1063,8 +1063,8 @@
 	holding = none
 }
 13785 = {	# b_mejnypilgyn
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13786 = {	# b_vatyrkan
@@ -1080,8 +1080,8 @@
 	holding = none
 }
 13790 = {	# b_achaivayam
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13791 = {	# b_apuka
@@ -1097,8 +1097,8 @@
 	holding = none
 }
 13795 = {	# b_talovka
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13796 = {	# b_manily
@@ -1117,8 +1117,8 @@
 	holding = none
 }
 13801 = {	# b_skrytaya
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13802 = {	# b_kichiga
@@ -1134,8 +1134,8 @@
 	holding = none
 }
 13806 = {	# b_kuyul
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13807 = {	# b_parapolsky
@@ -1151,8 +1151,8 @@
 	holding = none
 }
 13811 = {	# b_kuukucyn
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13812 = {	# b_keelivtyn
@@ -1177,8 +1177,8 @@
 	holding = none
 }
 13819 = {	# b_chirovoye
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13820 = {	# b_vulvyveyem
@@ -1194,8 +1194,8 @@
 	holding = none
 }
 13824 = {	# b_peekin
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13825 = {	# b_yanranay
@@ -1211,8 +1211,8 @@
 	holding = none
 }
 13829 = {	# b_chaun
-	culture = russian
-	rite = slavic_rite
+	culture = chukchi
+	rite = shamanism
 	holding = castle_holding
 }
 13830 = {	# b_chuvan1
@@ -1231,8 +1231,8 @@
 	holding = none
 }
 13835 = {	# b_nutel_gyrgym
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13836 = {	# b_pucheveyem
@@ -1245,8 +1245,8 @@
 	holding = none
 }
 13839 = {	# b_ypalgyn
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13840 = {	# b_vstrechny
@@ -1265,8 +1265,8 @@
 	holding = none
 }
 13845 = {	# b_anyuysk
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13846 = {	# b_dve_viski
@@ -1285,8 +1285,8 @@
 	holding = none
 }
 13851 = {	# b_yermolovo
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13852 = {	# b_timkino
@@ -1308,8 +1308,8 @@
 	holding = none
 }
 13858 = {	# b_shabash
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13859 = {	# b_berezovka
@@ -1328,8 +1328,8 @@
 	holding = none
 }
 13864 = {	# b_solomoydokh
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13865 = {	# b_nagaradalaax
@@ -1354,8 +1354,8 @@
 	holding = none
 }
 13872 = {	# b_tala_kyuyel
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13873 = {	# b_ziryanka
@@ -1377,8 +1377,8 @@
 	holding = none
 }
 13879 = {	# b_burkand_ya
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13880 = {	# b_kontrand_ya
@@ -1397,8 +1397,8 @@
 	holding = none
 }
 13885 = {	# b_kulu
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13886 = {	# b_tokichan
@@ -1420,8 +1420,8 @@
 	holding = none
 }
 13892 = {	# b_tala
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13893 = {	# b_kupka
@@ -1443,8 +1443,8 @@
 	holding = none
 }
 13899 = {	# b_chivitkino
-	culture = russian
-	rite = slavic_rite
+	culture = koryak
+	rite = shamanism
 	holding = castle_holding
 }
 13900 = {	# b_evenksk
@@ -1463,8 +1463,8 @@
 	holding = none
 }
 13905 = {	# b_khatas
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13906 = {	# b_maymaga
@@ -1483,8 +1483,8 @@
 	holding = none
 }
 13911 = {	# b_sitte
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13912 = {	# b_salban
@@ -1506,8 +1506,8 @@
 	holding = none
 }
 13918 = {	# b_ulakhan_kyuyol
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13919 = {	# b_tyaia
@@ -1526,8 +1526,8 @@
 	holding = none
 }
 13924 = {	# b_terbyas
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13925 = {	# b_kyubyainde
@@ -1549,8 +1549,8 @@
 	holding = none
 }
 13931 = {	# b_lyokyochyon
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 13932 = {	# b_sydybyl
@@ -1572,8 +1572,8 @@
 	holding = none
 }
 13938 = {	# b_indigiir
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13939 = {	# b_oyotun
@@ -1595,8 +1595,8 @@
 	holding = none
 }
 13945 = {	# b_oyuuhardaax
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13946 = {	# b_argaxtaax
@@ -1612,8 +1612,8 @@
 	holding = none
 }
 13950 = {	# b_xatingnaax
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13951 = {	# b_nalimsk
@@ -1632,8 +1632,8 @@
 	holding = none
 }
 13956 = {	# b_ebeex
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13957 = {	# b_olooko_kuol
@@ -1652,8 +1652,8 @@
 	holding = none
 }
 13962 = {	# b_suoyungu
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13963 = {	# b_ocuogun
@@ -1678,8 +1678,8 @@
 	holding = none
 }
 13970 = {	# b_shestakova
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 13971 = {	# b_kien_kuol
@@ -1698,8 +1698,8 @@
 	holding = none
 }
 13976 = {	# b_takhtoyamsk
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 13977 = {	# b_brokhovo
@@ -1721,8 +1721,8 @@
 	holding = none
 }
 13983 = {	# b_madaun
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 13984 = {	# b_atka
@@ -1744,8 +1744,8 @@
 	holding = none
 }
 13990 = {	# b_tenut
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 13991 = {	# b_oimiakon
@@ -1764,8 +1764,8 @@
 	holding = none
 }
 13996 = {	# b_ketanda
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 13997 = {	# b_ogonok
@@ -1784,8 +1784,8 @@
 	holding = none
 }
 14002 = {	# b_ushki
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 14003 = {	# b_okam
@@ -1807,8 +1807,8 @@
 	holding = none
 }
 14009 = {	# b_avlayakan
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 14010 = {	# b_tul_kichan
@@ -1929,8 +1929,8 @@
 	holding = none
 }
 14045 = {	# b_teply_klyuch
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14046 = {	# b_khandyga
@@ -1949,8 +1949,8 @@
 	holding = none
 }
 14051 = {	# b_nuotara
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14052 = {	# b_myndagai
@@ -1969,8 +1969,8 @@
 	holding = none
 }
 14057 = {	# b_bulun
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14058 = {	# b_uolba
@@ -1989,8 +1989,8 @@
 	holding = none
 }
 14063 = {	# b_us_kyuyol
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14064 = {	# b_byanye
@@ -2012,8 +2012,8 @@
 	holding = none
 }
 14070 = {	# b_ugoyan
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14071 = {	# b_ukulan
@@ -2035,8 +2035,8 @@
 	holding = none
 }
 14077 = {	# b_nel_kan
-	culture = russian
-	rite = slavic_rite
+	culture = even
+	rite = shamanism
 	holding = castle_holding
 }
 14078 = {	# b_tsipanda
@@ -2055,8 +2055,8 @@
 	holding = none
 }
 14083 = {	# b_nuochakha
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14084 = {	# b_tit_ebya
@@ -2078,8 +2078,8 @@
 	holding = none
 }
 14090 = {	# b_tit_ary
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14091 = {	# b_yedey
@@ -2098,8 +2098,8 @@
 	holding = none
 }
 14096 = {	# b_buotama
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14097 = {	# b_talalakh
@@ -2118,8 +2118,8 @@
 	holding = none
 }
 14102 = {	# b_balagannakh
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14103 = {	# b_marxa
@@ -2141,8 +2141,8 @@
 	holding = none
 }
 14109 = {	# b_alii
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14110 = {	# b_kustur
@@ -2164,8 +2164,8 @@
 	holding = none
 }
 14116 = {	# b_bala
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14117 = {	# b_sysy_meyite
@@ -2190,8 +2190,8 @@
 	holding = none
 }
 14124 = {	# b_topolinoe
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14125 = {	# b_kyulyunken
@@ -2213,8 +2213,8 @@
 	holding = none
 }
 14131 = {	# b_ust_charky
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14132 = {	# b_tokuma
@@ -2236,8 +2236,8 @@
 	holding = none
 }
 14138 = {	# b_udamik
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14139 = {	# b_tompo
@@ -2256,8 +2256,8 @@
 	holding = none
 }
 14144 = {	# b_uolbut
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14145 = {	# b_zharkhan
@@ -2276,8 +2276,8 @@
 	holding = none
 }
 14150 = {	# b_tonguo
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14151 = {	# b_alagadyan
@@ -2299,8 +2299,8 @@
 	holding = none
 }
 14157 = {	# b_niurba
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14158 = {	# b_kiyeng_yuryakh
@@ -2319,8 +2319,8 @@
 	holding = none
 }
 14163 = {	# b_vilyuychan
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14164 = {	# b_sergelyakh
@@ -2342,8 +2342,8 @@
 	holding = none
 }
 14170 = {	# b_ygyatta
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14171 = {	# b_bysyttakh
@@ -2362,8 +2362,8 @@
 	holding = none
 }
 14176 = {	# b_orotko
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 14177 = {	# b_ot_kyuyel
@@ -2385,8 +2385,8 @@
 	holding = none
 }
 14183 = {	# b_altaikha
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 14184 = {	# b_oymyakon
@@ -2411,8 +2411,8 @@
 	holding = none
 }
 14191 = {	# b_salylyk
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 14192 = {	# b_selennyakh
@@ -2437,8 +2437,8 @@
 	holding = none
 }
 14199 = {	# b_kuogastakh
-	culture = russian
-	rite = slavic_rite
+	culture = yukaghir
+	rite = shamanism
 	holding = castle_holding
 }
 14200 = {	# b_kazachye
@@ -2460,8 +2460,8 @@
 	holding = none
 }
 14206 = {	# b_bestyakh
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14207 = {	# b_bakhanay
@@ -2483,8 +2483,8 @@
 	holding = none
 }
 14213 = {	# b_tiksi
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14214 = {	# b_kengdey
@@ -2506,8 +2506,8 @@
 	holding = none
 }
 14220 = {	# b_olenyok
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14221 = {	# b_taymylyr
@@ -2532,8 +2532,8 @@
 	holding = none
 }
 14228 = {	# b_kele
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14229 = {	# b_arylakh
@@ -2552,8 +2552,8 @@
 	holding = none
 }
 14234 = {	# b_omoloy
-	culture = russian
-	rite = slavic_rite
+	culture = sakha
+	rite = shamanism
 	holding = castle_holding
 }
 14235 = {	# b_dyagaryn

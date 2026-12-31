@@ -6,22 +6,6 @@
 # c_kezhma, c_manzaya to d_chuna_valley
 # c_ust_kut to d_lena
 
-k_russian = {
-	color = { 57 25 159 }
-	capital = c_uren
-	d_SIB_nizhny_novgorod = {
-		color = { 64 176 255 }
-		capital = c_uren
-	}
-}
-k_japan = {
-	color = { 38 1 236 }
-	capital = c_kita_chishima
-	d_ezo = {
-		color = { 121 146 37 }
-		capital = c_kita_chishima
-	}
-}
 k_ural = {
 	color = { 143 50 98 }
 	capital = c_omutninsk

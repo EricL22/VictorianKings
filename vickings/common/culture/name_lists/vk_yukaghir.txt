@@ -1,0 +1,26 @@
+﻿name_list_yukaghir = {	
+
+	dynasty_name_first = yes
+	dynasty_names = {
+		"dynn_Uygulaan"
+		"dynn_Khorints"
+	}
+	cadet_dynasty_names = {
+		"dynn_Uygulaan"
+		"dynn_Khorints"
+	}
+	
+	male_names = {			
+		Aleleke Alyapenryn Atchytagyn Bakatgyrgyn Cheyvynkev Givynkeev Gyrgolgyrgyn Keli Kmol 
+		Korave Koravye Lelekay Leletke Memyl Nutenli Omryn Omrytagyn Roptyn Rultkynkev Rytgev 
+		Rytkheu Tenevil Tygrynkeev Tynagyrgyn Tynenkey Tyngagyrgyn Umky Vykvan Vyrgyrgylele
+	}
+	female_names = {			
+		Ankany Bakatvaal Cheyvyne Chonyana Galgannga Gitingev Gitinnevyt Gyronav Ivnevyt Kymytval 
+		Okkon Omryna Penryna Pychik Roptyna Rultkynevyt Rultyne Tinyl Tynatval Tynenny Vinevyt Vykvyna
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	founder_named_dynasties = yes
+	house_based_map_names = yes
+}

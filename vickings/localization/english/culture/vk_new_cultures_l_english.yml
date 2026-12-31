@@ -47,6 +47,38 @@
  evenk_prefix: "Evenki"
  name_list_evenk: "Evenk"
 
+ even: "Even"
+ even_collective_noun: "Evens"
+ even_prefix: "Even"
+ name_list_even: "Even"
+
+ sakha: "Sakha"
+ sakha_collective_noun: "Sakhas"
+ sakha_prefix: "Sakha"
+ name_list_sakha: "Sakha"
+
+ yukaghir: "Yukaghir"
+ yukaghir_collective_noun: "Yukaghirs"
+ yukaghir_prefix: "Yukaghir"
+ name_list_yukaghir: "Yukaghir"
+
+ koryak: "Koryak"
+ koryak_collective_noun: "Koryaks"
+ koryak_prefix: "Koryak"
+
+ chukchi: "Chukchi"
+ chukchi_collective_noun: "Chukchis"
+ chukchi_prefix: "Chukchi"
+
+ itelmen: "Itelmen"
+ itelmen_collective_noun: "Itelmens"
+ itelmen_prefix: "Itelmen"
+
+ kamchadal: "Kamchadal"
+ kamchadal_collective_noun: "Kamchadals"
+ kamchadal_prefix: "Kamchadal"
+ name_list_kamchadal: "Kamchadal"
+
  name_list_dutch_expanded:0 "Dutch"
  name_list_belgian:0 "Belgian"
  name_list_luxembourg:0 "Luxembourgish"
