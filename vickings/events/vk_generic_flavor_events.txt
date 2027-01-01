@@ -24,8 +24,10 @@ vk_flavor.1 = {
 
 	immediate = {
 		primary_title = {
-			if = { limit = { has_variable = can_keep_realm_law } }
-			remove_variable = can_keep_realm_law
+			if = {
+				limit = { has_variable = can_keep_realm_law }
+				remove_variable = can_keep_realm_law
+			}
 		}
 	}
 	

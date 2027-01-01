@@ -532,6 +532,7 @@ d_herat = {
 	}
 	1826.6.1 = {
 		holder = durrani_7	# Kamran Mirza Durrani
+		liege = 0
 	}
 	1857.5.24 = {
 		holder = barakzai_21	# Sultan Ahmad Khan

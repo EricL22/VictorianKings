@@ -11,12 +11,12 @@ common
 ......00_grant_titles_interaction.txt
 ...coat_of_arms
 ......coat_of_arms
-.........modern_[...].txt (clauses)
+.........modern_*.txt (clauses)
 ...culture
 ......name_equivalency
 .........modern_names.txt (clauses)
 ......name_lists
-.........vk_overwrite_[...].txt (clauses)
+.........vk_overwrite_*.txt (clauses)
 ...decisions
 ......vk_overwrite_major_decisions_middle_europe.txt (clauses)
 ......vk_overwrite_religious_decisions.txt (clauses)
@@ -32,12 +32,12 @@ common
 ......tenet_types
 .........vk_overwrite_tenets.txt (clauses)
 ...scripted_effects
-......vk_[...]_overwrite_effects.txt (clauses)
+......vk_*_overwrite_effects.txt (clauses)
 ...scripted_rules
 ......vk_rules.txt (clauses)
 ...subject_contracts
 ......contracts
-.........vk_overwrite_[...].txt (clauses)
+.........vk_overwrite_*.txt (clauses)
 content_source
 ...map_objects
 fonts
@@ -50,7 +50,9 @@ gfx
 .........border_impassable.dds
 .........border_my_realm.dds
 .........border_other_realm.dds
+.........settings.txt
 ......map_modes
+.........map_modes.txt
 ......map_object_data
 ......post_effects
 .........posteffect_volumes.txt
@@ -74,8 +76,8 @@ history
 ......generated.txt (clauses)
 ......vanilla_holdings.txt (clauses)
 ...titles
-......k_[...].txt
-......[...]_new.txt (clauses)
+......k_*.txt
+......*_new.txt (clauses)
 map_data
 music
 ...in_game
