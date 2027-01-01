@@ -25,7 +25,7 @@ d_nf_hanover = {
 }
 
 d_nf_bonaparte = {
-	1760.10.25 = {
+	1804.5.18 = {
 		liege = e_france
 		holder = bonaparte_2	# Napoleon
 		government = administrative_government
